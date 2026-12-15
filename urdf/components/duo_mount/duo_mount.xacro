@@ -3,7 +3,7 @@
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
   <xacro:include filename="$(find mfr3duo_description)/urdf/components/common/mechanics.xacro"/>
   <xacro:property name="mount_kinematics" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/duo_mount/kinematics.yaml')}"/>
-  <xacro:macro name="mount" params="name parent left_prefix right_prefix">
+  <xacro:macro name="duo_mount" params="name parent left_prefix right_prefix">
     <xacro:property name="inertials" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/duo_mount/inertials.yaml')}"/>
     <link name="fr3_duo_mount_mounting_point">
       <visual>

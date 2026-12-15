@@ -24,7 +24,7 @@ def simulate(root, tmp, variant, shape, mass, radius, friction):
     for directory in ("components", "variants", "scenes"):
         (tmp / "mjcf" / directory).symlink_to(M / directory, target_is_directory=True)
     (tmp / "meshes").symlink_to(root / "meshes", target_is_directory=True)
-    from support.mjcf_runtime import Robot
+    from support.mjcf_fixture import Robot
 
     a = m.MjModel.from_xml_path(str(M / f"scene_{variant}.xml"))
     r = Robot(a)

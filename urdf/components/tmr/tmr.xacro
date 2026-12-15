@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Modified for MFR3Duo: component organization and supported configuration specialization. See NOTICE. -->
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
-  <xacro:macro name="tmrv0_2" params="">
+  <xacro:macro name="tmr" params="">
     <xacro:include filename="$(find mfr3duo_description)/urdf/components/tmr/argo_drive.xacro"/>
     <xacro:include filename="$(find mfr3duo_description)/urdf/components/tmr/caster_wheel.xacro"/>
     <xacro:include filename="$(find mfr3duo_description)/urdf/components/tmr/rocker_arm.xacro"/>

@@ -2,11 +2,11 @@
 <mujocoinclude>
   <inertial pos="-0.084334 0.096836 0.006248" mass="2.186422" fullinertia="0.008878 0.007628 0.010295 -0.003749 0.001139 -0.00046" />
   <joint name="left_fr3v2_1_joint4" type="hinge" axis="0 0 1" damping="0.003" frictionloss="0.2" limited="true" range="-3.077020016666667 -0.11693708333333333" actuatorfrcrange="-87 87" />
-  <geom name="left_fr3v2_1_link4_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d0a0f800fb3f8d4a" group="2" contype="0" conaffinity="0" rgba="0.97093 1 0.998062 1" />
-  <geom name="left_fr3v2_1_link4_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_858bd13309a70072" group="2" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
-  <geom name="left_fr3v2_1_link4_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_aeeff3e8ceb2812e" group="2" contype="0" conaffinity="0" rgba="0.966878 0.989899 0.967645 1" />
-  <geom name="left_fr3v2_1_link4_visual_0_3" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_cd1ca4140890ce1b" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" />
-  <geom name="left_fr3v2_1_link4_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_187a5930d1bd53e9" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+  <geom name="left_fr3v2_1_link4_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link4_visual_0" group="2" contype="0" conaffinity="0" rgba="0.97093 1 0.998062 1" />
+  <geom name="left_fr3v2_1_link4_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link4_visual_1" group="2" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
+  <geom name="left_fr3v2_1_link4_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link4_visual_2" group="2" contype="0" conaffinity="0" rgba="0.966878 0.989899 0.967645 1" />
+  <geom name="left_fr3v2_1_link4_visual_0_3" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link4_visual_3" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" />
+  <geom name="left_fr3v2_1_link4_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link4_collision" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
   <body name="left_fr3v2_1_link4_accelerometer_top" pos="-0.0651 0.046152 -0.00787" quat="-2.597343466964615e-06 2.597353007557415e-06 0.7071080798547033 -0.707105482506466" />
   <body name="left_fr3v2_1_link4_accelerometer_bottom" pos="-0.062775 0.049753 0.00155" quat="0.4999981633974483 -0.4999999999966269 0.4999999999966269 0.5000018366025516" />
 </mujocoinclude>

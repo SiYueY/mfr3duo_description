@@ -6,7 +6,7 @@
   <!-- kinematics: description of the kinematics that comes from a YAML file. Example definition: ${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/kinematics.yaml')} -->
   <!-- inertials: description of the inertials that comes from a YAML file. Example definition: ${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/inertials.yaml')} -->
   <!-- dynamics: description of the dynamics that comes from a YAML file. Example definition: ${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/dynamics.yaml')} -->
-  <xacro:macro name="franka_arm" params="arm_prefix connected_to">
+  <xacro:macro name="fr3" params="arm_prefix connected_to">
     <xacro:property name="joint_limits" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/joint_limits.yaml')}"/>
     <xacro:property name="inertials" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/inertials.yaml')}"/>
     <xacro:property name="kinematics" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/kinematics.yaml')}"/>

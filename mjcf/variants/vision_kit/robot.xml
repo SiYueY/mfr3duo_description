@@ -3,12 +3,12 @@
   <worldbody>
     <body name="base_link">
       <freejoint name="floating_base" />
-      <geom name="base_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_6e66395e9aea4ca8" group="2" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
-      <geom name="base_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1a2c136662e492e4" group="2" contype="0" conaffinity="0" rgba="0.745098 0.196078 0.196078 1" />
-      <geom name="base_link_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_977d09a205adab06" group="2" contype="0" conaffinity="0" rgba="0 0 0 1" />
-      <geom name="base_link_visual_0_3" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3807c13e87b95480" group="2" contype="0" conaffinity="0" rgba="0.745098 0.745098 0.745098 1" />
-      <geom name="base_link_visual_0_4" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_53e4482657fbf72e" group="2" contype="0" conaffinity="0" rgba="0.9372549999999999 0.9372549999999999 0.152941 1" />
-      <geom name="base_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_dc60852b8c54b8be" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+      <geom name="base_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_0" group="2" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+      <geom name="base_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_1" group="2" contype="0" conaffinity="0" rgba="0.745098 0.196078 0.196078 1" />
+      <geom name="base_link_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_2" group="2" contype="0" conaffinity="0" rgba="0 0 0 1" />
+      <geom name="base_link_visual_0_3" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_3" group="2" contype="0" conaffinity="0" rgba="0.745098 0.745098 0.745098 1" />
+      <geom name="base_link_visual_0_4" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_4" group="2" contype="0" conaffinity="0" rgba="0.9372549999999999 0.9372549999999999 0.152941 1" />
+      <geom name="base_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_collision" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
       <include file="components/base_inertia.xml" />
       <include file="components/caster_front_left_fixed_link.xml" />
       <include file="components/argo_drive_front_fixed_link.xml" />
@@ -16,23 +16,23 @@
       <body name="imu_mounting_point" pos="0.260 0.0 0.1478" quat="6.123233995736766e-17 1 0 0">
         <body name="imu_body_link" pos="0 0 0.009" quat="1 0 0 0">
           <inertial pos="0 0 0" mass="0.062" fullinertia="9.940666666666666e-06 9.940666666666666e-06 1.653333333333333e-05 0 0 0" />
-          <geom name="imu_body_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_a22b9be9709e910d" group="2" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
-          <geom name="imu_body_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_c7aea36e991cd2af" group="2" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
-          <geom name="imu_body_link_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_54eaa75711f27951" group="2" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
+          <geom name="imu_body_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="imu_visual_0" group="2" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+          <geom name="imu_body_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="imu_visual_1" group="2" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
+          <geom name="imu_body_link_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="imu_visual_2" group="2" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
           <geom name="imu_body_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="box" size="0.02 0.02 0.008999999999999999" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
           <body name="imu_bottom_link" pos="0 0 -0.009" quat="-7.312301077203117e-14 0.7071067811882787 -0.7071067811848163 7.312301077167311e-14" />
           <body name="imu_top_link" pos="0 0 0.009" quat="1 0 0 0" />
           <site name="imu_body_link_measurement" size=".002" rgba="0 0 0 0" group="4" />
-          <geom name="imu_body_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_a22b9be9709e910d_lod" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
-          <geom name="imu_body_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_c7aea36e991cd2af_lod" group="5" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
-          <geom name="imu_body_link_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_54eaa75711f27951_lod" group="5" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
+          <geom name="imu_body_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="imu_visual_0_lod" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+          <geom name="imu_body_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="imu_visual_1_lod" group="5" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
+          <geom name="imu_body_link_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="imu_visual_2_lod" group="5" contype="0" conaffinity="0" rgba="0.490196 0.486275 0.486275 1" />
         </body>
       </body>
       <body name="front_mounting_point" pos="0.380705 0.0 0.2345" quat="6.123233995736766e-17 1 0 0">
         <body name="camera_front_bottom_screw_frame" pos="0 0 0" quat="1 0 0 0">
           <body name="camera_front_link" pos="0.011150000000000002 0.0475 0.0145" quat="1 0 0 0">
             <inertial pos="-0.00845 -0.0475 0" mass="0.116" fullinertia="0.0001567643333333333 1.466433333333333e-05 0.0001551693333333334 0 0 0" />
-            <geom name="camera_front_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_front_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
             <geom name="camera_front_link_collision_0" pos="-0.00845 -0.0475 0" quat="1 0 0 0" type="box" size="0.013 0.062 0.0145" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
             <body name="camera_front_depth_frame" pos="0 0 0" quat="1 0 0 0">
               <body name="camera_front_depth_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5">
@@ -58,7 +58,7 @@
                 <body name="camera_front_imu_optical_frame" pos="0 0 0" quat="1 0 0 0" />
               </body>
             </body>
-            <geom name="camera_front_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_front_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
           </body>
         </body>
       </body>
@@ -66,7 +66,7 @@
         <body name="camera_rear_bottom_screw_frame" pos="0 0 0" quat="1 0 0 0">
           <body name="camera_rear_link" pos="0.011150000000000002 0.0475 0.0145" quat="1 0 0 0">
             <inertial pos="-0.00845 -0.0475 0" mass="0.116" fullinertia="0.0001567643333333333 1.466433333333333e-05 0.0001551693333333334 0 0 0" />
-            <geom name="camera_rear_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_rear_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
             <geom name="camera_rear_link_collision_0" pos="-0.00845 -0.0475 0" quat="1 0 0 0" type="box" size="0.013 0.062 0.0145" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
             <body name="camera_rear_depth_frame" pos="0 0 0" quat="1 0 0 0">
               <body name="camera_rear_depth_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5">
@@ -92,7 +92,7 @@
                 <body name="camera_rear_imu_optical_frame" pos="0 0 0" quat="1 0 0 0" />
               </body>
             </body>
-            <geom name="camera_rear_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_rear_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
           </body>
         </body>
       </body>
@@ -100,7 +100,7 @@
         <body name="camera_right_bottom_screw_frame" pos="0 0 0" quat="1 0 0 0">
           <body name="camera_right_link" pos="0.011150000000000002 0.0475 0.0145" quat="1 0 0 0">
             <inertial pos="-0.00845 -0.0475 0" mass="0.116" fullinertia="0.0001567643333333333 1.466433333333333e-05 0.0001551693333333334 0 0 0" />
-            <geom name="camera_right_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_right_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
             <geom name="camera_right_link_collision_0" pos="-0.00845 -0.0475 0" quat="1 0 0 0" type="box" size="0.013 0.062 0.0145" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
             <body name="camera_right_depth_frame" pos="0 0 0" quat="1 0 0 0">
               <body name="camera_right_depth_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5">
@@ -126,7 +126,7 @@
                 <body name="camera_right_imu_optical_frame" pos="0 0 0" quat="1 0 0 0" />
               </body>
             </body>
-            <geom name="camera_right_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_right_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
           </body>
         </body>
       </body>
@@ -134,7 +134,7 @@
         <body name="camera_left_bottom_screw_frame" pos="0 0 0" quat="1 0 0 0">
           <body name="camera_left_link" pos="0.011150000000000002 0.0475 0.0145" quat="1 0 0 0">
             <inertial pos="-0.00845 -0.0475 0" mass="0.116" fullinertia="0.0001567643333333333 1.466433333333333e-05 0.0001551693333333334 0 0 0" />
-            <geom name="camera_left_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_left_link_visual_0" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
             <geom name="camera_left_link_collision_0" pos="-0.00845 -0.0475 0" quat="1 0 0 0" type="box" size="0.013 0.062 0.0145" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
             <body name="camera_left_depth_frame" pos="0 0 0" quat="1 0 0 0">
               <body name="camera_left_depth_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5">
@@ -160,7 +160,7 @@
                 <body name="camera_left_imu_optical_frame" pos="0 0 0" quat="1 0 0 0" />
               </body>
             </body>
-            <geom name="camera_left_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_20b7b9db90e79ae7" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+            <geom name="camera_left_link_visual_0_lod" pos="0.0046500000000000005 -0.0475 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="realsense_d455_visual" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
           </body>
         </body>
       </body>
@@ -168,22 +168,22 @@
         <body name="lidar_front_base" pos="0 0 0" quat="1 0 0 0">
           <body name="lidar_front" pos="0 0 0" quat="0.7073882691671998 0 0 -0.706825181105366">
             <inertial pos="-0.002435771168344046 0.0006553797757885476 -0.0189050711" mass="0.67" fullinertia="0.0009949530814434143 0.001130052895055793 0.001406597826744033 1.075836925287326e-07 0 0" />
-            <geom name="lidar_front_visual_0_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_63681605c37ee2b4" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_1" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_d160e378e3adeaac" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_2" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_22a9265369042b00" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_3" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_3918095c99f66a63" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_4" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_f0c7f5860b082498" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_5" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_b543002e71628aee" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_6" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_53649a0c54ab5d22" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_collision_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_6d6686df1e4dea3b" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+            <geom name="lidar_front_visual_0_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_0" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_1" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_1" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_2" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_2" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_3" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_3" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_4" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_4" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_5" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_5" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_6" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_6" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_collision_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_collision" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
             <site name="lidar_front_measurement" size=".002" rgba="0 0 0 0" group="4" />
-            <geom name="lidar_front_visual_0_0_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_63681605c37ee2b4" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_1_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_d160e378e3adeaac" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_2_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_22a9265369042b00" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_3_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_3918095c99f66a63" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_4_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_f0c7f5860b082498" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_5_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_b543002e71628aee" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_front_visual_0_6_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_53649a0c54ab5d22" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_0_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_0" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_1_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_1" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_2_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_2" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_3_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_3" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_4_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_4" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_5_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_5" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_front_visual_0_6_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_6" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
           </body>
         </body>
       </body>
@@ -191,31 +191,31 @@
         <body name="lidar_rear_base" pos="0 0 0" quat="1 0 0 0">
           <body name="lidar_rear" pos="0 0 0" quat="0.7073882691671998 0 0 -0.706825181105366">
             <inertial pos="-0.002435771168344046 0.0006553797757885476 -0.0189050711" mass="0.67" fullinertia="0.0009949530814434143 0.001130052895055793 0.001406597826744033 1.075836925287326e-07 0 0" />
-            <geom name="lidar_rear_visual_0_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_63681605c37ee2b4" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_1" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_d160e378e3adeaac" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_2" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_22a9265369042b00" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_3" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_3918095c99f66a63" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_4" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_f0c7f5860b082498" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_5" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_b543002e71628aee" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_6" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_53649a0c54ab5d22" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_collision_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_6d6686df1e4dea3b" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+            <geom name="lidar_rear_visual_0_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_0" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_1" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_1" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_2" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_2" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_3" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_3" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_4" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_4" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_5" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_5" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_6" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_6" group="2" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_collision_0" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_collision" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
             <site name="lidar_rear_measurement" size=".002" rgba="0 0 0 0" group="4" />
-            <geom name="lidar_rear_visual_0_0_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_63681605c37ee2b4" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_1_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_d160e378e3adeaac" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_2_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_22a9265369042b00" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_3_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_3918095c99f66a63" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_4_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_f0c7f5860b082498" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_5_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_b543002e71628aee" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
-            <geom name="lidar_rear_visual_0_6_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="mesh_53649a0c54ab5d22" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_0_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_0" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_1_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_1" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_2_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_2" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_3_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_3" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_4_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_4" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_5_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_5" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
+            <geom name="lidar_rear_visual_0_6_lod" pos="-0.01 -0.08 -0.04" quat="0.7073882691671998 0 0 0.706825181105366" type="mesh" mesh="lidar_visual_6" group="5" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1" />
           </body>
         </body>
       </body>
       <include file="components/franka_spine_vision_kit.xml" />
-      <geom name="base_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_6e66395e9aea4ca8_lod" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
-      <geom name="base_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1a2c136662e492e4_lod" group="5" contype="0" conaffinity="0" rgba="0.745098 0.196078 0.196078 1" />
-      <geom name="base_link_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_977d09a205adab06_lod" group="5" contype="0" conaffinity="0" rgba="0 0 0 1" />
-      <geom name="base_link_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3807c13e87b95480_lod" group="5" contype="0" conaffinity="0" rgba="0.745098 0.745098 0.745098 1" />
-      <geom name="base_link_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_53e4482657fbf72e_lod" group="5" contype="0" conaffinity="0" rgba="0.9372549999999999 0.9372549999999999 0.152941 1" />
+      <geom name="base_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_0_lod" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+      <geom name="base_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_1_lod" group="5" contype="0" conaffinity="0" rgba="0.745098 0.196078 0.196078 1" />
+      <geom name="base_link_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_2_lod" group="5" contype="0" conaffinity="0" rgba="0 0 0 1" />
+      <geom name="base_link_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_3_lod" group="5" contype="0" conaffinity="0" rgba="0.745098 0.745098 0.745098 1" />
+      <geom name="base_link_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="tmr_visual_4_lod" group="5" contype="0" conaffinity="0" rgba="0.9372549999999999 0.9372549999999999 0.152941 1" />
     </body>
   </worldbody>
 </mujocoinclude>

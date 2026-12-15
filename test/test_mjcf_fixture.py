@@ -22,7 +22,7 @@ parser.add_argument(
 )
 args, rest = parser.parse_known_args()
 ROOT = args.package_root.resolve()
-from support.mjcf_runtime import Robot, run
+from support.mjcf_fixture import Robot, run
 
 
 class RuntimeTest(unittest.TestCase):
@@ -99,7 +99,7 @@ class RuntimeTest(unittest.TestCase):
         with (
             tempfile.TemporaryDirectory() as tmp,
             patch(
-                "support.mjcf_runtime.mj.Renderer",
+                "support.mjcf_fixture.mj.Renderer",
                 side_effect=RuntimeError("injected failure"),
             ),
         ):
@@ -125,7 +125,7 @@ class RuntimeTest(unittest.TestCase):
 
         with (
             tempfile.TemporaryDirectory() as tmp,
-            patch("support.mjcf_runtime.mj.Renderer", side_effect=blocked),
+            patch("support.mjcf_fixture.mj.Renderer", side_effect=blocked),
         ):
             r = self.robot()
             start = time.monotonic()
@@ -183,7 +183,7 @@ class RuntimeTest(unittest.TestCase):
         profile["camera_devices"] = ["left_wrist"]
         with (
             tempfile.TemporaryDirectory() as tmp,
-            patch("support.mjcf_runtime.mj.Renderer", BlockedRenderer),
+            patch("support.mjcf_fixture.mj.Renderer", BlockedRenderer),
         ):
             try:
                 with self.assertRaisesRegex(RuntimeError, "shutdown timed out"):

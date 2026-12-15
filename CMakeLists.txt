@@ -16,8 +16,8 @@ if(BUILD_TESTING)
   add_test(NAME asset_provenance
     COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/scripts/verify_assets.py"
       --package-root "${CMAKE_CURRENT_SOURCE_DIR}")
-  add_test(NAME description
-    COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/test/test_description.py"
+  add_test(NAME urdf
+    COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/test/test_urdf.py"
       --package-root "${CMAKE_CURRENT_SOURCE_DIR}")
   add_test(NAME physics_contract
     COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/test/test_physics_contract.py"
@@ -31,15 +31,15 @@ if(BUILD_TESTING)
     add_test(NAME native_grasp
       COMMAND "${MFR3DUO_MJCF_PYTHON}" "${CMAKE_CURRENT_SOURCE_DIR}/test/test_grasp.py"
         --package-root "${CMAKE_CURRENT_SOURCE_DIR}")
-    foreach(suite equivalence runtime sensor_runtime motion shared_grasp)
+    foreach(suite equivalence mjcf_fixture sensors motion shared_grasp)
       add_test(NAME native_${suite}
         COMMAND "${MFR3DUO_MJCF_PYTHON}" "${CMAKE_CURRENT_SOURCE_DIR}/test/test_${suite}.py"
           --package-root "${CMAKE_CURRENT_SOURCE_DIR}")
     endforeach()
-    set_tests_properties(native_sensor_runtime PROPERTIES
+    set_tests_properties(native_sensors PROPERTIES
       ENVIRONMENT "MUJOCO_GL=osmesa;LIBGL_ALWAYS_SOFTWARE=1"
       TIMEOUT 180)
-    set_tests_properties(native_runtime PROPERTIES TIMEOUT 60)
+    set_tests_properties(native_mjcf_fixture PROPERTIES TIMEOUT 60)
   endif()
 endif()
 

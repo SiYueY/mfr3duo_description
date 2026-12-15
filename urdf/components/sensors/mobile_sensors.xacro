@@ -11,10 +11,10 @@
 
   -->
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
-  <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/nanoscan3.xacro"/>
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/lidar.xacro"/>
   <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/realsense/d455.urdf.xacro"/>
   <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/imu.xacro"/>
-  <xacro:macro name="sensor_suite">
+  <xacro:macro name="mobile_sensors">
     <!-- IMU -->
     <xacro:olv-imu01 namespace="imu" parent_link="imu_mounting_point" mounting_side="bottom" mounting_rotation="0"/>
     <!-- Cameras -->
@@ -30,11 +30,11 @@
     <xacro:sensor_d455 parent="right_mounting_point" name="camera_right" use_nominal_extrinsics="true">
       <origin xyz="0 0 0" rpy="0 0 0"/>
     </xacro:sensor_d455>
-    <xacro:nanoscan3 name="lidar_front" parent="lidar_front_mounting_point">
+    <xacro:lidar name="lidar_front" parent="lidar_front_mounting_point">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-    </xacro:nanoscan3>
-    <xacro:nanoscan3 name="lidar_rear" parent="lidar_rear_mounting_point">
+    </xacro:lidar>
+    <xacro:lidar name="lidar_rear" parent="lidar_rear_mounting_point">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-    </xacro:nanoscan3>
+    </xacro:lidar>
   </xacro:macro>
 </robot>

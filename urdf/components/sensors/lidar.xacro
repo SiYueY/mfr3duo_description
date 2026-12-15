@@ -3,7 +3,7 @@
 <robot xmlns:xacro="http://wiki.ros.org/xacro">
   <!-- joint offsets when mounted on frame -->
   <xacro:property name="sensor_z" value="0.04"/>
-  <xacro:macro name="nanoscan3" params="name parent *origin">
+  <xacro:macro name="lidar" params="name parent *origin">
     <!-- SENSOR BASE without mount-->
     <joint name="${name}_base_joint" type="fixed">
       <xacro:insert_block name="origin"/>
@@ -22,7 +22,7 @@
         <!-- These values were determined empirically -->
         <origin xyz="-0.01 -0.08 ${-sensor_z}" rpy="0 0 1.57"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/visual/dae/NANS3.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/lidar/visual/dae/NANS3.dae"/>
         </geometry>
         <material name="black">
           <color rgba="0.0 0.0 0.0 1.0"/>
@@ -32,7 +32,7 @@
         <!-- These values were determined empirically -->
         <origin xyz="-0.01 -0.08 ${-sensor_z}" rpy="0 0 1.57"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/collision/NANS3_collision.stl"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/lidar/collision/NANS3_collision.stl"/>
         </geometry>
       </collision>
       <inertial>

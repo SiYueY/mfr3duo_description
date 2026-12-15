@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mujocoinclude>
-  <geom name="franka_spine_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1bcca9bcf95eedc8" group="5" contype="0" conaffinity="0" rgba="0.411765 0.411765 0.411765 1" />
-  <geom name="franka_spine_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_19aa44c417aa9d5a" group="5" contype="0" conaffinity="0" rgba="0 0 0 1" />
-  <geom name="franka_spine_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_5428c0a2b87049d0" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+  <geom name="franka_spine_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="spine_visual_0" group="5" contype="0" conaffinity="0" rgba="0.411765 0.411765 0.411765 1" />
+  <geom name="franka_spine_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="spine_visual_1" group="5" contype="0" conaffinity="0" rgba="0 0 0 1" />
+  <geom name="franka_spine_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="spine_visual_2" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
 </mujocoinclude>

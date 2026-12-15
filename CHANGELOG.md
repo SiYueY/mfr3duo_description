@@ -19,4 +19,9 @@
 - Moved the finite reference consumer from examples/ to test/support; no public runtime is shipped.
 - Improved floor scene presentation without changing its physical contact contract.
 
+- Normalized component and asset paths, internal assembly Xacro names and
+  semantic MJCF mesh IDs. Updated qualification module names and references.
+  Model interfaces and numerical parameters are unchanged; internal paths,
+  macros and mesh IDs are not backward-compatible.
+
 This is not a hardware-certified model. See docs/compatibility.md.

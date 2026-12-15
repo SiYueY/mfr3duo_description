@@ -105,6 +105,22 @@ class NativeModelTest(unittest.TestCase):
             if mode == "physics":
                 self.assertEqual(c["camera_hz"], 0)
 
+    def test_mesh_asset_names(self):
+        declared = set()
+        referenced = set()
+        for p in (ROOT / "mjcf").rglob("*.xml"):
+            r = ET.parse(p).getroot()
+            for asset in r.iter("mesh"):
+                name = asset.get("name")
+                self.assertRegex(
+                    name, r"^[a-z][a-z0-9_]*_(visual|collision)(_[0-9]+)?(_lod)?$"
+                )
+                self.assertNotIn(name, declared)
+                declared.add(name)
+            referenced.update(e.get("mesh") for e in r.iter() if "mesh" in e.attrib)
+        self.assertTrue(declared)
+        self.assertEqual(declared, referenced)
+
     def test_relocated_assets(self):
         for p in (ROOT / "mjcf").rglob("*.xml"):
             r = ET.parse(p).getroot()
@@ -117,7 +133,7 @@ class NativeModelTest(unittest.TestCase):
                     self.assertTrue((ROOT / "mjcf" / f).is_file(), f)
 
     def test_state_and_external_load(self):
-        from support.mjcf_runtime import Robot
+        from support.mjcf_fixture import Robot
 
         a = self.load("vision_kit")
         r = Robot(a)

@@ -10,8 +10,8 @@
   -->
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
   <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/wrist_assembly.xacro"/>
-  <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/zed_mini/zed_mini.xacro"/>
-  <xacro:macro name="vision_kit_components" params="">
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/zed/zed.xacro"/>
+  <xacro:macro name="vision_kit" params="">
     <!-- Robotiq Grippers with RealSense D405 wrist cameras -->
     <xacro:robotiq_gripper_with_realsense_camera parent="left_fr3v2_1_link8" prefix="left_"/>
     <xacro:robotiq_gripper_with_realsense_camera parent="right_fr3v2_1_link8" prefix="right_"/>

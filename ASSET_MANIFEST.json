@@ -1189,7 +1189,7 @@
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
     },
-    "meshes/robotiq_2f85/collision/left_finger.stl": {
+    "meshes/robotiq/collision/left_finger.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/left_finger.stl",
@@ -1201,7 +1201,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/left_finger_tip.stl": {
+    "meshes/robotiq/collision/left_finger_tip.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/left_finger_tip.stl",
@@ -1213,7 +1213,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/left_inner_knuckle.stl": {
+    "meshes/robotiq/collision/left_inner_knuckle.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/left_inner_knuckle.stl",
@@ -1225,7 +1225,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/left_knuckle.stl": {
+    "meshes/robotiq/collision/left_knuckle.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/left_knuckle.stl",
@@ -1237,7 +1237,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/right_finger.stl": {
+    "meshes/robotiq/collision/right_finger.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/right_finger.stl",
@@ -1249,7 +1249,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/right_finger_tip.stl": {
+    "meshes/robotiq/collision/right_finger_tip.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/right_finger_tip.stl",
@@ -1261,7 +1261,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/right_inner_knuckle.stl": {
+    "meshes/robotiq/collision/right_inner_knuckle.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/right_inner_knuckle.stl",
@@ -1273,7 +1273,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/right_knuckle.stl": {
+    "meshes/robotiq/collision/right_knuckle.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/right_knuckle.stl",
@@ -1285,7 +1285,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/robotiq_base.stl": {
+    "meshes/robotiq/collision/robotiq_base.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/robotiq_base.stl",
@@ -1297,7 +1297,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/collision/ur_to_robotiq_adapter.stl": {
+    "meshes/robotiq/collision/ur_to_robotiq_adapter.stl": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/collision/2f_85/ur_to_robotiq_adapter.stl",
@@ -1309,7 +1309,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/left_finger.dae": {
+    "meshes/robotiq/visual/dae/left_finger.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_finger.dae",
@@ -1321,7 +1321,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/left_finger_tip.dae": {
+    "meshes/robotiq/visual/dae/left_finger_tip.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_finger_tip.dae",
@@ -1333,7 +1333,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/left_inner_knuckle.dae": {
+    "meshes/robotiq/visual/dae/left_inner_knuckle.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_inner_knuckle.dae",
@@ -1345,7 +1345,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/left_knuckle.dae": {
+    "meshes/robotiq/visual/dae/left_knuckle.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_knuckle.dae",
@@ -1357,7 +1357,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/right_finger.dae": {
+    "meshes/robotiq/visual/dae/right_finger.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_finger.dae",
@@ -1369,7 +1369,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/right_finger_tip.dae": {
+    "meshes/robotiq/visual/dae/right_finger_tip.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_finger_tip.dae",
@@ -1381,7 +1381,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/right_inner_knuckle.dae": {
+    "meshes/robotiq/visual/dae/right_inner_knuckle.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_inner_knuckle.dae",
@@ -1393,7 +1393,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/right_knuckle.dae": {
+    "meshes/robotiq/visual/dae/right_knuckle.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_knuckle.dae",
@@ -1405,7 +1405,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/robotiq_base.dae": {
+    "meshes/robotiq/visual/dae/robotiq_base.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/robotiq_base.dae",
@@ -1417,7 +1417,7 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/dae/ur_to_robotiq_adapter.dae": {
+    "meshes/robotiq/visual/dae/ur_to_robotiq_adapter.dae": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/ur_to_robotiq_adapter.dae",
@@ -1429,8 +1429,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/left_finger_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/left_finger.dae",
+    "meshes/robotiq/visual/obj/left_finger_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/left_finger.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_finger.dae",
@@ -1442,8 +1442,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/left_finger_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/left_finger.dae",
+    "meshes/robotiq/visual/obj/left_finger_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/left_finger.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_finger.dae",
@@ -1455,8 +1455,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/left_finger_tip_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/left_finger_tip.dae",
+    "meshes/robotiq/visual/obj/left_finger_tip_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/left_finger_tip.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_finger_tip.dae",
@@ -1468,8 +1468,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/left_finger_tip_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/left_finger_tip.dae",
+    "meshes/robotiq/visual/obj/left_finger_tip_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/left_finger_tip.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_finger_tip.dae",
@@ -1481,8 +1481,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/left_inner_knuckle_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/left_inner_knuckle.dae",
+    "meshes/robotiq/visual/obj/left_inner_knuckle_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/left_inner_knuckle.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_inner_knuckle.dae",
@@ -1494,8 +1494,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/left_inner_knuckle_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/left_inner_knuckle.dae",
+    "meshes/robotiq/visual/obj/left_inner_knuckle_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/left_inner_knuckle.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_inner_knuckle.dae",
@@ -1507,8 +1507,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/left_knuckle_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/left_knuckle.dae",
+    "meshes/robotiq/visual/obj/left_knuckle_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/left_knuckle.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/left_knuckle.dae",
@@ -1520,8 +1520,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/right_finger_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/right_finger.dae",
+    "meshes/robotiq/visual/obj/right_finger_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/right_finger.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_finger.dae",
@@ -1533,8 +1533,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/right_finger_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/right_finger.dae",
+    "meshes/robotiq/visual/obj/right_finger_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/right_finger.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_finger.dae",
@@ -1546,8 +1546,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/right_finger_tip_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/right_finger_tip.dae",
+    "meshes/robotiq/visual/obj/right_finger_tip_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/right_finger_tip.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_finger_tip.dae",
@@ -1559,8 +1559,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/right_finger_tip_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/right_finger_tip.dae",
+    "meshes/robotiq/visual/obj/right_finger_tip_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/right_finger_tip.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_finger_tip.dae",
@@ -1572,8 +1572,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/right_inner_knuckle_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/right_inner_knuckle.dae",
+    "meshes/robotiq/visual/obj/right_inner_knuckle_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/right_inner_knuckle.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_inner_knuckle.dae",
@@ -1585,8 +1585,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/right_inner_knuckle_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/right_inner_knuckle.dae",
+    "meshes/robotiq/visual/obj/right_inner_knuckle_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/right_inner_knuckle.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_inner_knuckle.dae",
@@ -1598,8 +1598,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/right_knuckle_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/right_knuckle.dae",
+    "meshes/robotiq/visual/obj/right_knuckle_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/right_knuckle.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/right_knuckle.dae",
@@ -1611,8 +1611,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/robotiq_base_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/robotiq_base.dae",
+    "meshes/robotiq/visual/obj/robotiq_base_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/robotiq_base.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/robotiq_base.dae",
@@ -1624,8 +1624,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/robotiq_base_0_lod.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/robotiq_base.dae",
+    "meshes/robotiq/visual/obj/robotiq_base_0_lod.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/robotiq_base.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/robotiq_base.dae",
@@ -1637,8 +1637,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/robotiq_base_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/robotiq_base.dae",
+    "meshes/robotiq/visual/obj/robotiq_base_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/robotiq_base.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/robotiq_base.dae",
@@ -1650,8 +1650,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/robotiq_base_1_lod.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/robotiq_base.dae",
+    "meshes/robotiq/visual/obj/robotiq_base_1_lod.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/robotiq_base.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/robotiq_base.dae",
@@ -1663,8 +1663,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/ur_to_robotiq_adapter_0.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/ur_to_robotiq_adapter.dae",
+    "meshes/robotiq/visual/obj/ur_to_robotiq_adapter_0.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/ur_to_robotiq_adapter.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/ur_to_robotiq_adapter.dae",
@@ -1676,8 +1676,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/ur_to_robotiq_adapter_0_lod.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/ur_to_robotiq_adapter.dae",
+    "meshes/robotiq/visual/obj/ur_to_robotiq_adapter_0_lod.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/ur_to_robotiq_adapter.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/ur_to_robotiq_adapter.dae",
@@ -1689,8 +1689,8 @@
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "meshes/robotiq_2f85/visual/obj/ur_to_robotiq_adapter_1.obj": {
-      "derived_from": "meshes/robotiq_2f85/visual/dae/ur_to_robotiq_adapter.dae",
+    "meshes/robotiq/visual/obj/ur_to_robotiq_adapter_1.obj": {
+      "derived_from": "meshes/robotiq/visual/dae/ur_to_robotiq_adapter.dae",
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/meshes/visual/2f_85/ur_to_robotiq_adapter.dae",
@@ -1792,7 +1792,7 @@
       "upstream_license_path": "licenses/olvx_descriptions_module/LICENSE",
       "upstream_license_sha256": "a590aacad300df8834ee80ce3658a8d31f5ca92e777ca86e6a42210d2554f16a"
     },
-    "meshes/sensors/nanoscan3/collision/NANS3_collision.stl": {
+    "meshes/sensors/lidar/collision/NANS3_collision.stl": {
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3_collision.stl",
@@ -1804,7 +1804,7 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/dae/NANS3.dae": {
+    "meshes/sensors/lidar/visual/dae/NANS3.dae": {
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1816,8 +1816,8 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/obj/NANS3_0.obj": {
-      "derived_from": "meshes/sensors/nanoscan3/visual/dae/NANS3.dae",
+    "meshes/sensors/lidar/visual/obj/NANS3_0.obj": {
+      "derived_from": "meshes/sensors/lidar/visual/dae/NANS3.dae",
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1829,8 +1829,8 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/obj/NANS3_1.obj": {
-      "derived_from": "meshes/sensors/nanoscan3/visual/dae/NANS3.dae",
+    "meshes/sensors/lidar/visual/obj/NANS3_1.obj": {
+      "derived_from": "meshes/sensors/lidar/visual/dae/NANS3.dae",
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1842,8 +1842,8 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/obj/NANS3_2.obj": {
-      "derived_from": "meshes/sensors/nanoscan3/visual/dae/NANS3.dae",
+    "meshes/sensors/lidar/visual/obj/NANS3_2.obj": {
+      "derived_from": "meshes/sensors/lidar/visual/dae/NANS3.dae",
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1855,8 +1855,8 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/obj/NANS3_3.obj": {
-      "derived_from": "meshes/sensors/nanoscan3/visual/dae/NANS3.dae",
+    "meshes/sensors/lidar/visual/obj/NANS3_3.obj": {
+      "derived_from": "meshes/sensors/lidar/visual/dae/NANS3.dae",
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1868,8 +1868,8 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/obj/NANS3_4.obj": {
-      "derived_from": "meshes/sensors/nanoscan3/visual/dae/NANS3.dae",
+    "meshes/sensors/lidar/visual/obj/NANS3_4.obj": {
+      "derived_from": "meshes/sensors/lidar/visual/dae/NANS3.dae",
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1881,8 +1881,8 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/obj/NANS3_5.obj": {
-      "derived_from": "meshes/sensors/nanoscan3/visual/dae/NANS3.dae",
+    "meshes/sensors/lidar/visual/obj/NANS3_5.obj": {
+      "derived_from": "meshes/sensors/lidar/visual/dae/NANS3.dae",
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1894,8 +1894,8 @@
       "upstream_license_path": "licenses/sick_safetyscanners2/LICENSE",
       "upstream_license_sha256": "fde704969142b7bbc84958e6f96777ca6d7e862a7cb2a3dbb2d7670c8c5e3876"
     },
-    "meshes/sensors/nanoscan3/visual/obj/NANS3_6.obj": {
-      "derived_from": "meshes/sensors/nanoscan3/visual/dae/NANS3.dae",
+    "meshes/sensors/lidar/visual/obj/NANS3_6.obj": {
+      "derived_from": "meshes/sensors/lidar/visual/dae/NANS3.dae",
       "upstream_project": "sick_safetyscanners2",
       "commit": "886a81af4bed1492e36033aa19338ef772155c2c",
       "upstream_path": "description/meshes/NANS3.dae",
@@ -1931,7 +1931,7 @@
       "upstream_license_path": "licenses/realsense-ros/LICENSE",
       "upstream_license_sha256": "7092398b52290edddcb41c6e2297f4c6343eb315ea6c83edfdbeea2a73adfbdb"
     },
-    "meshes/sensors/wrist_mount/collision/wristcam_mount_D405_robotiq.stl": {
+    "meshes/sensors/wrist_camera_mount/collision/wristcam_mount_D405_robotiq.stl": {
       "upstream_project": "franka_ros2",
       "commit": "e3dc9aca67ec0a8e0150bebe20ad6cbcf98fe50c",
       "upstream_path": "franka_description_extensions/franka_vision_and_manipulation_kit/meshes/collision/wristcam_mount_D405_robotiq.stl",
@@ -1943,7 +1943,7 @@
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
     },
-    "meshes/sensors/wrist_mount/visual/dae/wristcam_mount_D405_robotiq.dae": {
+    "meshes/sensors/wrist_camera_mount/visual/dae/wristcam_mount_D405_robotiq.dae": {
       "upstream_project": "franka_ros2",
       "commit": "e3dc9aca67ec0a8e0150bebe20ad6cbcf98fe50c",
       "upstream_path": "franka_description_extensions/franka_vision_and_manipulation_kit/meshes/visual/wristcam_mount_D405_robotiq.dae",
@@ -1955,8 +1955,8 @@
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
     },
-    "meshes/sensors/wrist_mount/visual/obj/wristcam_mount_D405_robotiq_0.obj": {
-      "derived_from": "meshes/sensors/wrist_mount/visual/dae/wristcam_mount_D405_robotiq.dae",
+    "meshes/sensors/wrist_camera_mount/visual/obj/wristcam_mount_D405_robotiq_0.obj": {
+      "derived_from": "meshes/sensors/wrist_camera_mount/visual/dae/wristcam_mount_D405_robotiq.dae",
       "upstream_project": "franka_ros2",
       "commit": "e3dc9aca67ec0a8e0150bebe20ad6cbcf98fe50c",
       "upstream_path": "franka_description_extensions/franka_vision_and_manipulation_kit/meshes/visual/wristcam_mount_D405_robotiq.dae",
@@ -1968,7 +1968,7 @@
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
     },
-    "meshes/sensors/zed_mini/collision/zedm.stl": {
+    "meshes/sensors/zed/collision/zedm.stl": {
       "upstream_project": "zed-ros2-description",
       "commit": "1aa88b319897311d2f33882a4abbc40da8d75ace",
       "upstream_path": "meshes/zedm.stl",
@@ -2209,14 +2209,14 @@
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
     },
-    "urdf/components/duo_mount/fr3_duo_mount.xacro": {
+    "urdf/components/duo_mount/duo_mount.xacro": {
       "upstream_project": "franka_description",
       "commit": "7aeeddc449edf8d62b594f9e36a81da53e7796f9",
       "upstream_path": "accessories/fr3_duo_mount_v0_3/fr3_duo_mount.xacro",
       "license": "Apache-2.0",
       "license_file": "LICENSE",
       "upstream_sha256": "a8f85ad1f35354db372cce7b20833653ca125465703baaa125f4f77769a37af1",
-      "sha256": "4e996d19749dafafd1c61640159c9356b46ccdb3187de4d43499348591e98015",
+      "sha256": "b617c86b304cdf0f58c3c1f678660487f72bc446e3949a1539cca5a009195d43",
       "modified": true,
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
@@ -2276,7 +2276,7 @@
       "license": "Apache-2.0",
       "license_file": "LICENSE",
       "upstream_sha256": "3c19225fa490120bb0276faa83b5d8dedab56d21fc0b64a677d5c61136fde81e",
-      "sha256": "e652d9c3bfdcc95ae6c97b34ae5317cd3e446522aef6342c33bee3fc0a9061b0",
+      "sha256": "7f6930648b05de7f3949061b10ef552641f0103ae575e49005618074d3e0e71b",
       "modified": true,
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
@@ -2317,7 +2317,7 @@
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
     },
-    "urdf/components/head/franka_head.xacro": {
+    "urdf/components/head/head.xacro": {
       "upstream_project": "franka_description",
       "commit": "7aeeddc449edf8d62b594f9e36a81da53e7796f9",
       "upstream_path": "accessories/franka_head_v0_2/franka_head.xacro",
@@ -2353,26 +2353,26 @@
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
     },
-    "urdf/components/robotiq_2f85/adapter.xacro": {
+    "urdf/components/robotiq/adapter.xacro": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/urdf/ur_to_robotiq_adapter.urdf.xacro",
       "license": "BSD-3-Clause",
       "license_file": "NOTICE",
       "upstream_sha256": "3d52ae3dbe23c20cea598c816fcc745acaed55b77c9e41b92ad55f0623d3d1d7",
-      "sha256": "98258bf6cca165b7fb116c48bd5a88bb80b34dfb75c286f9705e32edf1c8cc78",
+      "sha256": "8b46ecbca177ffa8090b1d3f6f8b16aeed24ebfca3957e3f3763e698ef2eb7e7",
       "modified": true,
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
     },
-    "urdf/components/robotiq_2f85/gripper.xacro": {
+    "urdf/components/robotiq/gripper.xacro": {
       "upstream_project": "ros2_robotiq_gripper",
       "commit": "5cede13bf15d66c016931e9b1da559599c982f9e",
       "upstream_path": "robotiq_description/urdf/robotiq_2f_85_macro.urdf.xacro",
       "license": "BSD-3-Clause",
       "license_file": "NOTICE",
       "upstream_sha256": "0c144283f72a2d75feb3d90cb49b3cea3f76e19e6026dd169651ec94a3c96fb3",
-      "sha256": "f53a997ad673e1a00b2758d998badb7efbbf94c231fd608f6cdf8152af1021a1",
+      "sha256": "96bf19f0c53a2b8712c6674632a050428d5b874eca4e9ced9cb05b1a2e52132e",
       "modified": true,
       "upstream_license_path": "licenses/ros2_robotiq_gripper/LICENSE",
       "upstream_license_sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8"
@@ -2396,19 +2396,19 @@
       "license": "Apache-2.0",
       "license_file": "NOTICE",
       "upstream_sha256": "a3466a1776fca1b6a0ba68cfc7b27ff87b10443e2ed15927a1a6eb6c9dd5f979",
-      "sha256": "16bbf87165c1d290d33fc10ce55b6b989125f6d1238c08bab92f105600921d87",
+      "sha256": "8fc8d1b5a04ab93d27fd2855903a5229aa389b32dc02ee0419377be376595f39",
       "modified": true,
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
     },
-    "urdf/components/sensors/nanoscan3.xacro": {
+    "urdf/components/sensors/lidar.xacro": {
       "upstream_project": "franka_ros2",
       "commit": "e3dc9aca67ec0a8e0150bebe20ad6cbcf98fe50c",
       "upstream_path": "franka_description_extensions/franka_mobile_sensors/robots/nanoscan3/nanoscan3/nanoscan3_macro.xacro",
       "license": "Apache-2.0",
       "license_file": "NOTICE",
       "upstream_sha256": "560d09f14ef788a0807b2f225b2a9b96c168c82205a9deb669b7604253dd045c",
-      "sha256": "2fabb0b692f8c54467a56ca132e0da374215c0a74c9cd98c367b697590d16f52",
+      "sha256": "fa0d7f163d22ea81d6ea53b3581b82583997d00a4737df623367fb02eaa679f0",
       "modified": true,
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
@@ -2456,7 +2456,7 @@
       "license": "Apache-2.0",
       "license_file": "NOTICE",
       "upstream_sha256": "9144eace382d0f6292eaccb5201ebb4abcd2e1d1679b350bb8e978c446f2f0a8",
-      "sha256": "7fa9978cb6a1a1079501b43d699554a1e16cea3c20cc8e99a503be7b8b354e8a",
+      "sha256": "0c4061ce5d87875a05b78a4b8c4701a66eba97987e2e4e906c2cee140bf8c015",
       "modified": true,
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
@@ -2468,7 +2468,7 @@
       "license": "Apache-2.0",
       "license_file": "NOTICE",
       "upstream_sha256": "7bc8259f00482089fcd80a0dba0cc54eebea50186c1b684ff70903e0dad1c1b9",
-      "sha256": "655867734d589ce9895b2ded7bc00f8e5bc1723047ff4cb33722de33097d4f71",
+      "sha256": "f8c0987331ae3d8ff209bea699f78fe15c8e536c639d06e6bfd461822e0e5ef4",
       "modified": true,
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
@@ -2480,7 +2480,7 @@
       "license": "Apache-2.0",
       "license_file": "NOTICE",
       "upstream_sha256": "f01c32b2b6b83e08d6cb5fe843900e11899b92c6d4afd8d88d633edcfa8d2245",
-      "sha256": "0138ee33dc95039c0ac8c440d9eb2f132d8669bc92492cf34b8d84cdf4641b81",
+      "sha256": "085ee732e06fb66fe4ac5625ce53ce5c96a270265241e4a5bc6eb5c842ed2ac7",
       "modified": true,
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
@@ -2497,7 +2497,7 @@
       "upstream_license_path": "licenses/franka_ros2/LICENSE",
       "upstream_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
     },
-    "urdf/components/sensors/zed_mini/materials.xacro": {
+    "urdf/components/sensors/zed/materials.xacro": {
       "upstream_project": "zed-ros2-description",
       "commit": "1aa88b319897311d2f33882a4abbc40da8d75ace",
       "upstream_path": "urdf/include/materials.urdf.xacro",
@@ -2509,26 +2509,26 @@
       "upstream_license_path": "licenses/zed-ros2-description/LICENSE",
       "upstream_license_sha256": "a427e18c20d55e736c7889b3f5e4b3e3babb1b4e5d49ee792e8a1932b9ee31c5"
     },
-    "urdf/components/sensors/zed_mini/zed_mini.xacro": {
+    "urdf/components/sensors/zed/zed.xacro": {
       "upstream_project": "zed-ros2-description",
       "commit": "1aa88b319897311d2f33882a4abbc40da8d75ace",
       "upstream_path": "urdf/zed_macro.urdf.xacro",
       "license": "Apache-2.0",
       "license_file": "NOTICE",
       "upstream_sha256": "672c05fd529a4382ec3079ba45cf9257f328e847b81d401e5df024899bbace52",
-      "sha256": "a6b8147caefc2aa6448b2eace9bc23ef9c90d944d518c77c7bd5a6dc64972b46",
+      "sha256": "a7945480e41dcde1c82efbb37af36945afc6ef314ac7659d9c566d25ad670eb6",
       "modified": true,
       "upstream_license_path": "licenses/zed-ros2-description/LICENSE",
       "upstream_license_sha256": "a427e18c20d55e736c7889b3f5e4b3e3babb1b4e5d49ee792e8a1932b9ee31c5"
     },
-    "urdf/components/spine/franka_spine.xacro": {
+    "urdf/components/spine/spine.xacro": {
       "upstream_project": "franka_description",
       "commit": "7aeeddc449edf8d62b594f9e36a81da53e7796f9",
       "upstream_path": "accessories/franka_spine_v0_1/franka_spine.xacro",
       "license": "Apache-2.0",
       "license_file": "LICENSE",
       "upstream_sha256": "71f88790400d371f765d6d79cf3454ebb101603f6320a9052780af4764e33925",
-      "sha256": "6713515852a5941e131ba86007bce08382a8e31616e4e0dfa26f4300777a18e7",
+      "sha256": "0e64d2ab1984728070146cea518a5ce43e506a641bd8001bcc2db586eb2ccb27",
       "modified": true,
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
@@ -2605,14 +2605,14 @@
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
     },
-    "urdf/components/tmr/tmrv0_2.xacro": {
+    "urdf/components/tmr/tmr.xacro": {
       "upstream_project": "franka_description",
       "commit": "7aeeddc449edf8d62b594f9e36a81da53e7796f9",
       "upstream_path": "robots/tmrv0_2/tmrv0_2.xacro",
       "license": "Apache-2.0",
       "license_file": "LICENSE",
       "upstream_sha256": "14f6538f79a66f20fdfb5e07ae0d2d78fc0f852d454a9e574a4f4f3b25bd9b9c",
-      "sha256": "7f5391b22a76877c116d9c00a841db81b8b640cff2aaafe5d1604a78757a8133",
+      "sha256": "5aaa32dee29fd252db8556f101c85a193059b2f8598cb066baf8bcc5d1ead89a",
       "modified": true,
       "upstream_license_path": "licenses/franka_description/LICENSE",
       "upstream_license_sha256": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6"
@@ -3377,11 +3377,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/left_finger.dae": {
+      "meshes/robotiq/visual/dae/left_finger.dae": {
         "source_sha256": "5fb9e5659c735e48eb55269da431cf61b3b7a6745922c1932a7adefb1db86dc3",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/left_finger_0.obj",
+            "file": "meshes/robotiq/visual/obj/left_finger_0.obj",
             "rgba": [
               0.031505,
               0.031505,
@@ -3393,7 +3393,7 @@
             "sha256": "398980cd4a4b63df7150238a1d05432b498f7828eeb73f6f4711e7dfe58c3283"
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/left_finger_1.obj",
+            "file": "meshes/robotiq/visual/obj/left_finger_1.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3406,11 +3406,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/left_finger_tip.dae": {
+      "meshes/robotiq/visual/dae/left_finger_tip.dae": {
         "source_sha256": "785ec7a83b4fc6357c211a39bb117833b1cfd4e9bccbef2efc7f35aeb2fdb92e",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/left_finger_tip_0.obj",
+            "file": "meshes/robotiq/visual/obj/left_finger_tip_0.obj",
             "rgba": [
               0.031505,
               0.031505,
@@ -3422,7 +3422,7 @@
             "sha256": "91b0797defc852601e283a08717329b5b905d9012548be27cca7e2a1213c9016"
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/left_finger_tip_1.obj",
+            "file": "meshes/robotiq/visual/obj/left_finger_tip_1.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3435,11 +3435,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/left_inner_knuckle.dae": {
+      "meshes/robotiq/visual/dae/left_inner_knuckle.dae": {
         "source_sha256": "2df009ef28868c90a4904370f5f4995c74ec84e0b8ca1371044e0ea669edcd71",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/left_inner_knuckle_0.obj",
+            "file": "meshes/robotiq/visual/obj/left_inner_knuckle_0.obj",
             "rgba": [
               0.031505,
               0.031505,
@@ -3451,7 +3451,7 @@
             "sha256": "49a041e572af33b853e368be2adf4933f4076b7a3b468f851d86866b5a2e711e"
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/left_inner_knuckle_1.obj",
+            "file": "meshes/robotiq/visual/obj/left_inner_knuckle_1.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3464,11 +3464,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/left_knuckle.dae": {
+      "meshes/robotiq/visual/dae/left_knuckle.dae": {
         "source_sha256": "1b82214363d9548f3562be70e25cd23217a304c72ccd37bc1551cf1a3a64029d",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/left_knuckle_0.obj",
+            "file": "meshes/robotiq/visual/obj/left_knuckle_0.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3481,11 +3481,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/right_finger.dae": {
+      "meshes/robotiq/visual/dae/right_finger.dae": {
         "source_sha256": "3b2245b5537eb596d7f8a4c64b12e3aedea46e365fc589019184d3b4200e664f",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/right_finger_0.obj",
+            "file": "meshes/robotiq/visual/obj/right_finger_0.obj",
             "rgba": [
               0.031505,
               0.031505,
@@ -3497,7 +3497,7 @@
             "sha256": "acde9297b40e173fd629ed5a8a82e1e6875ebdc4b13b41b98c4aad13bff4c528"
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/right_finger_1.obj",
+            "file": "meshes/robotiq/visual/obj/right_finger_1.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3510,11 +3510,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/right_finger_tip.dae": {
+      "meshes/robotiq/visual/dae/right_finger_tip.dae": {
         "source_sha256": "568371d25ddbcee8e432c0610bdcc7afcd1393d48d973eed92168e353eb4edf5",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/right_finger_tip_0.obj",
+            "file": "meshes/robotiq/visual/obj/right_finger_tip_0.obj",
             "rgba": [
               0.031505,
               0.031505,
@@ -3526,7 +3526,7 @@
             "sha256": "2134dc5193941706e1305430a5fcbe57290ebcd06d8c0662b20901802b923983"
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/right_finger_tip_1.obj",
+            "file": "meshes/robotiq/visual/obj/right_finger_tip_1.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3539,11 +3539,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/right_inner_knuckle.dae": {
+      "meshes/robotiq/visual/dae/right_inner_knuckle.dae": {
         "source_sha256": "4cc6de99e177773ba755805b58b67537c3af24b2fd8f3a1bf4bbced87d6240a5",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/right_inner_knuckle_0.obj",
+            "file": "meshes/robotiq/visual/obj/right_inner_knuckle_0.obj",
             "rgba": [
               0.031505,
               0.031505,
@@ -3555,7 +3555,7 @@
             "sha256": "b6675ae83f77ec706ffb3236257715a89b74244a12af1c9d276dcbc989ccf9f2"
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/right_inner_knuckle_1.obj",
+            "file": "meshes/robotiq/visual/obj/right_inner_knuckle_1.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3568,11 +3568,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/right_knuckle.dae": {
+      "meshes/robotiq/visual/dae/right_knuckle.dae": {
         "source_sha256": "532b6f6f8794883ff34995701036ca392461f26127757f92003db127693bc57c",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/right_knuckle_0.obj",
+            "file": "meshes/robotiq/visual/obj/right_knuckle_0.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3585,11 +3585,11 @@
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/robotiq_base.dae": {
+      "meshes/robotiq/visual/dae/robotiq_base.dae": {
         "source_sha256": "761a79d586a48d367d60f146ca77ef7d2821ad790f7b1b1c93b061ac59799267",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/robotiq_base_0.obj",
+            "file": "meshes/robotiq/visual/obj/robotiq_base_0.obj",
             "rgba": [
               0.031505,
               0.031505,
@@ -3600,12 +3600,12 @@
             "faces": 23476,
             "sha256": "98182bc7fe4a65347f778d30f33aa925bd0b2664ca2e44a3a4d5bcb4762380ce",
             "lod": {
-              "file": "meshes/robotiq_2f85/visual/obj/robotiq_base_0_lod.obj",
+              "file": "meshes/robotiq/visual/obj/robotiq_base_0_lod.obj",
               "sha256": "866f411e18a3b9048d46d140e9590ebd36ca1ed12f61b3ecc94bf4bde742042f"
             }
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/robotiq_base_1.obj",
+            "file": "meshes/robotiq/visual/obj/robotiq_base_1.obj",
             "rgba": [
               0.799103,
               0.799103,
@@ -3616,17 +3616,17 @@
             "faces": 5802,
             "sha256": "bb2ad88c4725b7c7c7235d09e40a7256c0e404d1bb4008fddb3b77f2842b1259",
             "lod": {
-              "file": "meshes/robotiq_2f85/visual/obj/robotiq_base_1_lod.obj",
+              "file": "meshes/robotiq/visual/obj/robotiq_base_1_lod.obj",
               "sha256": "1066c8b6d4d647c88227468891dfe18439ebd82031731fbd07f69616f394eb46"
             }
           }
         ]
       },
-      "meshes/robotiq_2f85/visual/dae/ur_to_robotiq_adapter.dae": {
+      "meshes/robotiq/visual/dae/ur_to_robotiq_adapter.dae": {
         "source_sha256": "ed326c745df2942d2efb8dd902ecfafa84c692d360a7c03ce9276ad491614ac4",
         "parts": [
           {
-            "file": "meshes/robotiq_2f85/visual/obj/ur_to_robotiq_adapter_0.obj",
+            "file": "meshes/robotiq/visual/obj/ur_to_robotiq_adapter_0.obj",
             "rgba": [
               0.04,
               0.04,
@@ -3637,12 +3637,12 @@
             "faces": 2565,
             "sha256": "ba0561d27a8e8b8889276cb9495b74eb53f305dac0eafa236e3e828680b959af",
             "lod": {
-              "file": "meshes/robotiq_2f85/visual/obj/ur_to_robotiq_adapter_0_lod.obj",
+              "file": "meshes/robotiq/visual/obj/ur_to_robotiq_adapter_0_lod.obj",
               "sha256": "c05a237044dfa423fc661e09241e95873941706ff79b994da2ca17f7786f74d3"
             }
           },
           {
-            "file": "meshes/robotiq_2f85/visual/obj/ur_to_robotiq_adapter_1.obj",
+            "file": "meshes/robotiq/visual/obj/ur_to_robotiq_adapter_1.obj",
             "rgba": [
               0.3,
               0.3,
@@ -3708,11 +3708,11 @@
           }
         ]
       },
-      "meshes/sensors/nanoscan3/visual/dae/NANS3.dae": {
+      "meshes/sensors/lidar/visual/dae/NANS3.dae": {
         "source_sha256": "4d898d8016d91c9b7affda2cad4e3367814e4e7e6ce2d16ad8ac12ce700191f5",
         "parts": [
           {
-            "file": "meshes/sensors/nanoscan3/visual/obj/NANS3_0.obj",
+            "file": "meshes/sensors/lidar/visual/obj/NANS3_0.obj",
             "rgba": [
               0.2,
               0.2,
@@ -3724,7 +3724,7 @@
             "sha256": "b70626370fe59c6765508e73ffe55c52601285ab8ec34a11b28b60f6685ff68f"
           },
           {
-            "file": "meshes/sensors/nanoscan3/visual/obj/NANS3_1.obj",
+            "file": "meshes/sensors/lidar/visual/obj/NANS3_1.obj",
             "rgba": [
               0.2,
               0.2,
@@ -3736,7 +3736,7 @@
             "sha256": "b115698f89bf1f730f0a51a99d902cac5348b096e6d96109e45bd3339f6475ad"
           },
           {
-            "file": "meshes/sensors/nanoscan3/visual/obj/NANS3_2.obj",
+            "file": "meshes/sensors/lidar/visual/obj/NANS3_2.obj",
             "rgba": [
               0.2,
               0.2,
@@ -3748,7 +3748,7 @@
             "sha256": "757ecec7d4cdbf771339e8dbd32ea8f28c0a674b86422178ae343799e33e0fb5"
           },
           {
-            "file": "meshes/sensors/nanoscan3/visual/obj/NANS3_3.obj",
+            "file": "meshes/sensors/lidar/visual/obj/NANS3_3.obj",
             "rgba": [
               0.2,
               0.2,
@@ -3760,7 +3760,7 @@
             "sha256": "b9a8660626b426b21718fc9528cfb44f87da705abf7e2e5aa6c6b3a16883d3d7"
           },
           {
-            "file": "meshes/sensors/nanoscan3/visual/obj/NANS3_4.obj",
+            "file": "meshes/sensors/lidar/visual/obj/NANS3_4.obj",
             "rgba": [
               0.2,
               0.2,
@@ -3772,7 +3772,7 @@
             "sha256": "f5e4167261a36714ce8e544a8d55c0e110058674efff885233673d34f5859ecb"
           },
           {
-            "file": "meshes/sensors/nanoscan3/visual/obj/NANS3_5.obj",
+            "file": "meshes/sensors/lidar/visual/obj/NANS3_5.obj",
             "rgba": [
               0.2,
               0.2,
@@ -3784,7 +3784,7 @@
             "sha256": "1adec0f823d0e0662d6df437f0d3b1fe88ad2c0e02a9d30d64fc4b25ea938a20"
           },
           {
-            "file": "meshes/sensors/nanoscan3/visual/obj/NANS3_6.obj",
+            "file": "meshes/sensors/lidar/visual/obj/NANS3_6.obj",
             "rgba": [
               0.2,
               0.2,
@@ -3797,11 +3797,11 @@
           }
         ]
       },
-      "meshes/sensors/wrist_mount/visual/dae/wristcam_mount_D405_robotiq.dae": {
+      "meshes/sensors/wrist_camera_mount/visual/dae/wristcam_mount_D405_robotiq.dae": {
         "source_sha256": "ab913a6b6606dd08a31fcad6f19a96fcc6f68e51ea96bc559f8360313a40f736",
         "parts": [
           {
-            "file": "meshes/sensors/wrist_mount/visual/obj/wristcam_mount_D405_robotiq_0.obj",
+            "file": "meshes/sensors/wrist_camera_mount/visual/obj/wristcam_mount_D405_robotiq_0.obj",
             "rgba": [
               0.031505,
               0.031505,

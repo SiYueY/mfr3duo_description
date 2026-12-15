@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mujocoinclude>
-  <geom name="left_fr3v2_1_link0_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_323283cfc728274b" group="5" contype="0" conaffinity="0" rgba="0.64629 0.64629 0.64629 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_ecffe7ce32541f72_lod" group="5" contype="0" conaffinity="0" rgba="0.0185002 0.0185002 0.0185002 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_9a2e73b64a10e99d_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_8940d2d45db4f19f" group="5" contype="0" conaffinity="0" rgba="1 0.947674 0.947674 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_c32963f4103d56f0" group="5" contype="0" conaffinity="0" rgba="0.953449 0.989899 0.932347 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_5_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_5f700e98b8a57ebd" group="5" contype="0" conaffinity="0" rgba="0.637271 0.637271 0.637271 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_6_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3084a810bb8cf292_lod" group="5" contype="0" conaffinity="0" rgba="1 0.07227160000000001 0.0395463 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_7_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_93e421be4b735d28" group="5" contype="0" conaffinity="0" rgba="0.87736 0.923579 0.934307 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_8_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_514454667885729d" group="5" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_9_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_69a6ad4f1e865230_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
-  <geom name="left_fr3v2_1_link0_visual_0_10_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_0f043e63ee6e361d_lod" group="5" contype="0" conaffinity="0" rgba="0.0382043 0.0497065 0.0561285 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_0" group="5" contype="0" conaffinity="0" rgba="0.64629 0.64629 0.64629 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_1_lod" group="5" contype="0" conaffinity="0" rgba="0.0185002 0.0185002 0.0185002 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_2_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_3" group="5" contype="0" conaffinity="0" rgba="1 0.947674 0.947674 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_4" group="5" contype="0" conaffinity="0" rgba="0.953449 0.989899 0.932347 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_5_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_5" group="5" contype="0" conaffinity="0" rgba="0.637271 0.637271 0.637271 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_6_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_6_lod" group="5" contype="0" conaffinity="0" rgba="1 0.07227160000000001 0.0395463 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_7_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_7" group="5" contype="0" conaffinity="0" rgba="0.87736 0.923579 0.934307 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_8_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_8" group="5" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_9_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_9_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+  <geom name="left_fr3v2_1_link0_visual_0_10_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link0_visual_10_lod" group="5" contype="0" conaffinity="0" rgba="0.0382043 0.0497065 0.0561285 1" />
 </mujocoinclude>

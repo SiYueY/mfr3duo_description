@@ -103,7 +103,7 @@ The following source-checkout-only diagnostic (0.001–60 s per run) is
 finite qualification code, not a distributed runtime or a teleoperation tool:
 
 ```bash
-MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1 uv run --locked python test/support/mjcf_runtime.py --variant vision_kit --profile learning --seconds 6 --output /tmp/mfr3duo-demo
+MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1 uv run --locked python test/support/mjcf_fixture.py --variant vision_kit --profile learning --seconds 6 --output /tmp/mfr3duo-demo
 ```
 
 Output files: `latest.npz` (latest modality values),

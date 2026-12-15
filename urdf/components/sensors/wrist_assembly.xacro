@@ -3,8 +3,8 @@
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
   <!-- Include RealSense D405 camera description -->
   <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/realsense/d405.urdf.xacro"/>
-  <xacro:include filename="$(find mfr3duo_description)/urdf/components/robotiq_2f85/gripper.xacro"/>
-  <xacro:include filename="$(find mfr3duo_description)/urdf/components/robotiq_2f85/adapter.xacro"/>
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/robotiq/gripper.xacro"/>
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/robotiq/adapter.xacro"/>
   <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/wrist_camera_mount.xacro"/>
   <xacro:macro name="robotiq_gripper_with_realsense_camera" params="prefix parent">
     <!-- Adapter -->

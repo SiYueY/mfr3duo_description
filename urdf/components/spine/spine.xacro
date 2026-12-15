@@ -4,7 +4,7 @@
   <xacro:include filename="$(find mfr3duo_description)/urdf/components/common/mechanics.xacro"/>
   <xacro:property name="spine_kinematics" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/spine/kinematics.yaml')}"/>
   <!-- The spine is attached to 'parent' and provides a mounting point for other components -->
-  <xacro:macro name="franka_spine" params="parent">
+  <xacro:macro name="spine" params="parent">
     <xacro:property name="inertials" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/spine/inertials.yaml')}"/>
     <joint name="franka_spine_fixed_joint" type="fixed">
       <parent link="${parent}"/>

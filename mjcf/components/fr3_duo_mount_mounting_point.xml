@@ -4,7 +4,7 @@
     <include file="components/shared/fr3_duo_mount_mounting_point_mechanics.xml" />
     <include file="components/fr3_duo_mount_origin.xml" />
     <include file="components/head_link.xml" />
-    <geom name="fr3_duo_mount_mounting_point_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_baa2152877bc7830_lod" group="5" contype="0" conaffinity="0" rgba="0.438325 0.438325 0.438325 1" />
-    <geom name="fr3_duo_mount_mounting_point_visual_1_0_lod" pos="0 0 0.068" quat="1 0 0 0" type="mesh" mesh="mesh_e20b5440a3f655c2_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    <geom name="fr3_duo_mount_mounting_point_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="duo_mount_mount_visual_0_lod" group="5" contype="0" conaffinity="0" rgba="0.438325 0.438325 0.438325 1" />
+    <geom name="fr3_duo_mount_mounting_point_visual_1_0_lod" pos="0 0 0.068" quat="1 0 0 0" type="mesh" mesh="duo_mount_cover_visual_0_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
   </body>
 </mujocoinclude>

@@ -2,15 +2,15 @@
 <mujocoinclude>
   <body name="head_link" pos="0.0 0.0 0.167" quat="1 0 0 0">
     <inertial pos="0 0 0" mass="0.350865" fullinertia="0.003020352 0.003067069 0.000160526 -2.194e-05 0.00016159 -5.8102e-05" />
-    <geom name="head_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_753868dc76a3fcdb" group="2" contype="0" conaffinity="0" rgba="1 0.985271 0.875571 1" />
-    <geom name="head_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_ce4ed82fe2fdb2e7" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+    <geom name="head_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="head_visual_0" group="2" contype="0" conaffinity="0" rgba="1 0.985271 0.875571 1" />
+    <geom name="head_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="head_collision" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
     <body name="head_camera_mounting_point" pos="0.042463788936189344 -0.014113 0.22352590079539492" quat="0.9366695614965711 0 0.3502144094206023 0">
       <inertial pos="0 0 0" mass="0.001" fullinertia="1e-07 1e-07 1e-07 0 0 0" />
       <body name="head_camera_link" pos="0.0 0.0 0.0" quat="1 0 0 0">
         <body name="head_camera_center" pos="0 0 0.01325" quat="1 0 0 0">
           <inertial pos="0.00705662255 0.0077707019 -2.110125e-05" mass="0.06" fullinertia="8.192179906792689e-05 7.896909394983569e-06 8.272566807909639e-05 0 0 0" />
-          <geom name="head_camera_center_visual_0" pos="0.0 0 0.0" quat="1 0 0 0" type="mesh" mesh="mesh_eb8498226a66a2f5" group="2" contype="0" conaffinity="0" rgba="0 0 0 1.0" />
-          <geom name="head_camera_center_collision_0" pos="0.0 0 0.0" quat="1 0 0 0" type="mesh" mesh="mesh_9aac3f961d35391c" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <geom name="head_camera_center_visual_0" pos="0.0 0 0.0" quat="1 0 0 0" type="mesh" mesh="zed_visual" group="2" contype="0" conaffinity="0" rgba="0 0 0 1.0" />
+          <geom name="head_camera_center_collision_0" pos="0.0 0 0.0" quat="1 0 0 0" type="mesh" mesh="zed_collision" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
           <body name="head_left_camera_frame" pos="0.0 0.0315 0" quat="1 0 0 0">
             <body name="head_left_camera_frame_optical" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5">
               <camera name="head_left_camera_frame_optical" quat="0 1 0 0" fovy="54.43222311461495" resolution="1280 720" />
@@ -21,10 +21,10 @@
               <camera name="head_right_camera_frame_optical" quat="0 1 0 0" fovy="54.43222311461495" resolution="1280 720" />
             </body>
           </body>
-          <geom name="head_camera_center_visual_0_lod" pos="0.0 0 0.0" quat="1 0 0 0" type="mesh" mesh="mesh_eb8498226a66a2f5" group="5" contype="0" conaffinity="0" rgba="0 0 0 1.0" />
+          <geom name="head_camera_center_visual_0_lod" pos="0.0 0 0.0" quat="1 0 0 0" type="mesh" mesh="zed_visual" group="5" contype="0" conaffinity="0" rgba="0 0 0 1.0" />
         </body>
       </body>
     </body>
-    <geom name="head_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_753868dc76a3fcdb_lod" group="5" contype="0" conaffinity="0" rgba="1 0.985271 0.875571 1" />
+    <geom name="head_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="head_visual_0_lod" group="5" contype="0" conaffinity="0" rgba="1 0.985271 0.875571 1" />
   </body>
 </mujocoinclude>

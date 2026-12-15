@@ -33,7 +33,7 @@ def qualify(P, fixture):
         "min_both_fraction": 0.99,
         "max_slip_m": 0.025,
     }
-    from support.mjcf_runtime import Robot
+    from support.mjcf_fixture import Robot
 
     a = m.MjModel.from_xml_path(str(M / "scene_vision_kit.xml"))
     r = Robot(a)

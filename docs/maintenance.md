@@ -16,6 +16,16 @@ STL in collision or visual/stl where appropriate. A mesh used for both
 purposes (e.g. ZED Mini) is stored once. The root manifest contains both
 provenance entries and the mesh_derivation mapping (schema 2).
 
+Use short component or product-family names for local directories and
+matching names for internal assembly Xacro files and macros. Preserve
+original mesh basenames, exact upstream provenance and product identities.
+Native mesh asset IDs follow component[_part]_{visual|collision}[_index][_lod].
+A source mesh used for distinct visual and collision roles has separate
+asset IDs when the native import parameters differ. These IDs, component
+paths and internal assembly macros are implementation details; the public
+model entry points, joint/body/link/frame/geom/site, actuator, sensor and
+reference-state names remain stable. Consumers should not bind to mesh IDs.
+
 The portable mechanical contract (Xacro/YAML) is authoritative for shared
 mechanical parameters. Native XML is reviewed against that contract;
 engine-specific actuators, solver settings and contacts remain native.
@@ -80,7 +90,7 @@ Run native tests with the locked environment:
 
 ```bash
 export MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1
-for suite in mjcf equivalence motion grasp shared_grasp runtime sensor_runtime; do
+for suite in mjcf equivalence motion grasp shared_grasp mjcf_fixture sensors; do
   uv run --locked python "test/test_${suite}.py" || exit 1
 done
 ```
@@ -93,5 +103,5 @@ colcon test-result --verbose to inspect the actual result.
 
 CI runs ROS and native jobs on push and pull request; the ROS job checks
 RViz startup in an isolated virtual display after installation. Source tools
-and tests (including test/support/mjcf_runtime.py) are not installed; use --package-root to validate a relocated
+and tests (including test/support/mjcf_fixture.py) are not installed; use --package-root to validate a relocated
 installed resource tree. Do not commit research logs or local environments.

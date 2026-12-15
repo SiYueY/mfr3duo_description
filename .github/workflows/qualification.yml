@@ -58,8 +58,8 @@ jobs:
           uv run --locked python test/test_motion.py
           uv run --locked python test/test_grasp.py
           uv run --locked python test/test_shared_grasp.py
-          uv run --locked python test/test_runtime.py
-          uv run --locked python test/test_sensor_runtime.py
+          uv run --locked python test/test_mjcf_fixture.py
+          uv run --locked python test/test_sensors.py
       - name: Standalone native relocation
         run: |
           root="$(mktemp -d)"

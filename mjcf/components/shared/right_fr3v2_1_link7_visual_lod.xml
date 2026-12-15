@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mujocoinclude>
-  <geom name="right_fr3v2_1_link7_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_04d25e5af99b82f0" group="5" contype="0" conaffinity="0" rgba="0.97093 1 0.998062 1" />
-  <geom name="right_fr3v2_1_link7_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_b9f795b050b04476_lod" group="5" contype="0" conaffinity="0" rgba="0.0185002 0.0185002 0.0185002 1" />
-  <geom name="right_fr3v2_1_link7_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_0a1dac05ef47068c_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
-  <geom name="right_fr3v2_1_link7_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_e3ba48ac5c6c8f56" group="5" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
-  <geom name="right_fr3v2_1_link7_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_cc73d7986c7d0a00" group="5" contype="0" conaffinity="0" rgba="0.966878 0.989899 0.967646 1" />
-  <geom name="right_fr3v2_1_link7_visual_0_5_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_88dc888ccc6660f0_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
-  <geom name="right_fr3v2_1_link7_visual_0_6_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_cffaa39865a59916_lod" group="5" contype="0" conaffinity="0" rgba="0.0382043 0.0497065 0.0561285 1" />
+  <geom name="right_fr3v2_1_link7_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link7_visual_0" group="5" contype="0" conaffinity="0" rgba="0.97093 1 0.998062 1" />
+  <geom name="right_fr3v2_1_link7_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link7_visual_1_lod" group="5" contype="0" conaffinity="0" rgba="0.0185002 0.0185002 0.0185002 1" />
+  <geom name="right_fr3v2_1_link7_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link7_visual_2_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+  <geom name="right_fr3v2_1_link7_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link7_visual_3" group="5" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
+  <geom name="right_fr3v2_1_link7_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link7_visual_4" group="5" contype="0" conaffinity="0" rgba="0.966878 0.989899 0.967646 1" />
+  <geom name="right_fr3v2_1_link7_visual_0_5_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link7_visual_5_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+  <geom name="right_fr3v2_1_link7_visual_0_6_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link7_visual_6_lod" group="5" contype="0" conaffinity="0" rgba="0.0382043 0.0497065 0.0561285 1" />
 </mujocoinclude>

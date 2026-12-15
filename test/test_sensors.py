@@ -16,7 +16,7 @@ p = argparse.ArgumentParser()
 p.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
 args, rest = p.parse_known_args()
 ROOT = args.package_root.resolve()
-from support.mjcf_runtime import Robot, run
+from support.mjcf_fixture import Robot, run
 
 
 class SensorTest(unittest.TestCase):
