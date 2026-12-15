@@ -28,7 +28,7 @@ upstream materials retain their respective licenses.
 
 MJCF visual meshes are material-separated, triangulated derivatives of the
 original geometry; optional simplified LOD meshes are further adaptations.
-Their upstream notices and licenses apply. See mjcf/mesh_sources.json for
+Their upstream notices and licenses apply. See ASSET_MANIFEST.json for
 the source-to-derived-mesh mapping. No new hardware geometry is claimed.
 
 ASSET_MANIFEST.json records per-file source identities, licenses, hashes

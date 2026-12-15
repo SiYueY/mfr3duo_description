@@ -6,7 +6,7 @@
     <link name="${prefix}_wrist_camera_mount_casing_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/wrist_mount/visual/wristcam_mount_D405_robotiq.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/wrist_mount/visual/dae/wristcam_mount_D405_robotiq.dae"/>
         </geometry>
       </visual>
       <collision>

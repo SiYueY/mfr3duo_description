@@ -14,7 +14,7 @@
     <link name="${namespace}_body_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/imu/olv-imu01.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/imu/visual/dae/olv-imu01.dae"/>
         </geometry>
       </visual>
       <collision>

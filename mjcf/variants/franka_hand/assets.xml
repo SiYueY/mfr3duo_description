@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mujocoinclude>
   <asset>
-    <mesh name="mesh_150c04b708b9be36" file="meshes/franka_hand__visual__hand_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_1c69abbcaa7eb251" file="meshes/franka_hand__visual__hand_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_35952e60fe5cb628" file="meshes/franka_hand__visual__hand_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_488de4a1e3d691c4" file="meshes/franka_hand__visual__finger_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_75f3a812f6ba12aa" file="meshes/franka_hand__visual__hand_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_150c04b708b9be36" file="../meshes/franka_hand/visual/obj/hand_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_1c69abbcaa7eb251" file="../meshes/franka_hand/visual/obj/hand_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_35952e60fe5cb628" file="../meshes/franka_hand/visual/obj/hand_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_488de4a1e3d691c4" file="../meshes/franka_hand/visual/obj/finger_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_75f3a812f6ba12aa" file="../meshes/franka_hand/visual/obj/hand_2.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_8edfe603fa78fe64" file="../meshes/franka_hand/collision/hand.stl" scale="1 1 1" />
-    <mesh name="mesh_92397edce75755e4" file="meshes/franka_hand__visual__hand_4.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_c8509bb04e4f14db" file="meshes/franka_hand__visual__finger_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_75f3a812f6ba12aa_lod" file="meshes/franka_hand__visual__hand_2_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_92397edce75755e4" file="../meshes/franka_hand/visual/obj/hand_4.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_c8509bb04e4f14db" file="../meshes/franka_hand/visual/obj/finger_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_75f3a812f6ba12aa_lod" file="../meshes/franka_hand/visual/obj/hand_2_lod.obj" scale="1 1 1" inertia="shell" />
   </asset>
 </mujocoinclude>

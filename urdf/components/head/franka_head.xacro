@@ -8,7 +8,7 @@
     <link name="head_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/head/visual/franka_head.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/head/visual/dae/franka_head.dae"/>
         </geometry>
       </visual>
       <collision>

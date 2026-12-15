@@ -6,11 +6,22 @@
 | :--- | :--- |
 | urdf/components, config | Mechanical Xacro sources and YAML |
 | urdf/mfr3duo_*.urdf | Generated static descriptions |
-| mjcf/components, mjcf/variants | Independently maintained native XML |
-| meshes | Original attributed geometry |
-| mjcf/meshes | Material-separated OBJ and optional LOD |
-| ASSET_MANIFEST.json | Upstream identity, license and hashes |
-| mjcf/mesh_sources.json | Source-to-derived mesh relationship |
+| mjcf/components, mjcf/variants | Native XML, common variant fragments in components/shared |
+| meshes | Component geometry: visual/dae, visual/obj, visual/stl where needed, collision |
+| ASSET_MANIFEST.json | Upstream identity, license, hashes and mesh derivation |
+
+Mesh files are organized by component and purpose. DAE sources live in
+visual/dae, material-separated OBJ and LOD in visual/obj, and original
+STL in collision or visual/stl where appropriate. A mesh used for both
+purposes (e.g. ZED Mini) is stored once. The root manifest contains both
+provenance entries and the mesh_derivation mapping (schema 2).
+
+The portable mechanical contract (Xacro/YAML) is authoritative for shared
+mechanical parameters. Native XML is reviewed against that contract;
+engine-specific actuators, solver settings and contacts remain native.
+Native assembly variants share common XML fragments without a generator
+or runtime abstraction. Left/right naming and variant-specific tool and
+sensor assembly are explicit to preserve the public model contract.
 
 Review both formats when changing transforms, inertias, joint limits,
 mimic relations or collision geometry. Do not bulk regenerate over
@@ -44,6 +55,10 @@ uv run --locked python test/test_equivalence.py
 
 The mesh tool builds in a temporary directory, reproduces indexed OBJ
 and LOD, and checks exact hashes without modifying committed assets.
+For a new or changed DAE, use the converter to generate candidate files
+in a separate directory; review the material table, geometry and LOD
+before updating the asset manifest and model references. Do not infer
+redistribution permission from a matching digest.
 Source COLLADA coordinates are preserved rather than applying Assimp's
 default up-axis correction. Retain original license text and change
 notices when updating source assets.
@@ -53,7 +68,7 @@ notices when updating source assets.
 | Gate | Scope |
 | :--- | :--- |
 | ROS description and physics contract | Static generation, model structure, limits and inertia |
-| Native model and equivalence | Three variants, 300 poses, 34,900 frame comparisons |
+| Native model and equivalence | Three variants, 300 poses, 34,900 frame comparisons; direct axis, range, mimic, reference state, collision geometry and visual-source checks |
 | Native motion | 21 physical cases |
 | Grasp and shared grasp | Known-pose free-body fixtures |
 | Runtime and sensors | Input validation, fault injection, CPU sensor outputs |
@@ -74,6 +89,7 @@ MFR3DUO_MJCF_PYTHON to the checkout's .venv/bin/python.
 The default ROS build does not require MuJoCo. Run
 colcon test-result --verbose to inspect the actual result.
 
-CI runs ROS and native jobs on push and pull request. Source tools
+CI runs ROS and native jobs on push and pull request; the ROS job checks
+RViz startup in an isolated virtual display after installation. Source tools
 and tests are not installed; use --package-root to validate a relocated
 installed resource tree. Do not commit research logs or local environments.

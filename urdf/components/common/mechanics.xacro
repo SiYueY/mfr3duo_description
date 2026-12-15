@@ -34,7 +34,7 @@
     <link name="${prefix}${name}">
       <visual name="${prefix}${name}_visual">
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/fr3/visual/${name}.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/${name}.dae"/>
         </geometry>
       </visual>
       <collision name="${prefix}${name}_collision">

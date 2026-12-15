@@ -21,7 +21,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/tmr/visual/tmrv0_2.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/tmr/visual/dae/tmrv0_2.dae"/>
         </geometry>
         <material name="white">
           <color rgba="1.0 1.0 1.0 1.0"/>

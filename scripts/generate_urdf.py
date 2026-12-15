@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Generate the three static URDFs from the single canonical Xacro entry."""
+
 import argparse
 import os
-from pathlib import Path
 import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
+from pathlib import Path
 
 CONFIGURATIONS = ("base", "vision_kit", "franka_hand")
 HEADER = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Generated from mfr3duo.urdf.xacro; do not edit. -->\n'
@@ -13,8 +14,15 @@ HEADER = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Generated from mfr3duo.ur
 
 def expand(root, configuration, env):
     run = subprocess.run(
-        ["xacro", str(root / "urdf/mfr3duo.urdf.xacro"), f"configuration:={configuration}"],
-        env=env, check=True, stdout=subprocess.PIPE, text=True,
+        [
+            "xacro",
+            str(root / "urdf/mfr3duo.urdf.xacro"),
+            f"configuration:={configuration}",
+        ],
+        env=env,
+        check=True,
+        stdout=subprocess.PIPE,
+        text=True,
     )
     robot = ET.fromstring(run.stdout)
     ET.indent(robot, space="  ")
@@ -46,7 +54,9 @@ def generate(root, check=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument(
+        "--package-root", type=Path, default=Path(__file__).resolve().parents[1]
+    )
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     generate(args.package_root, args.check)

@@ -17,7 +17,7 @@
     <link name="franka_spine">
       <visual name="franka_spine_visual">
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/spine/visual/franka_spine.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/spine/visual/dae/franka_spine.dae"/>
         </geometry>
       </visual>
       <collision name="franka_spine_collision">

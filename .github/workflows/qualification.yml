@@ -14,11 +14,15 @@ jobs:
       - name: Install ROS dependencies
         run: |
           apt-get update
-          apt-get install -y python3-colcon-common-extensions python3-numpy python3-yaml ros-humble-xacro ros-humble-urdf
+          apt-get install -y python3-colcon-common-extensions python3-numpy python3-yaml python3-rosdep ros-humble-urdf xvfb xauth libgl1-mesa-dri
+          if [ ! -f /etc/ros/rosdep/sources.list.d/20-default.list ]; then rosdep init; fi
+          rosdep update --rosdistro humble
+          rosdep install --from-paths . --ignore-src --rosdistro humble -y
       - name: Build, test and check installed resources
         shell: bash
         run: |
           source /opt/ros/humble/setup.bash
+          python3 scripts/generate_urdf.py --check
           colcon build --base-paths . --packages-select mfr3duo_description
           colcon test --base-paths . --packages-select mfr3duo_description
           colcon test-result --verbose
@@ -26,6 +30,7 @@ jobs:
           root="$(ros2 pkg prefix --share mfr3duo_description)"
           for v in base vision_kit franka_hand; do check_urdf "$root/urdf/mfr3duo_$v.urdf"; done
           python3 scripts/verify_assets.py --package-root "$root"
+          python3 test/test_display.py --package-root "$root"
   native:
     runs-on: ubuntu-22.04
     env:
@@ -55,3 +60,10 @@ jobs:
           uv run --locked python test/test_shared_grasp.py
           uv run --locked python test/test_runtime.py
           uv run --locked python test/test_sensor_runtime.py
+      - name: Standalone native relocation
+        run: |
+          root="$(mktemp -d)"
+          cp -a meshes mjcf urdf config examples ASSET_MANIFEST.json LICENSE NOTICE "$root/"
+          uv run --locked python scripts/verify_assets.py --package-root "$root"
+          uv run --locked python test/test_mjcf.py --package-root "$root"
+          uv run --locked python test/test_equivalence.py --package-root "$root"

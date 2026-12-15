@@ -1,11 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mujocoinclude>
   <body name="fr3_duo_mount_mounting_point" pos="0 0 0" quat="1 0 0 0">
-    <inertial pos="-0.011817 -0.00005 0.044431" mass="4.093846" fullinertia="0.0224318121 0.0164193182 0.0217407036 1.38076e-06 -0.0015719371 -1.442621e-06" />
-    <geom name="fr3_duo_mount_mounting_point_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_baa2152877bc7830" group="2" contype="0" conaffinity="0" rgba="0.438325 0.438325 0.438325 1" />
-    <geom name="fr3_duo_mount_mounting_point_visual_1_0" pos="0 0 0.068" quat="1 0 0 0" type="mesh" mesh="mesh_e20b5440a3f655c2" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" />
-    <geom name="fr3_duo_mount_mounting_point_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_be30992c401148b2" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
-    <geom name="fr3_duo_mount_mounting_point_collision_1" pos="0 0 0.068" quat="1 0 0 0" type="mesh" mesh="mesh_1e9151a11b5a1e28" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+    <include file="components/shared/fr3_duo_mount_mounting_point_mechanics.xml" />
     <include file="components/fr3_duo_mount_origin.xml" />
     <include file="components/head_link.xml" />
     <geom name="fr3_duo_mount_mounting_point_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_baa2152877bc7830_lod" group="5" contype="0" conaffinity="0" rgba="0.438325 0.438325 0.438325 1" />

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <geom name="right_fr3v2_1_link6_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_90b210c27d1459cf" group="5" contype="0" conaffinity="0" rgba="0.97093 1 0.998062 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_0d47326b82271025" group="5" contype="0" conaffinity="0" rgba="0.0174604 0.40908 0.750239 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_4b5fe6d1eaed391c" group="5" contype="0" conaffinity="0" rgba="0.142461 0.555134 0.0485008 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_5e1aec00e4ac12b6" group="5" contype="0" conaffinity="0" rgba="0.703251 0.050031 0.073112 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_0dc5830bb7c75e9d" group="5" contype="0" conaffinity="0" rgba="0.87736 0.923579 0.934307 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_5_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_81df9d41bd158a1d" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_6_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d083ef22455386e4" group="5" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_7_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3cb9d9a48699d076" group="5" contype="0" conaffinity="0" rgba="0.966878 0.989899 0.967645 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_8_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_92c30cdef0986fe7_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+  <geom name="right_fr3v2_1_link6_visual_0_9_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_85be4f0b627b98b4_lod" group="5" contype="0" conaffinity="0" rgba="0.0382043 0.0497065 0.0561285 1" />
+</mujocoinclude>

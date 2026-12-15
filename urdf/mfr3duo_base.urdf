@@ -5,7 +5,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/tmr/visual/tmrv0_2.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/tmr/visual/dae/tmrv0_2.dae" />
       </geometry>
       <material name="white">
         <color rgba="1.0 1.0 1.0 1.0" />
@@ -398,7 +398,7 @@
   <link name="franka_spine">
     <visual name="franka_spine_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/spine/visual/franka_spine.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/spine/visual/dae/franka_spine.dae" />
       </geometry>
     </visual>
     <collision name="franka_spine_collision">
@@ -422,13 +422,13 @@
   <link name="fr3_duo_mount_mounting_point">
     <visual>
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/fr3_duo_mount.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/dae/fr3_duo_mount.dae" />
       </geometry>
     </visual>
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0.068" />
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/fr3_duo_cover.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/dae/fr3_duo_cover.dae" />
       </geometry>
     </visual>
     <collision>
@@ -475,7 +475,7 @@
   <link name="head_link">
     <visual>
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/head/visual/franka_head.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/head/visual/dae/franka_head.dae" />
       </geometry>
     </visual>
     <collision>
@@ -520,7 +520,7 @@
   <link name="left_fr3v2_1_link0">
     <visual name="left_fr3v2_1_link0_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link0.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link0.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link0_collision">
@@ -551,7 +551,7 @@
   <link name="left_fr3v2_1_link1">
     <visual name="left_fr3v2_1_link1_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link1.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link1.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link1_collision">
@@ -591,7 +591,7 @@
   <link name="left_fr3v2_1_link2">
     <visual name="left_fr3v2_1_link2_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link2.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link2.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link2_collision">
@@ -631,7 +631,7 @@
   <link name="left_fr3v2_1_link3">
     <visual name="left_fr3v2_1_link3_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link3.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link3.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link3_collision">
@@ -671,7 +671,7 @@
   <link name="left_fr3v2_1_link4">
     <visual name="left_fr3v2_1_link4_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link4.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link4.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link4_collision">
@@ -711,7 +711,7 @@
   <link name="left_fr3v2_1_link5">
     <visual name="left_fr3v2_1_link5_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link5.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link5.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link5_collision">
@@ -751,7 +751,7 @@
   <link name="left_fr3v2_1_link6">
     <visual name="left_fr3v2_1_link6_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link6.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link6.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link6_collision">
@@ -777,7 +777,7 @@
   <link name="left_fr3v2_1_link7">
     <visual name="left_fr3v2_1_link7_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link7.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link7.dae" />
       </geometry>
     </visual>
     <collision name="left_fr3v2_1_link7_collision">
@@ -820,7 +820,7 @@
   <link name="right_fr3v2_1_link0">
     <visual name="right_fr3v2_1_link0_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link0.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link0.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link0_collision">
@@ -851,7 +851,7 @@
   <link name="right_fr3v2_1_link1">
     <visual name="right_fr3v2_1_link1_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link1.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link1.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link1_collision">
@@ -891,7 +891,7 @@
   <link name="right_fr3v2_1_link2">
     <visual name="right_fr3v2_1_link2_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link2.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link2.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link2_collision">
@@ -931,7 +931,7 @@
   <link name="right_fr3v2_1_link3">
     <visual name="right_fr3v2_1_link3_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link3.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link3.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link3_collision">
@@ -971,7 +971,7 @@
   <link name="right_fr3v2_1_link4">
     <visual name="right_fr3v2_1_link4_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link4.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link4.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link4_collision">
@@ -1011,7 +1011,7 @@
   <link name="right_fr3v2_1_link5">
     <visual name="right_fr3v2_1_link5_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link5.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link5.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link5_collision">
@@ -1051,7 +1051,7 @@
   <link name="right_fr3v2_1_link6">
     <visual name="right_fr3v2_1_link6_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link6.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link6.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link6_collision">
@@ -1077,7 +1077,7 @@
   <link name="right_fr3v2_1_link7">
     <visual name="right_fr3v2_1_link7_visual">
       <geometry>
-        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link7.dae" />
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/dae/link7.dae" />
       </geometry>
     </visual>
     <collision name="right_fr3v2_1_link7_collision">

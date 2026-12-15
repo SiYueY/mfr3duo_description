@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Regression tests for the standalone description package."""
+
 import argparse
-from collections import Counter
 import math
 import os
-from pathlib import Path
 import subprocess
 import sys
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from collections import Counter
+from pathlib import Path
 
 import yaml
 
@@ -27,8 +28,12 @@ def parsed(variant):
 
 
 def semantic(element):
-    return (element.tag, tuple(sorted(element.attrib.items())),
-            (element.text or "").strip(), tuple(semantic(c) for c in element))
+    return (
+        element.tag,
+        tuple(sorted(element.attrib.items())),
+        (element.text or "").strip(),
+        tuple(semantic(c) for c in element),
+    )
 
 
 class DescriptionTest(unittest.TestCase):
@@ -43,7 +48,10 @@ class DescriptionTest(unittest.TestCase):
                 jnames = {e.attrib["name"] for e in joints}
                 self.assertEqual(len(names), len(links))
                 self.assertEqual(len(jnames), len(joints))
-                parents = {e.find("child").attrib["link"]: e.find("parent").attrib["link"] for e in joints}
+                parents = {
+                    e.find("child").attrib["link"]: e.find("parent").attrib["link"]
+                    for e in joints
+                }
                 self.assertEqual(len(parents), len(joints))
                 self.assertEqual(names - parents.keys(), {"base_link"})
                 for child, parent in parents.items():
@@ -57,13 +65,20 @@ class DescriptionTest(unittest.TestCase):
                     self.assertEqual(parent, "base_link")
                 uris = {e.attrib["filename"] for e in root.iter("mesh")}
                 self.assertEqual(
-                    (len(links), len(joints), sum(e.get("type") != "fixed" for e in joints),
-                     len(root.findall("joint/mimic")), len(uris),
-                     len(root.findall("link/collision")), len(root.findall("link/inertial"))),
-                    expected)
+                    (
+                        len(links),
+                        len(joints),
+                        sum(e.get("type") != "fixed" for e in joints),
+                        len(root.findall("joint/mimic")),
+                        len(uris),
+                        len(root.findall("link/collision")),
+                        len(root.findall("link/inertial")),
+                    ),
+                    expected,
+                )
                 for uri in uris:
                     self.assertTrue(uri.startswith(PREFIX), uri)
-                    path = ROOT / uri[len(PREFIX):]
+                    path = ROOT / uri[len(PREFIX) :]
                     self.assertTrue(path.is_file(), str(path))
                     self.assertTrue(path.resolve().is_relative_to(ROOT.resolve()))
                     used.add(path.resolve())
@@ -75,14 +90,23 @@ class DescriptionTest(unittest.TestCase):
                     if j.get("type") in ("revolute", "prismatic"):
                         lim = j.find("limit")
                         self.assertIsNotNone(lim)
-                        self.assertLessEqual(float(lim.get("lower")), float(lim.get("upper")))
+                        self.assertLessEqual(
+                            float(lim.get("lower")), float(lim.get("upper"))
+                        )
                 for m in root.findall("link/inertial/mass"):
                     self.assertTrue(math.isfinite(float(m.get("value"))))
                     self.assertGreater(float(m.get("value")), 0)
                 self.assertFalse(root.findall(".//ros2_control"))
                 self.assertFalse(root.findall(".//gazebo"))
                 self.assertFalse(any(n.endswith("_sc") for n in names))
-        self.assertEqual(used, {p.resolve() for p in (ROOT / "meshes").rglob("*") if p.is_file()})
+        self.assertEqual(
+            used,
+            {
+                p.resolve()
+                for p in (ROOT / "meshes").rglob("*")
+                if p.is_file() and p.suffix in (".dae", ".stl")
+            },
+        )
         self.assertEqual(len(used), 57)
 
     def test_sensor_profile(self):
@@ -95,9 +119,17 @@ class DescriptionTest(unittest.TestCase):
         streams = [s for d in profile["devices"] for s in d["streams"]]
         self.assertEqual(len(streams), 18)
         self.assertEqual(len({s["id"] for s in streams}), 18)
-        self.assertEqual(Counter(o for s in streams for o in s["outputs"]),
-                         {"rgb": 8, "depth": 7, "range_scan": 2, "point_cloud": 2,
-                          "linear_acceleration": 1, "angular_velocity": 1})
+        self.assertEqual(
+            Counter(o for s in streams for o in s["outputs"]),
+            {
+                "rgb": 8,
+                "depth": 7,
+                "range_scan": 2,
+                "point_cloud": 2,
+                "linear_acceleration": 1,
+                "angular_velocity": 1,
+            },
+        )
         for s in streams:
             self.assertIn(s["frame_id"], frames)
             if "intrinsics" in s:
@@ -124,16 +156,36 @@ class DescriptionTest(unittest.TestCase):
             cmd = ["xacro", str(ROOT / "urdf/mfr3duo.urdf.xacro")]
             for v in VARIANTS:
                 with self.subTest(variant=v):
-                    run = subprocess.run(cmd + [f"configuration:={v}"], env=env,
-                                         text=True, capture_output=True, check=True)
-                    self.assertEqual(semantic(ET.fromstring(run.stdout)), semantic(parsed(v)))
-                    deps = subprocess.run(cmd + ["--deps", f"configuration:={v}"], env=env,
-                                          text=True, capture_output=True, check=True)
+                    run = subprocess.run(
+                        cmd + [f"configuration:={v}"],
+                        env=env,
+                        text=True,
+                        capture_output=True,
+                        check=True,
+                    )
+                    self.assertEqual(
+                        semantic(ET.fromstring(run.stdout)), semantic(parsed(v))
+                    )
+                    deps = subprocess.run(
+                        cmd + ["--deps", f"configuration:={v}"],
+                        env=env,
+                        text=True,
+                        capture_output=True,
+                        check=True,
+                    )
                     for f in deps.stdout.split():
-                        self.assertTrue(Path(f).resolve().is_relative_to(ROOT.resolve()), f)
-            default = subprocess.run(cmd, env=env, text=True, capture_output=True, check=True)
-            self.assertEqual(semantic(ET.fromstring(default.stdout)), semantic(parsed("vision_kit")))
-            invalid = subprocess.run(cmd + ["configuration:=invalid"], env=env, capture_output=True)
+                        self.assertTrue(
+                            Path(f).resolve().is_relative_to(ROOT.resolve()), f
+                        )
+            default = subprocess.run(
+                cmd, env=env, text=True, capture_output=True, check=True
+            )
+            self.assertEqual(
+                semantic(ET.fromstring(default.stdout)), semantic(parsed("vision_kit"))
+            )
+            invalid = subprocess.run(
+                cmd + ["configuration:=invalid"], env=env, capture_output=True
+            )
             self.assertNotEqual(invalid.returncode, 0)
 
 

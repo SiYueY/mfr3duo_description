@@ -8,13 +8,13 @@
     <link name="fr3_duo_mount_mounting_point">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/fr3_duo_mount.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/dae/fr3_duo_mount.dae"/>
         </geometry>
       </visual>
       <visual>
         <origin xyz="0 0 0.068" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/fr3_duo_cover.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/dae/fr3_duo_cover.dae"/>
         </geometry>
       </visual>
       <collision>

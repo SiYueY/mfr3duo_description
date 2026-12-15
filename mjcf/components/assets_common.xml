@@ -1,102 +1,102 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mujocoinclude>
   <asset>
-    <mesh name="mesh_04d25e5af99b82f0" file="meshes/fr3__visual__link7_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_0a1dac05ef47068c" file="meshes/fr3__visual__link7_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_0d47326b82271025" file="meshes/fr3__visual__link6_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_0dc5830bb7c75e9d" file="meshes/fr3__visual__link6_4.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_0f043e63ee6e361d" file="meshes/fr3__visual__link0_10.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_15dfae7fdf832c67" file="meshes/fr3__visual__link3_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_04d25e5af99b82f0" file="../meshes/fr3/visual/obj/link7_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0a1dac05ef47068c" file="../meshes/fr3/visual/obj/link7_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0d47326b82271025" file="../meshes/fr3/visual/obj/link6_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0dc5830bb7c75e9d" file="../meshes/fr3/visual/obj/link6_4.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0f043e63ee6e361d" file="../meshes/fr3/visual/obj/link0_10.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_15dfae7fdf832c67" file="../meshes/fr3/visual/obj/link3_2.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_187a5930d1bd53e9" file="../meshes/fr3/collision/link4.stl" scale="1 1 1" />
-    <mesh name="mesh_19aa44c417aa9d5a" file="meshes/spine__visual__franka_spine_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_1a2c136662e492e4" file="meshes/tmr__visual__tmrv0_2_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_1bcca9bcf95eedc8" file="meshes/spine__visual__franka_spine_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_19aa44c417aa9d5a" file="../meshes/spine/visual/obj/franka_spine_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_1a2c136662e492e4" file="../meshes/tmr/visual/obj/tmrv0_2_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_1bcca9bcf95eedc8" file="../meshes/spine/visual/obj/franka_spine_0.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_1e9151a11b5a1e28" file="../meshes/duo_mount/collision/fr3_duo_cover.stl" scale="1 1 1" />
-    <mesh name="mesh_28fd1e9405977aa8" file="meshes/fr3__visual__link2_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_3084a810bb8cf292" file="meshes/fr3__visual__link0_6.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_323283cfc728274b" file="meshes/fr3__visual__link0_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_377d585b93bd4e80" file="meshes/fr3__visual__link1_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_3807c13e87b95480" file="meshes/tmr__visual__tmrv0_2_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_28fd1e9405977aa8" file="../meshes/fr3/visual/obj/link2_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3084a810bb8cf292" file="../meshes/fr3/visual/obj/link0_6.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_323283cfc728274b" file="../meshes/fr3/visual/obj/link0_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_377d585b93bd4e80" file="../meshes/fr3/visual/obj/link1_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3807c13e87b95480" file="../meshes/tmr/visual/obj/tmrv0_2_3.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_3c5fee6e4036ea51" file="../meshes/fr3/collision/link6.stl" scale="1 1 1" />
-    <mesh name="mesh_3cb9d9a48699d076" file="meshes/fr3__visual__link6_7.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_3e868058e79c77e7" file="meshes/fr3__visual__link3_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_414c220285327fa7" file="meshes/fr3__visual__link5_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3cb9d9a48699d076" file="../meshes/fr3/visual/obj/link6_7.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3e868058e79c77e7" file="../meshes/fr3/visual/obj/link3_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_414c220285327fa7" file="../meshes/fr3/visual/obj/link5_2.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_491fda2c7bd0a95e" file="../meshes/fr3/collision/link7.stl" scale="1 1 1" />
-    <mesh name="mesh_4b5fe6d1eaed391c" file="meshes/fr3__visual__link6_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_514454667885729d" file="meshes/fr3__visual__link0_8.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_536c817c076df671" file="meshes/fr3__visual__link5_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_53e4482657fbf72e" file="meshes/tmr__visual__tmrv0_2_4.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_5428c0a2b87049d0" file="meshes/spine__visual__franka_spine_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_5c8c495447b8e788" file="meshes/fr3__visual__link3_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_5e1aec00e4ac12b6" file="meshes/fr3__visual__link6_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_5f700e98b8a57ebd" file="meshes/fr3__visual__link0_5.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_4b5fe6d1eaed391c" file="../meshes/fr3/visual/obj/link6_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_514454667885729d" file="../meshes/fr3/visual/obj/link0_8.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_536c817c076df671" file="../meshes/fr3/visual/obj/link5_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_53e4482657fbf72e" file="../meshes/tmr/visual/obj/tmrv0_2_4.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_5428c0a2b87049d0" file="../meshes/spine/visual/obj/franka_spine_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_5c8c495447b8e788" file="../meshes/fr3/visual/obj/link3_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_5e1aec00e4ac12b6" file="../meshes/fr3/visual/obj/link6_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_5f700e98b8a57ebd" file="../meshes/fr3/visual/obj/link0_5.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_6492b9bf885f98e9" file="../meshes/fr3/collision/link0.stl" scale="1 1 1" />
     <mesh name="mesh_655899d14881aae9" file="../meshes/fr3/collision/link1.stl" scale="1 1 1" />
-    <mesh name="mesh_69a6ad4f1e865230" file="meshes/fr3__visual__link0_9.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_6d7f580db221e083" file="meshes/fr3__visual__link1_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_6e66395e9aea4ca8" file="meshes/tmr__visual__tmrv0_2_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_69a6ad4f1e865230" file="../meshes/fr3/visual/obj/link0_9.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_6d7f580db221e083" file="../meshes/fr3/visual/obj/link1_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_6e66395e9aea4ca8" file="../meshes/tmr/visual/obj/tmrv0_2_0.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_7495ec22e21bf446" file="../meshes/fr3/collision/link2.stl" scale="1 1 1" />
-    <mesh name="mesh_753868dc76a3fcdb" file="meshes/head__visual__franka_head_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_753868dc76a3fcdb" file="../meshes/head/visual/obj/franka_head_0.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_781a8eb88a9b1b3f" file="../meshes/fr3/collision/link3.stl" scale="1 1 1" />
-    <mesh name="mesh_81df9d41bd158a1d" file="meshes/fr3__visual__link6_5.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_858bd13309a70072" file="meshes/fr3__visual__link4_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_85be4f0b627b98b4" file="meshes/fr3__visual__link6_9.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_88dc888ccc6660f0" file="meshes/fr3__visual__link7_5.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_8940d2d45db4f19f" file="meshes/fr3__visual__link0_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_894c26dd50319d2a" file="meshes/fr3__visual__link1_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_90b210c27d1459cf" file="meshes/fr3__visual__link6_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_92515b358ae49f61" file="meshes/fr3__visual__link2_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_92c30cdef0986fe7" file="meshes/fr3__visual__link6_8.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_93e421be4b735d28" file="meshes/fr3__visual__link0_7.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_81df9d41bd158a1d" file="../meshes/fr3/visual/obj/link6_5.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_858bd13309a70072" file="../meshes/fr3/visual/obj/link4_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_85be4f0b627b98b4" file="../meshes/fr3/visual/obj/link6_9.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_88dc888ccc6660f0" file="../meshes/fr3/visual/obj/link7_5.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_8940d2d45db4f19f" file="../meshes/fr3/visual/obj/link0_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_894c26dd50319d2a" file="../meshes/fr3/visual/obj/link1_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_90b210c27d1459cf" file="../meshes/fr3/visual/obj/link6_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_92515b358ae49f61" file="../meshes/fr3/visual/obj/link2_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_92c30cdef0986fe7" file="../meshes/fr3/visual/obj/link6_8.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_93e421be4b735d28" file="../meshes/fr3/visual/obj/link0_7.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_947ca97efc1f7a69" file="../meshes/spine/collision/franka_spine.stl" scale="1 1 1" />
-    <mesh name="mesh_95d5eeb4defaff4b" file="meshes/fr3__visual__link5_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_960db8e2048a9f89" file="meshes/fr3__visual__link5_4.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_977d09a205adab06" file="meshes/tmr__visual__tmrv0_2_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_9a2e73b64a10e99d" file="meshes/fr3__visual__link0_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_a00cbccbe56fee12" file="meshes/fr3__visual__link3_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_aeeff3e8ceb2812e" file="meshes/fr3__visual__link4_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_b9f795b050b04476" file="meshes/fr3__visual__link7_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_baa2152877bc7830" file="meshes/duo_mount__visual__fr3_duo_mount_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_95d5eeb4defaff4b" file="../meshes/fr3/visual/obj/link5_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_960db8e2048a9f89" file="../meshes/fr3/visual/obj/link5_4.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_977d09a205adab06" file="../meshes/tmr/visual/obj/tmrv0_2_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_9a2e73b64a10e99d" file="../meshes/fr3/visual/obj/link0_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_a00cbccbe56fee12" file="../meshes/fr3/visual/obj/link3_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_aeeff3e8ceb2812e" file="../meshes/fr3/visual/obj/link4_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_b9f795b050b04476" file="../meshes/fr3/visual/obj/link7_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_baa2152877bc7830" file="../meshes/duo_mount/visual/obj/fr3_duo_mount_0.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_be30992c401148b2" file="../meshes/duo_mount/collision/fr3_duo_mount.stl" scale="1 1 1" />
-    <mesh name="mesh_c32963f4103d56f0" file="meshes/fr3__visual__link0_4.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_c57456ba6c29eed4" file="meshes/fr3__visual__link5_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_cc73d7986c7d0a00" file="meshes/fr3__visual__link7_4.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_cd1ca4140890ce1b" file="meshes/fr3__visual__link4_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_c32963f4103d56f0" file="../meshes/fr3/visual/obj/link0_4.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_c57456ba6c29eed4" file="../meshes/fr3/visual/obj/link5_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_cc73d7986c7d0a00" file="../meshes/fr3/visual/obj/link7_4.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_cd1ca4140890ce1b" file="../meshes/fr3/visual/obj/link4_3.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_ce4ed82fe2fdb2e7" file="../meshes/head/collision/franka_head.stl" scale="1 1 1" />
-    <mesh name="mesh_cffaa39865a59916" file="meshes/fr3__visual__link7_6.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_d083ef22455386e4" file="meshes/fr3__visual__link6_6.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_d0a0f800fb3f8d4a" file="meshes/fr3__visual__link4_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_cffaa39865a59916" file="../meshes/fr3/visual/obj/link7_6.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_d083ef22455386e4" file="../meshes/fr3/visual/obj/link6_6.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_d0a0f800fb3f8d4a" file="../meshes/fr3/visual/obj/link4_0.obj" scale="1 1 1" inertia="shell" />
     <mesh name="mesh_d5a2af8bf20bc8b8" file="../meshes/fr3/collision/link5.stl" scale="1 1 1" />
     <mesh name="mesh_dc60852b8c54b8be" file="../meshes/tmr/collision/tmrv0_2.stl" scale="1 1 1" />
-    <mesh name="mesh_e20b5440a3f655c2" file="meshes/duo_mount__visual__fr3_duo_cover_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_e3445d0ae4ab0018" file="meshes/fr3__visual__link2_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_e3ba48ac5c6c8f56" file="meshes/fr3__visual__link7_3.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_ecffe7ce32541f72" file="meshes/fr3__visual__link0_1.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_f29e81cb7161e745" file="meshes/fr3__visual__link2_2.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_ff5393314918e4a2" file="meshes/fr3__visual__link1_0.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_0a1dac05ef47068c_lod" file="meshes/fr3__visual__link7_2_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_0f043e63ee6e361d_lod" file="meshes/fr3__visual__link0_10_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_1a2c136662e492e4_lod" file="meshes/tmr__visual__tmrv0_2_1_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_28fd1e9405977aa8_lod" file="meshes/fr3__visual__link2_3_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_3084a810bb8cf292_lod" file="meshes/fr3__visual__link0_6_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_3807c13e87b95480_lod" file="meshes/tmr__visual__tmrv0_2_3_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_536c817c076df671_lod" file="meshes/fr3__visual__link5_3_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_53e4482657fbf72e_lod" file="meshes/tmr__visual__tmrv0_2_4_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_5c8c495447b8e788_lod" file="meshes/fr3__visual__link3_3_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_69a6ad4f1e865230_lod" file="meshes/fr3__visual__link0_9_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_6d7f580db221e083_lod" file="meshes/fr3__visual__link1_3_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_6e66395e9aea4ca8_lod" file="meshes/tmr__visual__tmrv0_2_0_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_753868dc76a3fcdb_lod" file="meshes/head__visual__franka_head_0_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_85be4f0b627b98b4_lod" file="meshes/fr3__visual__link6_9_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_88dc888ccc6660f0_lod" file="meshes/fr3__visual__link7_5_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_92c30cdef0986fe7_lod" file="meshes/fr3__visual__link6_8_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_977d09a205adab06_lod" file="meshes/tmr__visual__tmrv0_2_2_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_9a2e73b64a10e99d_lod" file="meshes/fr3__visual__link0_2_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_b9f795b050b04476_lod" file="meshes/fr3__visual__link7_1_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_baa2152877bc7830_lod" file="meshes/duo_mount__visual__fr3_duo_mount_0_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_cd1ca4140890ce1b_lod" file="meshes/fr3__visual__link4_3_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_cffaa39865a59916_lod" file="meshes/fr3__visual__link7_6_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_e20b5440a3f655c2_lod" file="meshes/duo_mount__visual__fr3_duo_cover_0_lod.obj" scale="1 1 1" inertia="shell" />
-    <mesh name="mesh_ecffe7ce32541f72_lod" file="meshes/fr3__visual__link0_1_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_e20b5440a3f655c2" file="../meshes/duo_mount/visual/obj/fr3_duo_cover_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_e3445d0ae4ab0018" file="../meshes/fr3/visual/obj/link2_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_e3ba48ac5c6c8f56" file="../meshes/fr3/visual/obj/link7_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_ecffe7ce32541f72" file="../meshes/fr3/visual/obj/link0_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_f29e81cb7161e745" file="../meshes/fr3/visual/obj/link2_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_ff5393314918e4a2" file="../meshes/fr3/visual/obj/link1_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0a1dac05ef47068c_lod" file="../meshes/fr3/visual/obj/link7_2_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0f043e63ee6e361d_lod" file="../meshes/fr3/visual/obj/link0_10_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_1a2c136662e492e4_lod" file="../meshes/tmr/visual/obj/tmrv0_2_1_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_28fd1e9405977aa8_lod" file="../meshes/fr3/visual/obj/link2_3_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3084a810bb8cf292_lod" file="../meshes/fr3/visual/obj/link0_6_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3807c13e87b95480_lod" file="../meshes/tmr/visual/obj/tmrv0_2_3_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_536c817c076df671_lod" file="../meshes/fr3/visual/obj/link5_3_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_53e4482657fbf72e_lod" file="../meshes/tmr/visual/obj/tmrv0_2_4_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_5c8c495447b8e788_lod" file="../meshes/fr3/visual/obj/link3_3_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_69a6ad4f1e865230_lod" file="../meshes/fr3/visual/obj/link0_9_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_6d7f580db221e083_lod" file="../meshes/fr3/visual/obj/link1_3_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_6e66395e9aea4ca8_lod" file="../meshes/tmr/visual/obj/tmrv0_2_0_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_753868dc76a3fcdb_lod" file="../meshes/head/visual/obj/franka_head_0_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_85be4f0b627b98b4_lod" file="../meshes/fr3/visual/obj/link6_9_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_88dc888ccc6660f0_lod" file="../meshes/fr3/visual/obj/link7_5_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_92c30cdef0986fe7_lod" file="../meshes/fr3/visual/obj/link6_8_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_977d09a205adab06_lod" file="../meshes/tmr/visual/obj/tmrv0_2_2_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_9a2e73b64a10e99d_lod" file="../meshes/fr3/visual/obj/link0_2_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_b9f795b050b04476_lod" file="../meshes/fr3/visual/obj/link7_1_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_baa2152877bc7830_lod" file="../meshes/duo_mount/visual/obj/fr3_duo_mount_0_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_cd1ca4140890ce1b_lod" file="../meshes/fr3/visual/obj/link4_3_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_cffaa39865a59916_lod" file="../meshes/fr3/visual/obj/link7_6_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_e20b5440a3f655c2_lod" file="../meshes/duo_mount/visual/obj/fr3_duo_cover_0_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_ecffe7ce32541f72_lod" file="../meshes/fr3/visual/obj/link0_1_lod.obj" scale="1 1 1" inertia="shell" />
   </asset>
 </mujocoinclude>

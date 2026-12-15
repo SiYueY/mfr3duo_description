@@ -12,9 +12,10 @@ for MuJoCo 3.17.0. No runtime URDF conversion or ROS dependency is needed.
 | Franka Hand | mfr3duo_franka_hand.xml | scene_franka_hand.xml |
 
 Shared component trees are in components/; variant assembly, actuation,
-equality, contact and sensor definitions are in variants/. The meshes/
-directory contains derived visual assets. Collision meshes refer to the
-package-level original meshes. Preserve the relative directory structure.
+equality, contact and sensor definitions are in variants/. All original
+and derived meshes are in the package-level meshes/ tree. The shared/
+fragments hold identical native body elements used by multiple variants.
+Preserve the relative directory structure.
 
 ## Initialization and control
 

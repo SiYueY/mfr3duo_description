@@ -9,4 +9,10 @@
 - Reject incompatible sensor profiles and non-1 ms reference-consumer models;
   bound camera-worker waits and distinguish physical and delivered throughput.
 
+- Unified component-organized mesh tree and schema-2 asset manifest.
+  Mesh paths and manifest structure changed; robot/joint/sensor names and
+  model entry points are unchanged.
+- Shared native XML fragments across configurations; strengthened direct
+  mechanical contract, asset reproduction and installed-display checks.
+
 This is not a hardware-certified model. See docs/compatibility.md.

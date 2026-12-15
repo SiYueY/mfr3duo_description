@@ -22,7 +22,7 @@
         <!-- These values were determined empirically -->
         <origin xyz="-0.01 -0.08 ${-sensor_z}" rpy="0 0 1.57"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/visual/dae/NANS3.dae"/>
         </geometry>
         <material name="black">
           <color rgba="0.0 0.0 0.0 1.0"/>
@@ -32,7 +32,7 @@
         <!-- These values were determined empirically -->
         <origin xyz="-0.01 -0.08 ${-sensor_z}" rpy="0 0 1.57"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3_collision.stl"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/collision/NANS3_collision.stl"/>
         </geometry>
       </collision>
       <inertial>

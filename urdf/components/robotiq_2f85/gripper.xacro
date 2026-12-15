@@ -5,7 +5,7 @@
     <link name="${prefix}robotiq_85_base_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/robotiq_base.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/robotiq_base.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -22,7 +22,7 @@
     <link name="${prefix}robotiq_85_left_knuckle_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_knuckle.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/left_knuckle.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -39,7 +39,7 @@
     <link name="${prefix}robotiq_85_right_knuckle_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_knuckle.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/right_knuckle.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -56,7 +56,7 @@
     <link name="${prefix}robotiq_85_left_finger_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_finger.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/left_finger.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -73,7 +73,7 @@
     <link name="${prefix}robotiq_85_right_finger_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_finger.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/right_finger.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -90,7 +90,7 @@
     <link name="${prefix}robotiq_85_left_inner_knuckle_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_inner_knuckle.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/left_inner_knuckle.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -107,7 +107,7 @@
     <link name="${prefix}robotiq_85_right_inner_knuckle_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_inner_knuckle.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/right_inner_knuckle.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -124,7 +124,7 @@
     <link name="${prefix}robotiq_85_left_finger_tip_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_finger_tip.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/left_finger_tip.dae"/>
         </geometry>
       </visual>
       <collision>
@@ -141,7 +141,7 @@
     <link name="${prefix}robotiq_85_right_finger_tip_link">
       <visual>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_finger_tip.dae"/>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/dae/right_finger_tip.dae"/>
         </geometry>
       </visual>
       <collision>

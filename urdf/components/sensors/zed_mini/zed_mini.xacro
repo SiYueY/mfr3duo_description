@@ -33,14 +33,14 @@
       <visual>
         <origin xyz="${screw_offset_x} 0 ${screw_offset_z}" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/zedm.stl"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/collision/zedm.stl"/>
         </geometry>
         <material name="zedm_mat"/>
       </visual>
       <collision>
         <origin xyz="${screw_offset_x} 0 ${screw_offset_z}" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/zedm.stl"/>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/collision/zedm.stl"/>
         </geometry>
       </collision>
       <inertial>
