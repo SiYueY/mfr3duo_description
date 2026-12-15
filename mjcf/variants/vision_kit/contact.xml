@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <contact>
+    <exclude body1="argo_drive_front_fixed_link" body2="argo_drive_front_link" />
+    <exclude body1="argo_drive_front_link" body2="base_link" />
+    <exclude body1="argo_drive_rear_fixed_link" body2="argo_drive_rear_link" />
+    <exclude body1="argo_drive_rear_link" body2="base_link" />
+    <exclude body1="base_link" body2="caster_front_left_link" />
+    <exclude body1="base_link" body2="caster_rear_right_link" />
+    <exclude body1="left__wrist_camera_mount_casing_link" body2="left_robotiq_85_left_inner_knuckle_link" />
+    <exclude body1="left__wrist_camera_mount_casing_link" body2="left_robotiq_85_right_inner_knuckle_link" />
+    <exclude body1="left_robotiq_85_base_link" body2="left_robotiq_85_left_inner_knuckle_link" />
+    <exclude body1="left_robotiq_85_base_link" body2="left_robotiq_85_left_knuckle_link" />
+    <exclude body1="left_robotiq_85_base_link" body2="left_robotiq_85_right_inner_knuckle_link" />
+    <exclude body1="left_robotiq_85_base_link" body2="left_robotiq_85_right_knuckle_link" />
+    <exclude body1="left_robotiq_85_left_finger_link" body2="left_robotiq_85_left_finger_tip_link" />
+    <exclude body1="left_robotiq_85_left_finger_tip_link" body2="left_robotiq_85_left_inner_knuckle_link" />
+    <exclude body1="left_robotiq_85_right_finger_link" body2="left_robotiq_85_right_finger_tip_link" />
+    <exclude body1="left_robotiq_85_right_finger_tip_link" body2="left_robotiq_85_right_inner_knuckle_link" />
+    <exclude body1="right__wrist_camera_mount_casing_link" body2="right_robotiq_85_left_inner_knuckle_link" />
+    <exclude body1="right__wrist_camera_mount_casing_link" body2="right_robotiq_85_right_inner_knuckle_link" />
+    <exclude body1="right_robotiq_85_base_link" body2="right_robotiq_85_left_inner_knuckle_link" />
+    <exclude body1="right_robotiq_85_base_link" body2="right_robotiq_85_left_knuckle_link" />
+    <exclude body1="right_robotiq_85_base_link" body2="right_robotiq_85_right_inner_knuckle_link" />
+    <exclude body1="right_robotiq_85_base_link" body2="right_robotiq_85_right_knuckle_link" />
+    <exclude body1="right_robotiq_85_left_finger_link" body2="right_robotiq_85_left_finger_tip_link" />
+    <exclude body1="right_robotiq_85_left_finger_tip_link" body2="right_robotiq_85_left_inner_knuckle_link" />
+    <exclude body1="right_robotiq_85_right_finger_link" body2="right_robotiq_85_right_finger_tip_link" />
+    <exclude body1="right_robotiq_85_right_finger_tip_link" body2="right_robotiq_85_right_inner_knuckle_link" />
+  </contact>
+</mujocoinclude>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="fr3_duo_mount_origin" pos="0.037 -0.0 0.05" quat="1 -0 0 -0">
+    <include file="components/fr3_duo_mount_left_vision_kit.xml" />
+    <include file="components/fr3_duo_mount_right_vision_kit.xml" />
+  </body>
+</mujocoinclude>

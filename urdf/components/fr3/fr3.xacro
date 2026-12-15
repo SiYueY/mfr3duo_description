@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modified for MFR3Duo: component organization and supported configuration specialization. See NOTICE. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="franka_arm">
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/common/mechanics.xacro"/>
+  <!-- joint_limits: description of the joint limits that comes from a YAML file. Example definition: ${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/joint_limits.yaml')} -->
+  <!-- kinematics: description of the kinematics that comes from a YAML file. Example definition: ${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/kinematics.yaml')} -->
+  <!-- inertials: description of the inertials that comes from a YAML file. Example definition: ${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/inertials.yaml')} -->
+  <!-- dynamics: description of the dynamics that comes from a YAML file. Example definition: ${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/dynamics.yaml')} -->
+  <xacro:macro name="franka_arm" params="arm_prefix connected_to">
+    <xacro:property name="joint_limits" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/joint_limits.yaml')}"/>
+    <xacro:property name="inertials" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/inertials.yaml')}"/>
+    <xacro:property name="kinematics" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/kinematics.yaml')}"/>
+    <xacro:property name="accelerometer_config" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/accelerometers.yaml')}"/>
+    <xacro:property name="dynamics" value="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/fr3/dynamics.yaml')}"/>
+    <xacro:property name="prefix" value="${arm_prefix + 'fr3v2_1_'}"/>
+    <xacro:property name="with_accelerometers" value="${'false' if accelerometer_config == 'none' else 'true'}"/>
+    <link name="${connected_to}">
+      </link>
+    <joint name="${prefix}${connected_to}_joint" type="fixed">
+      <parent link="${connected_to}"/>
+      <child link="${prefix}link0"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </joint>
+    <xacro:fr3_link name="link0" with_accelerometers="${with_accelerometers}" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <xacro:fr3_link name="link1" with_accelerometers="${with_accelerometers}" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <joint name="${prefix}joint1" type="revolute">
+      <xacro:franka-kinematics name="joint1" config="${kinematics}"/>
+      <parent link="${prefix}link0"/>
+      <child link="${prefix}link1"/>
+      <axis xyz="0 0 1"/>
+      <xacro:franka-limits name="joint1" config="${joint_limits}"/>
+      <xacro:franka-dynamics name="joint1" config="${dynamics}"/>
+    </joint>
+    <xacro:fr3_link name="link2" with_accelerometers="${with_accelerometers}" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <joint name="${prefix}joint2" type="revolute">
+      <xacro:franka-kinematics name="joint2" config="${kinematics}"/>
+      <parent link="${prefix}link1"/>
+      <child link="${prefix}link2"/>
+      <axis xyz="0 0 1"/>
+      <xacro:franka-limits name="joint2" config="${joint_limits}"/>
+      <xacro:franka-dynamics name="joint2" config="${dynamics}"/>
+    </joint>
+    <xacro:fr3_link name="link3" with_accelerometers="${with_accelerometers}" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <joint name="${prefix}joint3" type="revolute">
+      <xacro:franka-kinematics name="joint3" config="${kinematics}"/>
+      <parent link="${prefix}link2"/>
+      <child link="${prefix}link3"/>
+      <axis xyz="0 0 1"/>
+      <xacro:franka-limits name="joint3" config="${joint_limits}"/>
+      <xacro:franka-dynamics name="joint3" config="${dynamics}"/>
+    </joint>
+    <xacro:fr3_link name="link4" with_accelerometers="${with_accelerometers}" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <joint name="${prefix}joint4" type="revolute">
+      <xacro:franka-kinematics name="joint4" config="${kinematics}"/>
+      <parent link="${prefix}link3"/>
+      <child link="${prefix}link4"/>
+      <axis xyz="0 0 1"/>
+      <xacro:franka-limits name="joint4" config="${joint_limits}"/>
+      <xacro:franka-dynamics name="joint4" config="${dynamics}"/>
+    </joint>
+    <xacro:fr3_link name="link5" with_accelerometers="${with_accelerometers}" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <joint name="${prefix}joint5" type="revolute">
+      <xacro:franka-kinematics name="joint5" config="${kinematics}"/>
+      <parent link="${prefix}link4"/>
+      <child link="${prefix}link5"/>
+      <axis xyz="0 0 1"/>
+      <xacro:franka-limits name="joint5" config="${joint_limits}"/>
+      <xacro:franka-dynamics name="joint5" config="${dynamics}"/>
+    </joint>
+    <xacro:fr3_link name="link6" with_accelerometers="false" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <joint name="${prefix}joint6" type="revolute">
+      <xacro:franka-kinematics name="joint6" config="${kinematics}"/>
+      <parent link="${prefix}link5"/>
+      <child link="${prefix}link6"/>
+      <axis xyz="0 0 1"/>
+      <xacro:franka-limits name="joint6" config="${joint_limits}"/>
+      <xacro:franka-dynamics name="joint6" config="${dynamics}"/>
+    </joint>
+    <xacro:fr3_link name="link7" with_accelerometers="false" arm_prefix="${arm_prefix}" inertials="${inertials}" accelerometer_config="${accelerometer_config}"/>
+    <joint name="${prefix}joint7" type="revolute">
+      <xacro:franka-kinematics name="joint7" config="${kinematics}"/>
+      <parent link="${prefix}link6"/>
+      <child link="${prefix}link7"/>
+      <axis xyz="0 0 1"/>
+      <xacro:franka-limits name="joint7" config="${joint_limits}"/>
+      <xacro:franka-dynamics name="joint7" config="${dynamics}"/>
+    </joint>
+    <link name="${prefix}link8"/>
+    <joint name="${prefix}joint8" type="fixed">
+      <xacro:franka-kinematics name="joint8" config="${kinematics}"/>
+      <parent link="${prefix}link7"/>
+      <child link="${prefix}link8"/>
+    </joint>
+  </xacro:macro>
+</robot>

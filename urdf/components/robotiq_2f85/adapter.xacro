@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modified for MFR3Duo: component organization and supported configuration specialization. See NOTICE. -->
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:macro name="ur_to_robotiq" params="prefix parent child rotation:=^|${0.0}">
+    <joint name="${prefix}ur_to_robotiq_joint" type="fixed">
+      <!-- The parent link must be read from the robot model it is attached to. -->
+      <parent link="${parent}"/>
+      <child link="${prefix}ur_to_robotiq_link"/>
+      <origin xyz="0 0 0" rpy="0 0 ${rotation}"/>
+    </joint>
+    <link name="${prefix}ur_to_robotiq_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/ur_to_robotiq_adapter.dae"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/ur_to_robotiq_adapter.stl"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <!-- Upstream nominal 10 g retained; homogeneous cylinder envelope r=0.0375 m, h=0.0169 m from collision STL. Approximate, not CAD mass properties. -->
+        <mass value="0.01"/>
+        <origin xyz="0 0 0.00545"/>
+        <inertia ixx="3.7536333333333325e-06" ixy="0.0" ixz="0.0" iyy="3.7536333333333325e-06" iyz="0.0" izz="7.03125e-06"/>
+      </inertial>
+    </link>
+    <joint name="${prefix}gripper_side_joint" type="fixed">
+      <parent link="${prefix}ur_to_robotiq_link"/>
+      <child link="${child}"/>
+      <!-- <origin xyz="0 0 0.011" rpy="0 ${-pi/2} ${pi/2}"/> -->
+      <origin xyz="0 0 0.011" rpy="0 0 0"/>
+    </joint>
+    <link name="${child}"/>
+  </xacro:macro>
+</robot>

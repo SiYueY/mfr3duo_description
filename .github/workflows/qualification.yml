@@ -1,0 +1,57 @@
+name: Model qualification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  urdf:
+    runs-on: ubuntu-22.04
+    container: ros:humble-ros-base-jammy
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ROS dependencies
+        run: |
+          apt-get update
+          apt-get install -y python3-colcon-common-extensions python3-numpy python3-yaml ros-humble-xacro ros-humble-urdf
+      - name: Build, test and check installed resources
+        shell: bash
+        run: |
+          source /opt/ros/humble/setup.bash
+          colcon build --base-paths . --packages-select mfr3duo_description
+          colcon test --base-paths . --packages-select mfr3duo_description
+          colcon test-result --verbose
+          source install/setup.bash
+          root="$(ros2 pkg prefix --share mfr3duo_description)"
+          for v in base vision_kit franka_hand; do check_urdf "$root/urdf/mfr3duo_$v.urdf"; done
+          python3 scripts/verify_assets.py --package-root "$root"
+  native:
+    runs-on: ubuntu-22.04
+    env:
+      MUJOCO_GL: osmesa
+      LIBGL_ALWAYS_SOFTWARE: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.24"
+      - name: Install CPU renderer and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libosmesa6 libgl1 libassimp-dev g++
+          uv sync --locked
+      - name: Native contract, real physics and sensors
+        run: |
+          uv run --locked python scripts/verify_assets.py
+          uv run --locked python scripts/reproduce_meshes.py
+          uv run --locked python test/test_mjcf.py
+          uv run --locked python test/test_equivalence.py
+          uv run --locked python test/test_motion.py
+          uv run --locked python test/test_grasp.py
+          uv run --locked python test/test_shared_grasp.py
+          uv run --locked python test/test_runtime.py
+          uv run --locked python test/test_sensor_runtime.py

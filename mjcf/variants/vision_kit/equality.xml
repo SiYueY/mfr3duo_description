@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <equality>
+    <joint joint1="left_robotiq_85_right_knuckle_joint" joint2="left_robotiq_85_left_knuckle_joint" polycoef="0 -1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="left_robotiq_85_left_inner_knuckle_joint" joint2="left_robotiq_85_left_knuckle_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="left_robotiq_85_right_inner_knuckle_joint" joint2="left_robotiq_85_left_knuckle_joint" polycoef="0 -1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="left_robotiq_85_left_finger_tip_joint" joint2="left_robotiq_85_left_knuckle_joint" polycoef="0 -1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="left_robotiq_85_right_finger_tip_joint" joint2="left_robotiq_85_left_knuckle_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="right_robotiq_85_right_knuckle_joint" joint2="right_robotiq_85_left_knuckle_joint" polycoef="0 -1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="right_robotiq_85_left_inner_knuckle_joint" joint2="right_robotiq_85_left_knuckle_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="right_robotiq_85_right_inner_knuckle_joint" joint2="right_robotiq_85_left_knuckle_joint" polycoef="0 -1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="right_robotiq_85_left_finger_tip_joint" joint2="right_robotiq_85_left_knuckle_joint" polycoef="0 -1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+    <joint joint1="right_robotiq_85_right_finger_tip_joint" joint2="right_robotiq_85_left_knuckle_joint" polycoef="0 1 0 0 0" solref=".003 1" solimp=".95 .99 .001" />
+  </equality>
+</mujocoinclude>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modified for MFR3Duo: component organization and supported configuration specialization. See NOTICE. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="hand">
+  <xacro:macro name="franka_hand" params="connected_to arm_prefix ee_inertials">
+    <xacro:property name="ee_prefix" value="${arm_prefix + 'fr3v2_1_'}"/>
+    <joint name="${ee_prefix}hand_joint" type="fixed">
+      <parent link="${connected_to}"/>
+      <child link="${ee_prefix}hand"/>
+      <origin xyz="0 0 0" rpy="0 0 ${-pi/4}"/>
+    </joint>
+    <xacro:hand_link name="hand" prefix="${ee_prefix}" ee_inertials="${ee_inertials}"/>
+    <!-- Define the hand_tcp frame -->
+    <link name="${ee_prefix}hand_tcp"/>
+    <joint name="${ee_prefix}hand_tcp_joint" type="fixed">
+      <origin xyz="0 0 0.1034" rpy="0 0 0"/>
+      <parent link="${ee_prefix}hand"/>
+      <child link="${ee_prefix}hand_tcp"/>
+    </joint>
+    <link name="${ee_prefix}leftfinger">
+      <visual name="${ee_prefix}leftfinger_visual">
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/franka_hand/visual/finger.dae"/>
+        </geometry>
+      </visual>
+      <!-- screw mount -->
+      <collision>
+        <origin xyz="0 18.5e-3 11e-3" rpy="0 0 0"/>
+        <geometry>
+          <box size="22e-3 15e-3 20e-3"/>
+        </geometry>
+      </collision>
+      <!-- cartriage sledge -->
+      <collision>
+        <origin xyz="0 6.8e-3 2.2e-3" rpy="0 0 0"/>
+        <geometry>
+          <box size="22e-3 8.8e-3 3.8e-3"/>
+        </geometry>
+      </collision>
+      <!-- diagonal finger -->
+      <collision>
+        <origin xyz="0 15.9e-3 28.35e-3" rpy="${pi/6} 0 0"/>
+        <geometry>
+          <box size="17.5e-3 7e-3 23.5e-3"/>
+        </geometry>
+      </collision>
+      <!-- rubber tip with which to grasp -->
+      <collision>
+        <origin xyz="0 7.58e-3 45.25e-3" rpy="0 0 0"/>
+        <geometry>
+          <box size="17.5e-3 15.2e-3 18.5e-3"/>
+        </geometry>
+      </collision>
+      <xacro:ee-inertials name="leftfinger" ee_inertials="${ee_inertials}"/>
+    </link>
+    <link name="${ee_prefix}rightfinger">
+      <visual name="${ee_prefix}rightfinger_visual">
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/franka_hand/visual/finger.dae"/>
+        </geometry>
+      </visual>
+      <!-- screw mount -->
+      <collision>
+        <origin xyz="0 18.5e-3 11e-3" rpy="0 0 0"/>
+        <geometry>
+          <box size="22e-3 15e-3 20e-3"/>
+        </geometry>
+      </collision>
+      <!-- cartriage sledge -->
+      <collision>
+        <origin xyz="0 6.8e-3 2.2e-3" rpy="0 0 0"/>
+        <geometry>
+          <box size="22e-3 8.8e-3 3.8e-3"/>
+        </geometry>
+      </collision>
+      <!-- diagonal finger -->
+      <collision>
+        <origin xyz="0 15.9e-3 28.35e-3" rpy="${-pi/6} 0 ${pi}"/>
+        <geometry>
+          <box size="17.5e-3 7e-3 23.5e-3"/>
+        </geometry>
+      </collision>
+      <!-- rubber tip with which to grasp -->
+      <collision>
+        <origin xyz="0 7.58e-3 45.25e-3" rpy="0 0 0"/>
+        <geometry>
+          <box size="17.5e-3 15.2e-3 18.5e-3"/>
+        </geometry>
+      </collision>
+      <xacro:ee-inertials name="rightfinger" ee_inertials="${ee_inertials}"/>
+    </link>
+    <joint name="${ee_prefix}finger_joint1" type="prismatic">
+      <parent link="${ee_prefix}hand"/>
+      <child link="${ee_prefix}leftfinger"/>
+      <origin xyz="0 0 0.0584" rpy="0 0 0"/>
+      <axis xyz="0 1 0"/>
+      <limit effort="100" lower="0.0" upper="0.04" velocity="0.2"/>
+      <dynamics damping="0.3"/>
+    </joint>
+    <joint name="${ee_prefix}finger_joint2" type="prismatic">
+      <parent link="${ee_prefix}hand"/>
+      <child link="${ee_prefix}rightfinger"/>
+      <origin xyz="0 0 0.0584" rpy="0 0 ${pi}"/>
+      <axis xyz="0 1 0"/>
+      <limit effort="100" lower="0.0" upper="0.04" velocity="0.2"/>
+      <mimic joint="${ee_prefix}finger_joint1"/>
+      <dynamics damping="0.3"/>
+    </joint>
+  </xacro:macro>
+</robot>

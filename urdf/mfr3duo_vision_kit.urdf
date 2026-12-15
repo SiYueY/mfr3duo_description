@@ -1,0 +1,2413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from mfr3duo.urdf.xacro; do not edit. -->
+<robot name="mobile_fr3_duo_v0_2">
+  <link name="base_link">
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/tmr/visual/tmrv0_2.dae" />
+      </geometry>
+      <material name="white">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/tmr/collision/tmrv0_2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="base_inertia">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.006619 -0.002210 0.184355" />
+      <mass value="88.954183" />
+      <inertia ixx="3.245524271774" ixy="0.007060314402" ixz="-0.134604220439" iyy="4.162370636125" iyz="-0.010770547630" izz="5.841473351812" />
+    </inertial>
+  </link>
+  <joint name="base_inertia_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="base_inertia" />
+  </joint>
+  <link name="caster_front_left_fixed_link">
+    <visual>
+      <origin xyz="0 0 -0.0015" />
+      <geometry>
+        <box size="0.04 0.03 0.003" />
+      </geometry>
+      <material name="darkgrey">
+        <color rgba="0.3 0.3 0.3 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0015" />
+      <geometry>
+        <box size="0.04 0.03 0.003" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.02365 0.00005 -0.03651" />
+      <mass value="0.3" />
+      <inertia ixx="0.00049538079" ixy="-0.00000042663" ixz="0.00020926011" iyy="0.00070424109" iyz="-0.00000050221" izz="0.00048449394" />
+    </inertial>
+  </link>
+  <joint name="caster_front_left_fixed_joint" type="fixed">
+    <origin xyz="0.3 0.2 0.08" />
+    <parent link="base_link" />
+    <child link="caster_front_left_fixed_link" />
+  </joint>
+  <link name="caster_front_left_steering_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.2" />
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+    </inertial>
+  </link>
+  <joint name="caster_front_left_steering_joint" type="continuous">
+    <origin xyz="0 0 0" />
+    <parent link="caster_front_left_fixed_link" />
+    <child link="caster_front_left_steering_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="0.003" friction="0.0" />
+  </joint>
+  <link name="caster_front_left_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.015" radius="0.03" />
+      </geometry>
+      <material name="orange">
+        <color rgba="1.0 0.5 0.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.015" radius="0.03" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.2" />
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+    </inertial>
+  </link>
+  <joint name="caster_front_left_joint" type="continuous">
+    <origin rpy="0 0 0" xyz="-0.035 0 -0.05" />
+    <parent link="caster_front_left_steering_link" />
+    <child link="caster_front_left_link" />
+    <axis xyz="0 1 0" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="0.003" friction="0.0" />
+  </joint>
+  <link name="argo_drive_front_fixed_link">
+    <visual>
+      <origin xyz="0 0.039999999999999994 0.0345" />
+      <geometry>
+        <box size="0.17 0.25 0.077" />
+      </geometry>
+      <material name="darkgrey">
+        <color rgba="0.3 0.3 0.3 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.039999999999999994 0.0345" />
+      <geometry>
+        <box size="0.17 0.25 0.077" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00019 0.04522 0.02947" />
+      <mass value="7.0" />
+      <inertia ixx="0.07060497424" ixy="-0.00025482709" ixz="-6.283102e-05" iyy="0.03433835031" iyz="0.00249596715" izz="0.08926325955" />
+    </inertial>
+  </link>
+  <joint name="argo_drive_front_fixed_joint" type="fixed">
+    <origin xyz="0.3 -0.2 0.05" />
+    <parent link="base_link" />
+    <child link="argo_drive_front_fixed_link" />
+  </joint>
+  <link name="argo_drive_front_steering_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="2.0" />
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001" />
+    </inertial>
+  </link>
+  <joint name="tmrv0_2_joint_0" type="continuous">
+    <origin xyz="0 0 0" />
+    <parent link="argo_drive_front_fixed_link" />
+    <child link="argo_drive_front_steering_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="20.0" friction="5.0" />
+  </joint>
+  <link name="argo_drive_front_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.04" radius="0.05" />
+      </geometry>
+      <material name="yellowish_brown">
+        <color rgba="0.8 0.6 0.2 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.04" radius="0.05" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <mass value="2.5" />
+      <inertia ixx="0.0018958333333333336" ixy="0" ixz="0" iyy="0.0018958333333333336" iyz="0" izz="0.0031250000000000006" />
+    </inertial>
+  </link>
+  <joint name="tmrv0_2_joint_1" type="continuous">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="argo_drive_front_steering_link" />
+    <child link="argo_drive_front_link" />
+    <axis xyz="0 1 0" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="5.0" friction="1.0" />
+  </joint>
+  <link name="rocker_arm_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 1.5707963267948966" />
+      <geometry>
+        <cylinder length="0.0225" radius="0.015" />
+      </geometry>
+      <material name="darkgrey">
+        <color rgba="0.3 0.3 0.3 1.0" />
+      </material>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.000344 -0.021232 0.038239" />
+      <mass value="5.183973" />
+      <inertia ixx="0.067087560015" ixy="-0.000078335851" ixz="0.000041831678" iyy="0.023113173265" iyz="0.007148473123" izz="0.081148329632" />
+    </inertial>
+  </link>
+  <joint name="rocker_arm_joint" type="revolute">
+    <origin xyz="-0.3 0.0 0.0845" />
+    <parent link="base_link" />
+    <child link="rocker_arm_link" />
+    <axis xyz="1 0 0" />
+    <limit effort="500" lower="-0.16" upper="0.18" velocity="20" />
+    <dynamics damping="0.003" friction="0.0" />
+  </joint>
+  <link name="caster_rear_right_fixed_link">
+    <visual>
+      <origin xyz="0 0 -0.0015" />
+      <geometry>
+        <box size="0.04 0.03 0.003" />
+      </geometry>
+      <material name="darkgrey">
+        <color rgba="0.3 0.3 0.3 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0015" />
+      <geometry>
+        <box size="0.04 0.03 0.003" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.02365 0.00005 -0.03651" />
+      <mass value="0.3" />
+      <inertia ixx="0.00049538079" ixy="-0.00000042663" ixz="0.00020926011" iyy="0.00070424109" iyz="-0.00000050221" izz="0.00048449394" />
+    </inertial>
+  </link>
+  <joint name="caster_rear_right_fixed_joint" type="fixed">
+    <origin xyz="0.0 -0.2 -0.004500000000000004" />
+    <parent link="rocker_arm_link" />
+    <child link="caster_rear_right_fixed_link" />
+  </joint>
+  <link name="caster_rear_right_steering_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.2" />
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+    </inertial>
+  </link>
+  <joint name="caster_rear_right_steering_joint" type="continuous">
+    <origin xyz="0 0 0" />
+    <parent link="caster_rear_right_fixed_link" />
+    <child link="caster_rear_right_steering_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="0.003" friction="0.0" />
+  </joint>
+  <link name="caster_rear_right_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.015" radius="0.03" />
+      </geometry>
+      <material name="orange">
+        <color rgba="1.0 0.5 0.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.015" radius="0.03" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.2" />
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+    </inertial>
+  </link>
+  <joint name="caster_rear_right_joint" type="continuous">
+    <origin rpy="0 0 0" xyz="-0.035 0 -0.05" />
+    <parent link="caster_rear_right_steering_link" />
+    <child link="caster_rear_right_link" />
+    <axis xyz="0 1 0" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="0.003" friction="0.0" />
+  </joint>
+  <link name="argo_drive_rear_fixed_link">
+    <visual>
+      <origin xyz="0 -0.039999999999999994 0.0345" />
+      <geometry>
+        <box size="0.17 0.25 0.077" />
+      </geometry>
+      <material name="darkgrey">
+        <color rgba="0.3 0.3 0.3 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0.039999999999999994 0.0345" />
+      <geometry>
+        <box size="0.17 0.25 0.077" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00019 -0.04522 0.02947" />
+      <mass value="7.0" />
+      <inertia ixx="0.07060497424" ixy="-0.00025482709" ixz="6.283102e-05" iyy="0.03433835031" iyz="-0.00249596715" izz="0.08926325955" />
+    </inertial>
+  </link>
+  <joint name="argo_drive_rear_fixed_joint" type="fixed">
+    <origin xyz="0.0 0.2 -0.0345" />
+    <parent link="rocker_arm_link" />
+    <child link="argo_drive_rear_fixed_link" />
+  </joint>
+  <link name="argo_drive_rear_steering_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="2.0" />
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001" />
+    </inertial>
+  </link>
+  <joint name="tmrv0_2_joint_2" type="continuous">
+    <origin xyz="0 0 0" />
+    <parent link="argo_drive_rear_fixed_link" />
+    <child link="argo_drive_rear_steering_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="20.0" friction="5.0" />
+  </joint>
+  <link name="argo_drive_rear_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.04" radius="0.05" />
+      </geometry>
+      <material name="yellowish_brown">
+        <color rgba="0.8 0.6 0.2 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder length="0.04" radius="0.05" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <mass value="2.5" />
+      <inertia ixx="0.0018958333333333336" ixy="0" ixz="0" iyy="0.0018958333333333336" iyz="0" izz="0.0031250000000000006" />
+    </inertial>
+  </link>
+  <joint name="tmrv0_2_joint_3" type="continuous">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="argo_drive_rear_steering_link" />
+    <child link="argo_drive_rear_link" />
+    <axis xyz="0 1 0" />
+    <limit effort="500" velocity="20" />
+    <dynamics damping="5.0" friction="1.0" />
+  </joint>
+  <link name="imu_mounting_point" />
+  <joint name="imu_mounting_point_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_mounting_point" />
+    <origin rpy="3.141592653589793 0 0" xyz="0.260 0.0 0.1478" />
+  </joint>
+  <link name="front_mounting_point" />
+  <joint name="front_mounting_point_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="front_mounting_point" />
+    <origin rpy="3.141592653589793 0 0" xyz="0.380705 0.0 0.2345" />
+  </joint>
+  <link name="rear_mounting_point" />
+  <joint name="rear_mounting_point_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="rear_mounting_point" />
+    <origin rpy="3.141592653589793 0 3.141592653589793" xyz="-0.380705 0.0 0.2345" />
+  </joint>
+  <link name="right_mounting_point" />
+  <joint name="right_mounting_point_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="right_mounting_point" />
+    <origin rpy="3.141592653589793 0 -1.5707963267948966" xyz="0.0 -0.272712 0.1145" />
+  </joint>
+  <link name="left_mounting_point" />
+  <joint name="left_mounting_point_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="left_mounting_point" />
+    <origin rpy="3.141592653589793 0 1.5707963267948966" xyz="0.0 0.272712 0.1145" />
+  </joint>
+  <link name="lidar_front_mounting_point" />
+  <joint name="lidar_front_mounting_point_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_front_mounting_point" />
+    <origin rpy="0 3.141592653589793 2.356194490192345" xyz="0.3275 0.2175 0.19065" />
+  </joint>
+  <link name="lidar_rear_mounting_point" />
+  <joint name="lidar_rear_mounting_point_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_rear_mounting_point" />
+    <origin rpy="0 3.141592653589793 5.497787143782138" xyz="-0.3275 -0.2175 0.19065" />
+  </joint>
+  <joint name="franka_spine_fixed_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="franka_spine" />
+    <origin rpy="0.0 0.0 0.0" xyz="0.138289 0.0 0.35" />
+  </joint>
+  <link name="franka_spine_mounting_point">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.01" />
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+    </inertial>
+  </link>
+  <link name="franka_spine">
+    <visual name="franka_spine_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/spine/visual/franka_spine.dae" />
+      </geometry>
+    </visual>
+    <collision name="franka_spine_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/spine/collision/franka_spine.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.042358 0.000378 0.495198" />
+      <mass value="21.909124" />
+      <inertia ixx="3.338968145" ixy="-0.000642887" ixz="0.299962762" iyy="3.324560297" iyz="-0.004488422" izz="0.281489258" />
+    </inertial>
+  </link>
+  <joint name="franka_spine_vertical_joint" type="prismatic">
+    <parent link="franka_spine" />
+    <child link="franka_spine_mounting_point" />
+    <origin rpy="0.0 0.0 0.0" xyz="0.266711 0.0 0.1" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" lower="0.0" upper="0.85" velocity="0.1" />
+  </joint>
+  <link name="fr3_duo_mount_mounting_point">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/fr3_duo_mount.dae" />
+      </geometry>
+    </visual>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.068" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/duo_mount/visual/fr3_duo_cover.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/duo_mount/collision/fr3_duo_mount.stl" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.068" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/duo_mount/collision/fr3_duo_cover.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.011817 -0.00005 0.044431" />
+      <mass value="4.093846" />
+      <inertia ixx="0.0224318121" ixy="1.38076e-06" ixz="-0.0015719371" iyy="0.0164193182" iyz="-1.442621e-06" izz="0.0217407036" />
+    </inertial>
+  </link>
+  <link name="fr3_duo_mount_origin" />
+  <joint name="fr3_duo_mount_origin_joint" type="fixed">
+    <parent link="fr3_duo_mount_mounting_point" />
+    <child link="fr3_duo_mount_origin" />
+    <origin rpy="-0.0 -0.0 -0.0" xyz="0.037 -0.0 0.05" />
+  </joint>
+  <link name="fr3_duo_mount_left" />
+  <joint name="fr3_duo_mount_left_joint" type="fixed">
+    <parent link="fr3_duo_mount_origin" />
+    <child link="fr3_duo_mount_left" />
+    <origin rpy="-0.89334809 -0.17456074 -0.46334506" xyz="0.0 0.05018 0.0" />
+  </joint>
+  <link name="fr3_duo_mount_right">
+    </link>
+  <joint name="fr3_duo_mount_right_joint" type="fixed">
+    <parent link="fr3_duo_mount_origin" />
+    <child link="fr3_duo_mount_right" />
+    <origin rpy="0.89334809 -0.17456074 0.46334506" xyz="0.0 -0.05018 0.0" />
+  </joint>
+  <joint name="mount_joint" type="fixed">
+    <parent link="franka_spine_mounting_point" />
+    <child link="fr3_duo_mount_mounting_point" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <link name="head_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/head/visual/franka_head.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/head/collision/franka_head.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.350865" />
+      <inertia ixx="0.003020352" ixy="-2.194e-05" ixz="0.00016159" iyy="0.003067069" iyz="-5.8102e-05" izz="0.000160526" />
+    </inertial>
+  </link>
+  <joint name="head_joint" type="fixed">
+    <parent link="fr3_duo_mount_mounting_point" />
+    <child link="head_link" />
+    <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.167" />
+  </joint>
+  <link name="head_camera_mounting_point">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.001" />
+      <inertia ixx="1e-07" ixy="0.0" ixz="0.0" iyy="1e-07" iyz="0.0" izz="1e-07" />
+    </inertial>
+  </link>
+  <joint name="head_camera_mounting_point_joint" type="fixed">
+    <parent link="head_link" />
+    <child link="head_camera_mounting_point" />
+    <origin rpy="0.0 0.7156 0.0" xyz="0.042463788936189344 -0.014113 0.22352590079539492" />
+  </joint>
+  <joint name="left_base_joint" type="fixed">
+    <parent link="fr3_duo_mount_left" />
+    <child link="left_base" />
+  </joint>
+  <link name="left_base">
+      </link>
+  <joint name="left_fr3v2_1_left_base_joint" type="fixed">
+    <parent link="left_base" />
+    <child link="left_fr3v2_1_link0" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <link name="left_fr3v2_1_link0">
+    <visual name="left_fr3v2_1_link0_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link0.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link0_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link0.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.017200 0.000400 0.074500" />
+      <mass value="2.3966" />
+      <inertia ixx="0.009" ixy="0.0" ixz="0.002" iyy="0.0115" iyz="0.0" izz="0.0085" />
+    </inertial>
+  </link>
+  <link name="left_fr3v2_1_link0_accelerometer_top">
+      </link>
+  <joint name="left_fr3v2_1_link0_accelerometer_top_joint" type="fixed">
+    <origin rpy="3.1416 0.0 0.0" xyz="-0.017402 -0.007872 0.04715" />
+    <parent link="left_fr3v2_1_link0" />
+    <child link="left_fr3v2_1_link0_accelerometer_top" />
+  </joint>
+  <link name="left_fr3v2_1_link0_accelerometer_bottom">
+      </link>
+  <joint name="left_fr3v2_1_link0_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="0.0 0.0 -1.5708" xyz="-0.019739 0.0015506 0.05075" />
+    <parent link="left_fr3v2_1_link0" />
+    <child link="left_fr3v2_1_link0_accelerometer_bottom" />
+  </joint>
+  <link name="left_fr3v2_1_link1">
+    <visual name="left_fr3v2_1_link1_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link1.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link1_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.004580 0.027016 -0.061800" />
+      <mass value="2.4377" />
+      <inertia ixx="0.02324" ixy="0.000333" ixz="-0.000676" iyy="0.02146" iyz="0.003739" izz="0.0055" />
+    </inertial>
+  </link>
+  <link name="left_fr3v2_1_link1_accelerometer_top">
+      </link>
+  <joint name="left_fr3v2_1_link1_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 3.1416" xyz="0.017402 -0.093352 -0.00787" />
+    <parent link="left_fr3v2_1_link1" />
+    <child link="left_fr3v2_1_link1_accelerometer_top" />
+  </joint>
+  <link name="left_fr3v2_1_link1_accelerometer_bottom">
+      </link>
+  <joint name="left_fr3v2_1_link1_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="-1.5708 1.5708 0.0" xyz="0.01974 -0.08975 0.00155" />
+    <parent link="left_fr3v2_1_link1" />
+    <child link="left_fr3v2_1_link1_accelerometer_bottom" />
+  </joint>
+  <joint name="left_fr3v2_1_joint1" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 0.333" />
+    <parent link="left_fr3v2_1_link0" />
+    <child link="left_fr3v2_1_link1" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-2.9007400166666666" upper="2.9007400166666666" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-2.9007400166666666" soft_upper_limit="2.9007400166666666" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="left_fr3v2_1_link2">
+    <visual name="left_fr3v2_1_link2_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link2.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link2_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link2.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.010630 -0.184739 -0.010479" />
+      <mass value="2.2375" />
+      <inertia ixx="0.019026" ixy="0.001241" ixz="0.000499" iyy="0.00566" iyz="-0.001804" izz="0.017114" />
+    </inertial>
+  </link>
+  <link name="left_fr3v2_1_link2_accelerometer_top">
+      </link>
+  <joint name="left_fr3v2_1_link2_accelerometer_top_joint" type="fixed">
+    <origin rpy="1.5708 0.0 3.1416" xyz="0.017403 -0.11515 0.00787" />
+    <parent link="left_fr3v2_1_link2" />
+    <child link="left_fr3v2_1_link2_accelerometer_top" />
+  </joint>
+  <link name="left_fr3v2_1_link2_accelerometer_bottom">
+      </link>
+  <joint name="left_fr3v2_1_link2_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="1.5708 -1.5708 0.0" xyz="0.019737 -0.11875 -0.00155" />
+    <parent link="left_fr3v2_1_link2" />
+    <child link="left_fr3v2_1_link2_accelerometer_bottom" />
+  </joint>
+  <joint name="left_fr3v2_1_joint2" type="revolute">
+    <origin rpy="-1.570796326794897 0 0" xyz="0 0 0" />
+    <parent link="left_fr3v2_1_link1" />
+    <child link="left_fr3v2_1_link2" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-1.8360900166666667" upper="1.8360900166666667" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-1.8360900166666667" soft_upper_limit="1.8360900166666667" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="left_fr3v2_1_link3">
+    <visual name="left_fr3v2_1_link3_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link3.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link3_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link3.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.091995 0.023003 0.047348" />
+      <mass value="2.196382" />
+      <inertia ixx="0.010225" ixy="0.001144" ixz="0.003497" iyy="0.012398" iyz="0.002156" izz="0.006877" />
+    </inertial>
+  </link>
+  <link name="left_fr3v2_1_link3_accelerometer_top">
+      </link>
+  <joint name="left_fr3v2_1_link3_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 0.0" xyz="0.065099 0.077352 -0.00787" />
+    <parent link="left_fr3v2_1_link3" />
+    <child link="left_fr3v2_1_link3_accelerometer_top" />
+  </joint>
+  <link name="left_fr3v2_1_link3_accelerometer_bottom">
+      </link>
+  <joint name="left_fr3v2_1_link3_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="1.5708 1.5708 0.0" xyz="0.062769 0.073756 0.00155" />
+    <parent link="left_fr3v2_1_link3" />
+    <child link="left_fr3v2_1_link3_accelerometer_bottom" />
+  </joint>
+  <joint name="left_fr3v2_1_joint3" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0 -0.316 0" />
+    <parent link="left_fr3v2_1_link2" />
+    <child link="left_fr3v2_1_link3" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-2.9007400166666666" upper="2.9007400166666666" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-2.9007400166666666" soft_upper_limit="2.9007400166666666" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="left_fr3v2_1_link4">
+    <visual name="left_fr3v2_1_link4_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link4.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link4_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link4.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.084334 0.096836 0.006248" />
+      <mass value="2.186422" />
+      <inertia ixx="0.008878" ixy="-0.003749" ixz="0.001139" iyy="0.007628" iyz="-0.00046" izz="0.010295" />
+    </inertial>
+  </link>
+  <link name="left_fr3v2_1_link4_accelerometer_top">
+      </link>
+  <joint name="left_fr3v2_1_link4_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 -3.1416" xyz="-0.0651 0.046152 -0.00787" />
+    <parent link="left_fr3v2_1_link4" />
+    <child link="left_fr3v2_1_link4_accelerometer_top" />
+  </joint>
+  <link name="left_fr3v2_1_link4_accelerometer_bottom">
+      </link>
+  <joint name="left_fr3v2_1_link4_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="-1.5708 1.5708 0.0" xyz="-0.062775 0.049753 0.00155" />
+    <parent link="left_fr3v2_1_link4" />
+    <child link="left_fr3v2_1_link4_accelerometer_bottom" />
+  </joint>
+  <joint name="left_fr3v2_1_joint4" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0.0825 0 0" />
+    <parent link="left_fr3v2_1_link3" />
+    <child link="left_fr3v2_1_link4" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-3.077020016666667" upper="-0.11693708333333333" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-3.077020016666667" soft_upper_limit="-0.11693708333333333" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="left_fr3v2_1_link5">
+    <visual name="left_fr3v2_1_link5_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link5.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link5_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link5.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000039 0.011821 -0.054936" />
+      <mass value="2.190783" />
+      <inertia ixx="0.031874" ixy="0.000134" ixz="-0.000265" iyy="0.029674" iyz="-0.004734" izz="0.004751" />
+    </inertial>
+  </link>
+  <link name="left_fr3v2_1_link5_accelerometer_top">
+      </link>
+  <joint name="left_fr3v2_1_link5_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 0.0" xyz="-0.017363 0.085872 -0.00795" />
+    <parent link="left_fr3v2_1_link5" />
+    <child link="left_fr3v2_1_link5_accelerometer_top" />
+  </joint>
+  <link name="left_fr3v2_1_link5_accelerometer_bottom">
+      </link>
+  <joint name="left_fr3v2_1_link5_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="1.5708 1.5708 0.0" xyz="-0.019742 0.082275 0.00146" />
+    <parent link="left_fr3v2_1_link5" />
+    <child link="left_fr3v2_1_link5_accelerometer_bottom" />
+  </joint>
+  <joint name="left_fr3v2_1_joint5" type="revolute">
+    <origin rpy="-1.570796326794897 0 0" xyz="-0.0825 0.384 0" />
+    <parent link="left_fr3v2_1_link4" />
+    <child link="left_fr3v2_1_link5" />
+    <axis xyz="0 0 1" />
+    <limit effort="12.0" lower="-2.87630335" upper="2.87630335" velocity="5.26" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-2.87630335" soft_upper_limit="2.87630335" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="left_fr3v2_1_link6">
+    <visual name="left_fr3v2_1_link6_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link6.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link6_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link6.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.069627 -0.016716 -0.037235" />
+      <mass value="1.583583" />
+      <inertia ixx="0.00286" ixy="-0.000553" ixz="-0.000638" iyy="0.00391" iyz="-0.00024" izz="0.00453" />
+    </inertial>
+  </link>
+  <joint name="left_fr3v2_1_joint6" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0 0 0" />
+    <parent link="left_fr3v2_1_link5" />
+    <child link="left_fr3v2_1_link6" />
+    <axis xyz="0 0 1" />
+    <limit effort="12.0" lower="0.43982265" upper="4.62163335" velocity="4.18" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="0.43982265" soft_upper_limit="4.62163335" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="left_fr3v2_1_link7">
+    <visual name="left_fr3v2_1_link7_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link7.dae" />
+      </geometry>
+    </visual>
+    <collision name="left_fr3v2_1_link7_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link7.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.014555 0.009230 0.065858" />
+      <mass value="0.698686" />
+      <inertia ixx="0.000899" ixy="0.0" ixz="-1.3e-05" iyy="0.001099" iyz="-2.2e-05" izz="0.000702" />
+    </inertial>
+  </link>
+  <joint name="left_fr3v2_1_joint7" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0.088 0 0" />
+    <parent link="left_fr3v2_1_link6" />
+    <child link="left_fr3v2_1_link7" />
+    <axis xyz="0 0 1" />
+    <limit effort="12.0" lower="-3.05083335" upper="3.05083335" velocity="5.26" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-3.05083335" soft_upper_limit="3.05083335" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="left_fr3v2_1_link8" />
+  <joint name="left_fr3v2_1_joint8" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0.107" />
+    <parent link="left_fr3v2_1_link7" />
+    <child link="left_fr3v2_1_link8" />
+  </joint>
+  <joint name="right_base_joint" type="fixed">
+    <parent link="fr3_duo_mount_right" />
+    <child link="right_base" />
+  </joint>
+  <link name="right_base">
+      </link>
+  <joint name="right_fr3v2_1_right_base_joint" type="fixed">
+    <parent link="right_base" />
+    <child link="right_fr3v2_1_link0" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <link name="right_fr3v2_1_link0">
+    <visual name="right_fr3v2_1_link0_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link0.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link0_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link0.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.017200 0.000400 0.074500" />
+      <mass value="2.3966" />
+      <inertia ixx="0.009" ixy="0.0" ixz="0.002" iyy="0.0115" iyz="0.0" izz="0.0085" />
+    </inertial>
+  </link>
+  <link name="right_fr3v2_1_link0_accelerometer_top">
+      </link>
+  <joint name="right_fr3v2_1_link0_accelerometer_top_joint" type="fixed">
+    <origin rpy="3.1416 0.0 0.0" xyz="-0.017402 -0.007872 0.04715" />
+    <parent link="right_fr3v2_1_link0" />
+    <child link="right_fr3v2_1_link0_accelerometer_top" />
+  </joint>
+  <link name="right_fr3v2_1_link0_accelerometer_bottom">
+      </link>
+  <joint name="right_fr3v2_1_link0_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="0.0 0.0 -1.5708" xyz="-0.019739 0.0015506 0.05075" />
+    <parent link="right_fr3v2_1_link0" />
+    <child link="right_fr3v2_1_link0_accelerometer_bottom" />
+  </joint>
+  <link name="right_fr3v2_1_link1">
+    <visual name="right_fr3v2_1_link1_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link1.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link1_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.004580 0.027016 -0.061800" />
+      <mass value="2.4377" />
+      <inertia ixx="0.02324" ixy="0.000333" ixz="-0.000676" iyy="0.02146" iyz="0.003739" izz="0.0055" />
+    </inertial>
+  </link>
+  <link name="right_fr3v2_1_link1_accelerometer_top">
+      </link>
+  <joint name="right_fr3v2_1_link1_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 3.1416" xyz="0.017402 -0.093352 -0.00787" />
+    <parent link="right_fr3v2_1_link1" />
+    <child link="right_fr3v2_1_link1_accelerometer_top" />
+  </joint>
+  <link name="right_fr3v2_1_link1_accelerometer_bottom">
+      </link>
+  <joint name="right_fr3v2_1_link1_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="-1.5708 1.5708 0.0" xyz="0.01974 -0.08975 0.00155" />
+    <parent link="right_fr3v2_1_link1" />
+    <child link="right_fr3v2_1_link1_accelerometer_bottom" />
+  </joint>
+  <joint name="right_fr3v2_1_joint1" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 0.333" />
+    <parent link="right_fr3v2_1_link0" />
+    <child link="right_fr3v2_1_link1" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-2.9007400166666666" upper="2.9007400166666666" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-2.9007400166666666" soft_upper_limit="2.9007400166666666" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="right_fr3v2_1_link2">
+    <visual name="right_fr3v2_1_link2_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link2.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link2_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link2.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.010630 -0.184739 -0.010479" />
+      <mass value="2.2375" />
+      <inertia ixx="0.019026" ixy="0.001241" ixz="0.000499" iyy="0.00566" iyz="-0.001804" izz="0.017114" />
+    </inertial>
+  </link>
+  <link name="right_fr3v2_1_link2_accelerometer_top">
+      </link>
+  <joint name="right_fr3v2_1_link2_accelerometer_top_joint" type="fixed">
+    <origin rpy="1.5708 0.0 3.1416" xyz="0.017403 -0.11515 0.00787" />
+    <parent link="right_fr3v2_1_link2" />
+    <child link="right_fr3v2_1_link2_accelerometer_top" />
+  </joint>
+  <link name="right_fr3v2_1_link2_accelerometer_bottom">
+      </link>
+  <joint name="right_fr3v2_1_link2_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="1.5708 -1.5708 0.0" xyz="0.019737 -0.11875 -0.00155" />
+    <parent link="right_fr3v2_1_link2" />
+    <child link="right_fr3v2_1_link2_accelerometer_bottom" />
+  </joint>
+  <joint name="right_fr3v2_1_joint2" type="revolute">
+    <origin rpy="-1.570796326794897 0 0" xyz="0 0 0" />
+    <parent link="right_fr3v2_1_link1" />
+    <child link="right_fr3v2_1_link2" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-1.8360900166666667" upper="1.8360900166666667" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-1.8360900166666667" soft_upper_limit="1.8360900166666667" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="right_fr3v2_1_link3">
+    <visual name="right_fr3v2_1_link3_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link3.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link3_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link3.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.091995 0.023003 0.047348" />
+      <mass value="2.196382" />
+      <inertia ixx="0.010225" ixy="0.001144" ixz="0.003497" iyy="0.012398" iyz="0.002156" izz="0.006877" />
+    </inertial>
+  </link>
+  <link name="right_fr3v2_1_link3_accelerometer_top">
+      </link>
+  <joint name="right_fr3v2_1_link3_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 0.0" xyz="0.065099 0.077352 -0.00787" />
+    <parent link="right_fr3v2_1_link3" />
+    <child link="right_fr3v2_1_link3_accelerometer_top" />
+  </joint>
+  <link name="right_fr3v2_1_link3_accelerometer_bottom">
+      </link>
+  <joint name="right_fr3v2_1_link3_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="1.5708 1.5708 0.0" xyz="0.062769 0.073756 0.00155" />
+    <parent link="right_fr3v2_1_link3" />
+    <child link="right_fr3v2_1_link3_accelerometer_bottom" />
+  </joint>
+  <joint name="right_fr3v2_1_joint3" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0 -0.316 0" />
+    <parent link="right_fr3v2_1_link2" />
+    <child link="right_fr3v2_1_link3" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-2.9007400166666666" upper="2.9007400166666666" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-2.9007400166666666" soft_upper_limit="2.9007400166666666" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="right_fr3v2_1_link4">
+    <visual name="right_fr3v2_1_link4_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link4.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link4_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link4.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.084334 0.096836 0.006248" />
+      <mass value="2.186422" />
+      <inertia ixx="0.008878" ixy="-0.003749" ixz="0.001139" iyy="0.007628" iyz="-0.00046" izz="0.010295" />
+    </inertial>
+  </link>
+  <link name="right_fr3v2_1_link4_accelerometer_top">
+      </link>
+  <joint name="right_fr3v2_1_link4_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 -3.1416" xyz="-0.0651 0.046152 -0.00787" />
+    <parent link="right_fr3v2_1_link4" />
+    <child link="right_fr3v2_1_link4_accelerometer_top" />
+  </joint>
+  <link name="right_fr3v2_1_link4_accelerometer_bottom">
+      </link>
+  <joint name="right_fr3v2_1_link4_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="-1.5708 1.5708 0.0" xyz="-0.062775 0.049753 0.00155" />
+    <parent link="right_fr3v2_1_link4" />
+    <child link="right_fr3v2_1_link4_accelerometer_bottom" />
+  </joint>
+  <joint name="right_fr3v2_1_joint4" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0.0825 0 0" />
+    <parent link="right_fr3v2_1_link3" />
+    <child link="right_fr3v2_1_link4" />
+    <axis xyz="0 0 1" />
+    <limit effort="87.0" lower="-3.077020016666667" upper="-0.11693708333333333" velocity="2.62" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-3.077020016666667" soft_upper_limit="-0.11693708333333333" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="right_fr3v2_1_link5">
+    <visual name="right_fr3v2_1_link5_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link5.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link5_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link5.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000039 0.011821 -0.054936" />
+      <mass value="2.190783" />
+      <inertia ixx="0.031874" ixy="0.000134" ixz="-0.000265" iyy="0.029674" iyz="-0.004734" izz="0.004751" />
+    </inertial>
+  </link>
+  <link name="right_fr3v2_1_link5_accelerometer_top">
+      </link>
+  <joint name="right_fr3v2_1_link5_accelerometer_top_joint" type="fixed">
+    <origin rpy="-1.5708 0.0 0.0" xyz="-0.017363 0.085872 -0.00795" />
+    <parent link="right_fr3v2_1_link5" />
+    <child link="right_fr3v2_1_link5_accelerometer_top" />
+  </joint>
+  <link name="right_fr3v2_1_link5_accelerometer_bottom">
+      </link>
+  <joint name="right_fr3v2_1_link5_accelerometer_bottom_joint" type="fixed">
+    <origin rpy="1.5708 1.5708 0.0" xyz="-0.019742 0.082275 0.00146" />
+    <parent link="right_fr3v2_1_link5" />
+    <child link="right_fr3v2_1_link5_accelerometer_bottom" />
+  </joint>
+  <joint name="right_fr3v2_1_joint5" type="revolute">
+    <origin rpy="-1.570796326794897 0 0" xyz="-0.0825 0.384 0" />
+    <parent link="right_fr3v2_1_link4" />
+    <child link="right_fr3v2_1_link5" />
+    <axis xyz="0 0 1" />
+    <limit effort="12.0" lower="-2.87630335" upper="2.87630335" velocity="5.26" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-2.87630335" soft_upper_limit="2.87630335" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="right_fr3v2_1_link6">
+    <visual name="right_fr3v2_1_link6_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link6.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link6_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link6.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.069627 -0.016716 -0.037235" />
+      <mass value="1.583583" />
+      <inertia ixx="0.00286" ixy="-0.000553" ixz="-0.000638" iyy="0.00391" iyz="-0.00024" izz="0.00453" />
+    </inertial>
+  </link>
+  <joint name="right_fr3v2_1_joint6" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0 0 0" />
+    <parent link="right_fr3v2_1_link5" />
+    <child link="right_fr3v2_1_link6" />
+    <axis xyz="0 0 1" />
+    <limit effort="12.0" lower="0.43982265" upper="4.62163335" velocity="4.18" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="0.43982265" soft_upper_limit="4.62163335" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="right_fr3v2_1_link7">
+    <visual name="right_fr3v2_1_link7_visual">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/visual/link7.dae" />
+      </geometry>
+    </visual>
+    <collision name="right_fr3v2_1_link7_collision">
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/fr3/collision/link7.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.014555 0.009230 0.065858" />
+      <mass value="0.698686" />
+      <inertia ixx="0.000899" ixy="0.0" ixz="-1.3e-05" iyy="0.001099" iyz="-2.2e-05" izz="0.000702" />
+    </inertial>
+  </link>
+  <joint name="right_fr3v2_1_joint7" type="revolute">
+    <origin rpy="1.570796326794897 0 0" xyz="0.088 0 0" />
+    <parent link="right_fr3v2_1_link6" />
+    <child link="right_fr3v2_1_link7" />
+    <axis xyz="0 0 1" />
+    <limit effort="12.0" lower="-3.05083335" upper="3.05083335" velocity="5.26" />
+    <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-3.05083335" soft_upper_limit="3.05083335" />
+    <dynamics damping="0.003" friction="0.2" />
+  </joint>
+  <link name="right_fr3v2_1_link8" />
+  <joint name="right_fr3v2_1_joint8" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0.107" />
+    <parent link="right_fr3v2_1_link7" />
+    <child link="right_fr3v2_1_link8" />
+  </joint>
+  <material name="aluminum">
+    <color rgba="0.5 0.5 0.5 1" />
+  </material>
+  <material name="plastic">
+    <color rgba="0.1 0.1 0.1 1" />
+  </material>
+  <material name="zedm_mat">
+    <color rgba="0 0 0 1.0" />
+  </material>
+  <link name="imu_body_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/imu/olv-imu01.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.04 0.04 0.018" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.062" />
+      <inertia ixx="9.940666666666666e-06" ixy="0" ixz="0" iyy="9.940666666666666e-06" iyz="0" izz="1.6533333333333333e-05" />
+    </inertial>
+  </link>
+  <link name="imu_bottom_link" />
+  <link name="imu_top_link" />
+  <joint name="imu_body_joint" type="fixed">
+    <parent link="imu_mounting_point" />
+    <child link="imu_body_link" />
+    <origin rpy="0 0 0" xyz="0 0 0.009" />
+  </joint>
+  <joint name="imu_bottom_joint" type="fixed">
+    <parent link="imu_body_link" />
+    <child link="imu_bottom_link" />
+    <origin rpy="3.14159265359 0 -1.57079632679" xyz="0 0 -0.009" />
+  </joint>
+  <joint name="imu_right_joint" type="fixed">
+    <parent link="imu_body_link" />
+    <child link="imu_top_link" />
+    <origin rpy="0 0 0" xyz="0 0 0.009" />
+  </joint>
+  <joint name="camera_front_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="front_mounting_point" />
+    <child link="camera_front_bottom_screw_frame" />
+  </joint>
+  <link name="camera_front_bottom_screw_frame" />
+  <joint name="camera_front_link_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.011150000000000002 0.0475 0.0145" />
+    <parent link="camera_front_bottom_screw_frame" />
+    <child link="camera_front_link" />
+  </joint>
+  <link name="camera_front_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0.0046500000000000005 -0.0475 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/realsense/d455.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="aluminum" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <geometry>
+        <box size="0.026 0.124 0.029" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <mass value="0.116" />
+      <inertia ixx="0.00015676433333333334" ixy="0" ixz="0" iyy="1.4664333333333335e-05" iyz="0" izz="0.00015516933333333335" />
+    </inertial>
+  </link>
+  <joint name="camera_front_depth_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_front_link" />
+    <child link="camera_front_depth_frame" />
+  </joint>
+  <link name="camera_front_depth_frame" />
+  <joint name="camera_front_depth_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_front_depth_frame" />
+    <child link="camera_front_depth_optical_frame" />
+  </joint>
+  <link name="camera_front_depth_optical_frame" />
+  <joint name="camera_front_infra1_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="camera_front_link" />
+    <child link="camera_front_infra1_frame" />
+  </joint>
+  <link name="camera_front_infra1_frame" />
+  <joint name="camera_front_infra1_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_front_infra1_frame" />
+    <child link="camera_front_infra1_optical_frame" />
+  </joint>
+  <link name="camera_front_infra1_optical_frame" />
+  <joint name="camera_front_infra2_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.095 0" />
+    <parent link="camera_front_link" />
+    <child link="camera_front_infra2_frame" />
+  </joint>
+  <link name="camera_front_infra2_frame" />
+  <joint name="camera_front_infra2_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_front_infra2_frame" />
+    <child link="camera_front_infra2_optical_frame" />
+  </joint>
+  <link name="camera_front_infra2_optical_frame" />
+  <joint name="camera_front_color_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.059 0" />
+    <parent link="camera_front_link" />
+    <child link="camera_front_color_frame" />
+  </joint>
+  <link name="camera_front_color_frame" />
+  <joint name="camera_front_color_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_front_color_frame" />
+    <child link="camera_front_color_optical_frame" />
+  </joint>
+  <link name="camera_front_color_optical_frame" />
+  <link name="camera_front_accel_frame" />
+  <link name="camera_front_accel_optical_frame" />
+  <link name="camera_front_gyro_frame" />
+  <link name="camera_front_gyro_optical_frame" />
+  <link name="camera_front_imu_optical_frame" />
+  <joint name="camera_front_accel_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_front_link" />
+    <child link="camera_front_accel_frame" />
+  </joint>
+  <joint name="camera_front_accel_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_front_accel_frame" />
+    <child link="camera_front_accel_optical_frame" />
+  </joint>
+  <joint name="camera_front_gyro_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_front_link" />
+    <child link="camera_front_gyro_frame" />
+  </joint>
+  <joint name="camera_front_gyro_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_front_gyro_frame" />
+    <child link="camera_front_gyro_optical_frame" />
+  </joint>
+  <joint name="camera_front_imu_optical_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_front_gyro_optical_frame" />
+    <child link="camera_front_imu_optical_frame" />
+  </joint>
+  <joint name="camera_rear_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="rear_mounting_point" />
+    <child link="camera_rear_bottom_screw_frame" />
+  </joint>
+  <link name="camera_rear_bottom_screw_frame" />
+  <joint name="camera_rear_link_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.011150000000000002 0.0475 0.0145" />
+    <parent link="camera_rear_bottom_screw_frame" />
+    <child link="camera_rear_link" />
+  </joint>
+  <link name="camera_rear_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0.0046500000000000005 -0.0475 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/realsense/d455.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="aluminum" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <geometry>
+        <box size="0.026 0.124 0.029" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <mass value="0.116" />
+      <inertia ixx="0.00015676433333333334" ixy="0" ixz="0" iyy="1.4664333333333335e-05" iyz="0" izz="0.00015516933333333335" />
+    </inertial>
+  </link>
+  <joint name="camera_rear_depth_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_rear_link" />
+    <child link="camera_rear_depth_frame" />
+  </joint>
+  <link name="camera_rear_depth_frame" />
+  <joint name="camera_rear_depth_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_rear_depth_frame" />
+    <child link="camera_rear_depth_optical_frame" />
+  </joint>
+  <link name="camera_rear_depth_optical_frame" />
+  <joint name="camera_rear_infra1_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="camera_rear_link" />
+    <child link="camera_rear_infra1_frame" />
+  </joint>
+  <link name="camera_rear_infra1_frame" />
+  <joint name="camera_rear_infra1_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_rear_infra1_frame" />
+    <child link="camera_rear_infra1_optical_frame" />
+  </joint>
+  <link name="camera_rear_infra1_optical_frame" />
+  <joint name="camera_rear_infra2_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.095 0" />
+    <parent link="camera_rear_link" />
+    <child link="camera_rear_infra2_frame" />
+  </joint>
+  <link name="camera_rear_infra2_frame" />
+  <joint name="camera_rear_infra2_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_rear_infra2_frame" />
+    <child link="camera_rear_infra2_optical_frame" />
+  </joint>
+  <link name="camera_rear_infra2_optical_frame" />
+  <joint name="camera_rear_color_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.059 0" />
+    <parent link="camera_rear_link" />
+    <child link="camera_rear_color_frame" />
+  </joint>
+  <link name="camera_rear_color_frame" />
+  <joint name="camera_rear_color_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_rear_color_frame" />
+    <child link="camera_rear_color_optical_frame" />
+  </joint>
+  <link name="camera_rear_color_optical_frame" />
+  <link name="camera_rear_accel_frame" />
+  <link name="camera_rear_accel_optical_frame" />
+  <link name="camera_rear_gyro_frame" />
+  <link name="camera_rear_gyro_optical_frame" />
+  <link name="camera_rear_imu_optical_frame" />
+  <joint name="camera_rear_accel_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_rear_link" />
+    <child link="camera_rear_accel_frame" />
+  </joint>
+  <joint name="camera_rear_accel_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_rear_accel_frame" />
+    <child link="camera_rear_accel_optical_frame" />
+  </joint>
+  <joint name="camera_rear_gyro_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_rear_link" />
+    <child link="camera_rear_gyro_frame" />
+  </joint>
+  <joint name="camera_rear_gyro_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_rear_gyro_frame" />
+    <child link="camera_rear_gyro_optical_frame" />
+  </joint>
+  <joint name="camera_rear_imu_optical_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_rear_gyro_optical_frame" />
+    <child link="camera_rear_imu_optical_frame" />
+  </joint>
+  <joint name="camera_left_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="left_mounting_point" />
+    <child link="camera_left_bottom_screw_frame" />
+  </joint>
+  <link name="camera_left_bottom_screw_frame" />
+  <joint name="camera_left_link_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.011150000000000002 0.0475 0.0145" />
+    <parent link="camera_left_bottom_screw_frame" />
+    <child link="camera_left_link" />
+  </joint>
+  <link name="camera_left_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0.0046500000000000005 -0.0475 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/realsense/d455.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="aluminum" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <geometry>
+        <box size="0.026 0.124 0.029" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <mass value="0.116" />
+      <inertia ixx="0.00015676433333333334" ixy="0" ixz="0" iyy="1.4664333333333335e-05" iyz="0" izz="0.00015516933333333335" />
+    </inertial>
+  </link>
+  <joint name="camera_left_depth_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_left_link" />
+    <child link="camera_left_depth_frame" />
+  </joint>
+  <link name="camera_left_depth_frame" />
+  <joint name="camera_left_depth_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_left_depth_frame" />
+    <child link="camera_left_depth_optical_frame" />
+  </joint>
+  <link name="camera_left_depth_optical_frame" />
+  <joint name="camera_left_infra1_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="camera_left_link" />
+    <child link="camera_left_infra1_frame" />
+  </joint>
+  <link name="camera_left_infra1_frame" />
+  <joint name="camera_left_infra1_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_left_infra1_frame" />
+    <child link="camera_left_infra1_optical_frame" />
+  </joint>
+  <link name="camera_left_infra1_optical_frame" />
+  <joint name="camera_left_infra2_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.095 0" />
+    <parent link="camera_left_link" />
+    <child link="camera_left_infra2_frame" />
+  </joint>
+  <link name="camera_left_infra2_frame" />
+  <joint name="camera_left_infra2_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_left_infra2_frame" />
+    <child link="camera_left_infra2_optical_frame" />
+  </joint>
+  <link name="camera_left_infra2_optical_frame" />
+  <joint name="camera_left_color_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.059 0" />
+    <parent link="camera_left_link" />
+    <child link="camera_left_color_frame" />
+  </joint>
+  <link name="camera_left_color_frame" />
+  <joint name="camera_left_color_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_left_color_frame" />
+    <child link="camera_left_color_optical_frame" />
+  </joint>
+  <link name="camera_left_color_optical_frame" />
+  <link name="camera_left_accel_frame" />
+  <link name="camera_left_accel_optical_frame" />
+  <link name="camera_left_gyro_frame" />
+  <link name="camera_left_gyro_optical_frame" />
+  <link name="camera_left_imu_optical_frame" />
+  <joint name="camera_left_accel_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_left_link" />
+    <child link="camera_left_accel_frame" />
+  </joint>
+  <joint name="camera_left_accel_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_left_accel_frame" />
+    <child link="camera_left_accel_optical_frame" />
+  </joint>
+  <joint name="camera_left_gyro_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_left_link" />
+    <child link="camera_left_gyro_frame" />
+  </joint>
+  <joint name="camera_left_gyro_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_left_gyro_frame" />
+    <child link="camera_left_gyro_optical_frame" />
+  </joint>
+  <joint name="camera_left_imu_optical_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_left_gyro_optical_frame" />
+    <child link="camera_left_imu_optical_frame" />
+  </joint>
+  <joint name="camera_right_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="right_mounting_point" />
+    <child link="camera_right_bottom_screw_frame" />
+  </joint>
+  <link name="camera_right_bottom_screw_frame" />
+  <joint name="camera_right_link_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.011150000000000002 0.0475 0.0145" />
+    <parent link="camera_right_bottom_screw_frame" />
+    <child link="camera_right_link" />
+  </joint>
+  <link name="camera_right_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0.0046500000000000005 -0.0475 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/realsense/d455.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="aluminum" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <geometry>
+        <box size="0.026 0.124 0.029" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00845 -0.0475 0" />
+      <mass value="0.116" />
+      <inertia ixx="0.00015676433333333334" ixy="0" ixz="0" iyy="1.4664333333333335e-05" iyz="0" izz="0.00015516933333333335" />
+    </inertial>
+  </link>
+  <joint name="camera_right_depth_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_right_link" />
+    <child link="camera_right_depth_frame" />
+  </joint>
+  <link name="camera_right_depth_frame" />
+  <joint name="camera_right_depth_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_right_depth_frame" />
+    <child link="camera_right_depth_optical_frame" />
+  </joint>
+  <link name="camera_right_depth_optical_frame" />
+  <joint name="camera_right_infra1_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="camera_right_link" />
+    <child link="camera_right_infra1_frame" />
+  </joint>
+  <link name="camera_right_infra1_frame" />
+  <joint name="camera_right_infra1_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_right_infra1_frame" />
+    <child link="camera_right_infra1_optical_frame" />
+  </joint>
+  <link name="camera_right_infra1_optical_frame" />
+  <joint name="camera_right_infra2_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.095 0" />
+    <parent link="camera_right_link" />
+    <child link="camera_right_infra2_frame" />
+  </joint>
+  <link name="camera_right_infra2_frame" />
+  <joint name="camera_right_infra2_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_right_infra2_frame" />
+    <child link="camera_right_infra2_optical_frame" />
+  </joint>
+  <link name="camera_right_infra2_optical_frame" />
+  <joint name="camera_right_color_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.059 0" />
+    <parent link="camera_right_link" />
+    <child link="camera_right_color_frame" />
+  </joint>
+  <link name="camera_right_color_frame" />
+  <joint name="camera_right_color_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_right_color_frame" />
+    <child link="camera_right_color_optical_frame" />
+  </joint>
+  <link name="camera_right_color_optical_frame" />
+  <link name="camera_right_accel_frame" />
+  <link name="camera_right_accel_optical_frame" />
+  <link name="camera_right_gyro_frame" />
+  <link name="camera_right_gyro_optical_frame" />
+  <link name="camera_right_imu_optical_frame" />
+  <joint name="camera_right_accel_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_right_link" />
+    <child link="camera_right_accel_frame" />
+  </joint>
+  <joint name="camera_right_accel_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_right_accel_frame" />
+    <child link="camera_right_accel_optical_frame" />
+  </joint>
+  <joint name="camera_right_gyro_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.01602 -0.03022 0.0074" />
+    <parent link="camera_right_link" />
+    <child link="camera_right_gyro_frame" />
+  </joint>
+  <joint name="camera_right_gyro_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="camera_right_gyro_frame" />
+    <child link="camera_right_gyro_optical_frame" />
+  </joint>
+  <joint name="camera_right_imu_optical_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="camera_right_gyro_optical_frame" />
+    <child link="camera_right_imu_optical_frame" />
+  </joint>
+  <joint name="lidar_front_base_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="lidar_front_mounting_point" />
+    <child link="lidar_front_base" />
+  </joint>
+  <link name="lidar_front_base" />
+  <joint name="lidar_front_joint" type="fixed">
+    <parent link="lidar_front_base" />
+    <child link="lidar_front" />
+    <origin rpy="0 0 -1.57" xyz="0 0 0" />
+  </joint>
+  <link name="lidar_front">
+    <visual>
+      <origin rpy="0 0 1.57" xyz="-0.01 -0.08 -0.04" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3.dae" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0 0.0 0.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 1.57" xyz="-0.01 -0.08 -0.04" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3_collision.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 1.57" xyz="-0.002435771168344046 0.0006553797757885476 -0.0189050711" />
+      <mass value="0.67" />
+      <inertia ixx="0.0011300529807275876" ixy="0" ixz="0" iyy="0.000994952995771619" iyz="0" izz="0.0014065978267440331" />
+    </inertial>
+  </link>
+  <joint name="lidar_rear_base_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="lidar_rear_mounting_point" />
+    <child link="lidar_rear_base" />
+  </joint>
+  <link name="lidar_rear_base" />
+  <joint name="lidar_rear_joint" type="fixed">
+    <parent link="lidar_rear_base" />
+    <child link="lidar_rear" />
+    <origin rpy="0 0 -1.57" xyz="0 0 0" />
+  </joint>
+  <link name="lidar_rear">
+    <visual>
+      <origin rpy="0 0 1.57" xyz="-0.01 -0.08 -0.04" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3.dae" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.0 0.0 0.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 1.57" xyz="-0.01 -0.08 -0.04" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3_collision.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 1.57" xyz="-0.002435771168344046 0.0006553797757885476 -0.0189050711" />
+      <mass value="0.67" />
+      <inertia ixx="0.0011300529807275876" ixy="0" ixz="0" iyy="0.000994952995771619" iyz="0" izz="0.0014065978267440331" />
+    </inertial>
+  </link>
+  <joint name="left_ur_to_robotiq_joint" type="fixed">
+    <parent link="left_fr3v2_1_link8" />
+    <child link="left_ur_to_robotiq_link" />
+    <origin rpy="0 0 -1.5707963267948966" xyz="0 0 0" />
+  </joint>
+  <link name="left_ur_to_robotiq_link">
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/ur_to_robotiq_adapter.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/ur_to_robotiq_adapter.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.01" />
+      <origin xyz="0 0 0.00545" />
+      <inertia ixx="3.7536333333333325e-06" ixy="0.0" ixz="0.0" iyy="3.7536333333333325e-06" iyz="0.0" izz="7.03125e-06" />
+    </inertial>
+  </link>
+  <joint name="left_gripper_side_joint" type="fixed">
+    <parent link="left_ur_to_robotiq_link" />
+    <child link="left_gripper_mount_link" />
+    <origin rpy="0 0 0" xyz="0 0 0.011" />
+  </joint>
+  <link name="left_gripper_mount_link" />
+  <link name="left_robotiq_85_base_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/robotiq_base.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/robotiq_base.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 2.274e-05 0.03232288" />
+      <mass value="6.6320197e-01" />
+      <inertia ixx="5.1617816e-04" ixy="2.936e-8" ixz="0.0" iyy="5.8802208e-04" iyz="-3.2296e-7" izz="3.9462776e-04" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_left_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.01213197 0.0002 -0.00058647" />
+      <mass value="1.384773208e-02" />
+      <inertia ixx="3.5232e-7" ixy="0.0" ixz="1.1744e-7" iyy="2.31944e-6" iyz="0" izz="2.23136e-6" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_right_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.01213197 0.0002 -0.00058647" />
+      <mass value="1.384773208e-02" />
+      <inertia ixx="3.5232e-7" ixy="0.0" ixz="-1.1744e-7" iyy="2.31944e-6" iyz="0.0" izz="2.23136e-6" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_left_finger_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_finger.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_finger.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00346899 -0.00079447 0.01867121" />
+      <mass value="4.260376752e-02" />
+      <inertia ixx="1.385792000000000e-05" ixy="0.0" ixz="-2.17264e-06" iyy="1.183208e-05" iyz="0.0" izz="5.19672e-06" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_right_finger_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_finger.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_finger.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00346899 -5.53e-06 0.01867121" />
+      <mass value="4.260376752000000e-02" />
+      <inertia ixx="1.385792e-05" ixy="0.0" ixz="2.17264e-06" iyy="1.183208e-05" iyz="0.0" izz="5.19672e-06" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_left_inner_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_inner_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_inner_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.01897699 0.00015001 0.02247101" />
+      <mass value="2.969376448e-02" />
+      <inertia ixx="9.57136e-06" ixy="0.0" ixz="-3.93424e-06" iyy="8.69056e-06" iyz="0.0" izz="8.19144e-06" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_right_inner_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_inner_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_inner_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.01926824 5.001e-05 0.02222178" />
+      <mass value="2.969376448e-02" />
+      <inertia ixx="9.42456e-06" ixy="0.0" ixz="3.9636e-06" iyy="8.69056e-06" iyz="0.0" izz="8.33824e-06" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_left_finger_tip_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_finger_tip.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_finger_tip.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.01456706 -0.0008 0.01649701" />
+      <mass value="4.268588744e-02" />
+      <inertia ixx="1.048152e-05" ixy="0.0" ixz="3.5232e-6" iyy="1.197888e-05" iyz="0.0" izz="4.22784e-06" />
+    </inertial>
+  </link>
+  <link name="left_robotiq_85_right_finger_tip_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_finger_tip.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_finger_tip.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.01456706 5e-05 0.01649701" />
+      <mass value="4.268588744e-02" />
+      <inertia ixx="1.048152e-05" ixy="0.0" ixz="-3.5232e-06" iyy="1.197888e-05" iyz="0.0" izz="4.22784e-06" />
+    </inertial>
+  </link>
+  <joint name="left_robotiq_85_base_joint" type="fixed">
+    <parent link="left_gripper_mount_link" />
+    <child link="left_robotiq_85_base_link" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <joint name="left_robotiq_85_left_knuckle_joint" type="revolute">
+    <parent link="left_robotiq_85_base_link" />
+    <child link="left_robotiq_85_left_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.03060114 0.0 0.05490452" />
+    <limit effort="50" lower="0.0" upper="0.8" velocity="0.5" />
+  </joint>
+  <joint name="left_robotiq_85_right_knuckle_joint" type="revolute">
+    <parent link="left_robotiq_85_base_link" />
+    <child link="left_robotiq_85_right_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="-0.03060114 0.0 0.05490452" />
+    <limit effort="50" lower="-0.8" upper="0.0" velocity="0.5" />
+    <mimic joint="left_robotiq_85_left_knuckle_joint" multiplier="-1" />
+  </joint>
+  <joint name="left_robotiq_85_left_finger_joint" type="fixed">
+    <parent link="left_robotiq_85_left_knuckle_link" />
+    <child link="left_robotiq_85_left_finger_link" />
+    <origin rpy="0 0 0" xyz="0.03152616 0.0 -0.00376347" />
+  </joint>
+  <joint name="left_robotiq_85_right_finger_joint" type="fixed">
+    <parent link="left_robotiq_85_right_knuckle_link" />
+    <child link="left_robotiq_85_right_finger_link" />
+    <origin rpy="0 0 0" xyz="-0.03152616 0.0 -0.00376347" />
+  </joint>
+  <joint name="left_robotiq_85_left_inner_knuckle_joint" type="revolute">
+    <parent link="left_robotiq_85_base_link" />
+    <child link="left_robotiq_85_left_inner_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.0127 0.0 0.06142" />
+    <mimic joint="left_robotiq_85_left_knuckle_joint" />
+    <limit effort="50" lower="0.0" upper="0.8" velocity="0.5" />
+  </joint>
+  <joint name="left_robotiq_85_right_inner_knuckle_joint" type="revolute">
+    <parent link="left_robotiq_85_base_link" />
+    <child link="left_robotiq_85_right_inner_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="-0.0127 0.0 0.06142" />
+    <mimic joint="left_robotiq_85_left_knuckle_joint" multiplier="-1" />
+    <limit effort="50" lower="-0.8" upper="0.0" velocity="0.5" />
+  </joint>
+  <joint name="left_robotiq_85_left_finger_tip_joint" type="revolute">
+    <parent link="left_robotiq_85_left_finger_link" />
+    <child link="left_robotiq_85_left_finger_tip_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.00563134 0.0 0.04718515" />
+    <mimic joint="left_robotiq_85_left_knuckle_joint" multiplier="-1" />
+    <limit effort="50" lower="-0.8" upper="0.0" velocity="0.5" />
+  </joint>
+  <joint name="left_robotiq_85_right_finger_tip_joint" type="revolute">
+    <parent link="left_robotiq_85_right_finger_link" />
+    <child link="left_robotiq_85_right_finger_tip_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="-0.00563134 0.0 0.04718515" />
+    <mimic joint="left_robotiq_85_left_knuckle_joint" />
+    <limit effort="50" lower="0.0" upper="0.8" velocity="0.5" />
+  </joint>
+  <link name="left__wrist_camera_mount_casing_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/wrist_mount/visual/wristcam_mount_D405_robotiq.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/wrist_mount/collision/wristcam_mount_D405_robotiq.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+      <mass value="0.05" />
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+    </inertial>
+  </link>
+  <joint name="left__wrist_camera_mount_base_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.0 0.027 0.0363" />
+    <parent link="left_robotiq_85_base_link" />
+    <child link="left__wrist_camera_mount_casing_link" />
+  </joint>
+  <link name="left__wrist_camera_mount_link" />
+  <joint name="left__wrist_camera_mount_attachment_joint" type="fixed">
+    <parent link="left__wrist_camera_mount_casing_link" />
+    <child link="left__wrist_camera_mount_link" />
+    <origin rpy="0 -1.2217304763960306 -1.5707963267948966" xyz="0 0.0186 0.008" />
+  </joint>
+  <joint name="left__wrist_camera_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="left__wrist_camera_mount_link" />
+    <child link="left__wrist_camera_bottom_screw_frame" />
+  </joint>
+  <link name="left__wrist_camera_bottom_screw_frame" />
+  <joint name="left__wrist_camera_link_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.01085 0.009 0.021" />
+    <parent link="left__wrist_camera_bottom_screw_frame" />
+    <child link="left__wrist_camera_link" />
+  </joint>
+  <link name="left__wrist_camera_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0.0038 -0.009 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/realsense/d405.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="aluminum" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.0078 -0.009 0" />
+      <geometry>
+        <box size="0.023 0.042 0.042" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0078 -0.009 0" />
+      <mass value="0.058" />
+      <inertia ixx="1.7052000000000002e-05" ixy="0" ixz="0" iyy="1.1082833333333333e-05" iyz="0" izz="1.1082833333333333e-05" />
+    </inertial>
+  </link>
+  <joint name="left__wrist_camera_depth_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="left__wrist_camera_link" />
+    <child link="left__wrist_camera_depth_frame" />
+  </joint>
+  <link name="left__wrist_camera_depth_frame" />
+  <joint name="left__wrist_camera_depth_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="left__wrist_camera_depth_frame" />
+    <child link="left__wrist_camera_depth_optical_frame" />
+  </joint>
+  <link name="left__wrist_camera_depth_optical_frame" />
+  <joint name="left__wrist_camera_infra1_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="left__wrist_camera_link" />
+    <child link="left__wrist_camera_infra1_frame" />
+  </joint>
+  <link name="left__wrist_camera_infra1_frame" />
+  <joint name="left__wrist_camera_infra1_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="left__wrist_camera_infra1_frame" />
+    <child link="left__wrist_camera_infra1_optical_frame" />
+  </joint>
+  <link name="left__wrist_camera_infra1_optical_frame" />
+  <joint name="left__wrist_camera_infra2_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.018 0" />
+    <parent link="left__wrist_camera_link" />
+    <child link="left__wrist_camera_infra2_frame" />
+  </joint>
+  <link name="left__wrist_camera_infra2_frame" />
+  <joint name="left__wrist_camera_infra2_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="left__wrist_camera_infra2_frame" />
+    <child link="left__wrist_camera_infra2_optical_frame" />
+  </joint>
+  <link name="left__wrist_camera_infra2_optical_frame" />
+  <joint name="left__wrist_camera_color_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="left__wrist_camera_link" />
+    <child link="left__wrist_camera_color_frame" />
+  </joint>
+  <link name="left__wrist_camera_color_frame" />
+  <joint name="left__wrist_camera_color_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="left__wrist_camera_color_frame" />
+    <child link="left__wrist_camera_color_optical_frame" />
+  </joint>
+  <link name="left__wrist_camera_color_optical_frame" />
+  <joint name="right_ur_to_robotiq_joint" type="fixed">
+    <parent link="right_fr3v2_1_link8" />
+    <child link="right_ur_to_robotiq_link" />
+    <origin rpy="0 0 -1.5707963267948966" xyz="0 0 0" />
+  </joint>
+  <link name="right_ur_to_robotiq_link">
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/ur_to_robotiq_adapter.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/ur_to_robotiq_adapter.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.01" />
+      <origin xyz="0 0 0.00545" />
+      <inertia ixx="3.7536333333333325e-06" ixy="0.0" ixz="0.0" iyy="3.7536333333333325e-06" iyz="0.0" izz="7.03125e-06" />
+    </inertial>
+  </link>
+  <joint name="right_gripper_side_joint" type="fixed">
+    <parent link="right_ur_to_robotiq_link" />
+    <child link="right_gripper_mount_link" />
+    <origin rpy="0 0 0" xyz="0 0 0.011" />
+  </joint>
+  <link name="right_gripper_mount_link" />
+  <link name="right_robotiq_85_base_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/robotiq_base.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/robotiq_base.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 2.274e-05 0.03232288" />
+      <mass value="6.6320197e-01" />
+      <inertia ixx="5.1617816e-04" ixy="2.936e-8" ixz="0.0" iyy="5.8802208e-04" iyz="-3.2296e-7" izz="3.9462776e-04" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_left_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.01213197 0.0002 -0.00058647" />
+      <mass value="1.384773208e-02" />
+      <inertia ixx="3.5232e-7" ixy="0.0" ixz="1.1744e-7" iyy="2.31944e-6" iyz="0" izz="2.23136e-6" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_right_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.01213197 0.0002 -0.00058647" />
+      <mass value="1.384773208e-02" />
+      <inertia ixx="3.5232e-7" ixy="0.0" ixz="-1.1744e-7" iyy="2.31944e-6" iyz="0.0" izz="2.23136e-6" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_left_finger_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_finger.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_finger.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00346899 -0.00079447 0.01867121" />
+      <mass value="4.260376752e-02" />
+      <inertia ixx="1.385792000000000e-05" ixy="0.0" ixz="-2.17264e-06" iyy="1.183208e-05" iyz="0.0" izz="5.19672e-06" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_right_finger_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_finger.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_finger.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00346899 -5.53e-06 0.01867121" />
+      <mass value="4.260376752000000e-02" />
+      <inertia ixx="1.385792e-05" ixy="0.0" ixz="2.17264e-06" iyy="1.183208e-05" iyz="0.0" izz="5.19672e-06" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_left_inner_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_inner_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_inner_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.01897699 0.00015001 0.02247101" />
+      <mass value="2.969376448e-02" />
+      <inertia ixx="9.57136e-06" ixy="0.0" ixz="-3.93424e-06" iyy="8.69056e-06" iyz="0.0" izz="8.19144e-06" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_right_inner_knuckle_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_inner_knuckle.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_inner_knuckle.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.01926824 5.001e-05 0.02222178" />
+      <mass value="2.969376448e-02" />
+      <inertia ixx="9.42456e-06" ixy="0.0" ixz="3.9636e-06" iyy="8.69056e-06" iyz="0.0" izz="8.33824e-06" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_left_finger_tip_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/left_finger_tip.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/left_finger_tip.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.01456706 -0.0008 0.01649701" />
+      <mass value="4.268588744e-02" />
+      <inertia ixx="1.048152e-05" ixy="0.0" ixz="3.5232e-6" iyy="1.197888e-05" iyz="0.0" izz="4.22784e-06" />
+    </inertial>
+  </link>
+  <link name="right_robotiq_85_right_finger_tip_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/visual/right_finger_tip.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/robotiq_2f85/collision/right_finger_tip.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.01456706 5e-05 0.01649701" />
+      <mass value="4.268588744e-02" />
+      <inertia ixx="1.048152e-05" ixy="0.0" ixz="-3.5232e-06" iyy="1.197888e-05" iyz="0.0" izz="4.22784e-06" />
+    </inertial>
+  </link>
+  <joint name="right_robotiq_85_base_joint" type="fixed">
+    <parent link="right_gripper_mount_link" />
+    <child link="right_robotiq_85_base_link" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <joint name="right_robotiq_85_left_knuckle_joint" type="revolute">
+    <parent link="right_robotiq_85_base_link" />
+    <child link="right_robotiq_85_left_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.03060114 0.0 0.05490452" />
+    <limit effort="50" lower="0.0" upper="0.8" velocity="0.5" />
+  </joint>
+  <joint name="right_robotiq_85_right_knuckle_joint" type="revolute">
+    <parent link="right_robotiq_85_base_link" />
+    <child link="right_robotiq_85_right_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="-0.03060114 0.0 0.05490452" />
+    <limit effort="50" lower="-0.8" upper="0.0" velocity="0.5" />
+    <mimic joint="right_robotiq_85_left_knuckle_joint" multiplier="-1" />
+  </joint>
+  <joint name="right_robotiq_85_left_finger_joint" type="fixed">
+    <parent link="right_robotiq_85_left_knuckle_link" />
+    <child link="right_robotiq_85_left_finger_link" />
+    <origin rpy="0 0 0" xyz="0.03152616 0.0 -0.00376347" />
+  </joint>
+  <joint name="right_robotiq_85_right_finger_joint" type="fixed">
+    <parent link="right_robotiq_85_right_knuckle_link" />
+    <child link="right_robotiq_85_right_finger_link" />
+    <origin rpy="0 0 0" xyz="-0.03152616 0.0 -0.00376347" />
+  </joint>
+  <joint name="right_robotiq_85_left_inner_knuckle_joint" type="revolute">
+    <parent link="right_robotiq_85_base_link" />
+    <child link="right_robotiq_85_left_inner_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.0127 0.0 0.06142" />
+    <mimic joint="right_robotiq_85_left_knuckle_joint" />
+    <limit effort="50" lower="0.0" upper="0.8" velocity="0.5" />
+  </joint>
+  <joint name="right_robotiq_85_right_inner_knuckle_joint" type="revolute">
+    <parent link="right_robotiq_85_base_link" />
+    <child link="right_robotiq_85_right_inner_knuckle_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="-0.0127 0.0 0.06142" />
+    <mimic joint="right_robotiq_85_left_knuckle_joint" multiplier="-1" />
+    <limit effort="50" lower="-0.8" upper="0.0" velocity="0.5" />
+  </joint>
+  <joint name="right_robotiq_85_left_finger_tip_joint" type="revolute">
+    <parent link="right_robotiq_85_left_finger_link" />
+    <child link="right_robotiq_85_left_finger_tip_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.00563134 0.0 0.04718515" />
+    <mimic joint="right_robotiq_85_left_knuckle_joint" multiplier="-1" />
+    <limit effort="50" lower="-0.8" upper="0.0" velocity="0.5" />
+  </joint>
+  <joint name="right_robotiq_85_right_finger_tip_joint" type="revolute">
+    <parent link="right_robotiq_85_right_finger_link" />
+    <child link="right_robotiq_85_right_finger_tip_link" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="-0.00563134 0.0 0.04718515" />
+    <mimic joint="right_robotiq_85_left_knuckle_joint" />
+    <limit effort="50" lower="0.0" upper="0.8" velocity="0.5" />
+  </joint>
+  <link name="right__wrist_camera_mount_casing_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/wrist_mount/visual/wristcam_mount_D405_robotiq.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/wrist_mount/collision/wristcam_mount_D405_robotiq.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+      <mass value="0.05" />
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+    </inertial>
+  </link>
+  <joint name="right__wrist_camera_mount_base_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.0 0.027 0.0363" />
+    <parent link="right_robotiq_85_base_link" />
+    <child link="right__wrist_camera_mount_casing_link" />
+  </joint>
+  <link name="right__wrist_camera_mount_link" />
+  <joint name="right__wrist_camera_mount_attachment_joint" type="fixed">
+    <parent link="right__wrist_camera_mount_casing_link" />
+    <child link="right__wrist_camera_mount_link" />
+    <origin rpy="0 -1.2217304763960306 -1.5707963267948966" xyz="0 0.0186 0.008" />
+  </joint>
+  <joint name="right__wrist_camera_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="right__wrist_camera_mount_link" />
+    <child link="right__wrist_camera_bottom_screw_frame" />
+  </joint>
+  <link name="right__wrist_camera_bottom_screw_frame" />
+  <joint name="right__wrist_camera_link_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0.01085 0.009 0.021" />
+    <parent link="right__wrist_camera_bottom_screw_frame" />
+    <child link="right__wrist_camera_link" />
+  </joint>
+  <link name="right__wrist_camera_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0.0038 -0.009 0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/realsense/d405.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="aluminum" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.0078 -0.009 0" />
+      <geometry>
+        <box size="0.023 0.042 0.042" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0078 -0.009 0" />
+      <mass value="0.058" />
+      <inertia ixx="1.7052000000000002e-05" ixy="0" ixz="0" iyy="1.1082833333333333e-05" iyz="0" izz="1.1082833333333333e-05" />
+    </inertial>
+  </link>
+  <joint name="right__wrist_camera_depth_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="right__wrist_camera_link" />
+    <child link="right__wrist_camera_depth_frame" />
+  </joint>
+  <link name="right__wrist_camera_depth_frame" />
+  <joint name="right__wrist_camera_depth_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="right__wrist_camera_depth_frame" />
+    <child link="right__wrist_camera_depth_optical_frame" />
+  </joint>
+  <link name="right__wrist_camera_depth_optical_frame" />
+  <joint name="right__wrist_camera_infra1_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="right__wrist_camera_link" />
+    <child link="right__wrist_camera_infra1_frame" />
+  </joint>
+  <link name="right__wrist_camera_infra1_frame" />
+  <joint name="right__wrist_camera_infra1_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="right__wrist_camera_infra1_frame" />
+    <child link="right__wrist_camera_infra1_optical_frame" />
+  </joint>
+  <link name="right__wrist_camera_infra1_optical_frame" />
+  <joint name="right__wrist_camera_infra2_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 -0.018 0" />
+    <parent link="right__wrist_camera_link" />
+    <child link="right__wrist_camera_infra2_frame" />
+  </joint>
+  <link name="right__wrist_camera_infra2_frame" />
+  <joint name="right__wrist_camera_infra2_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="right__wrist_camera_infra2_frame" />
+    <child link="right__wrist_camera_infra2_optical_frame" />
+  </joint>
+  <link name="right__wrist_camera_infra2_optical_frame" />
+  <joint name="right__wrist_camera_color_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0 0" />
+    <parent link="right__wrist_camera_link" />
+    <child link="right__wrist_camera_color_frame" />
+  </joint>
+  <link name="right__wrist_camera_color_frame" />
+  <joint name="right__wrist_camera_color_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="right__wrist_camera_color_frame" />
+    <child link="right__wrist_camera_color_optical_frame" />
+  </joint>
+  <link name="right__wrist_camera_color_optical_frame" />
+  <link name="head_camera_link" />
+  <link name="head_camera_center">
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0 0.0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/zedm.stl" />
+      </geometry>
+      <material name="zedm_mat" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 0 0.0" />
+      <geometry>
+        <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/zedm.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00705662255 0.0077707019 -2.110125e-05" />
+      <mass value="0.06" />
+      <inertia ixx="8.192179906792689e-05" ixy="0" ixz="0" iyy="7.89690939498357e-06" iyz="0" izz="8.272566807909639e-05" />
+    </inertial>
+  </link>
+  <joint name="head_camera_center_joint" type="fixed">
+    <parent link="head_camera_link" />
+    <child link="head_camera_center" />
+    <origin rpy="0 0.0 0" xyz="0 0 0.01325" />
+  </joint>
+  <link name="head_left_camera_frame" />
+  <joint name="head_left_camera_joint" type="fixed">
+    <parent link="head_camera_center" />
+    <child link="head_left_camera_frame" />
+    <origin rpy="0 0 0" xyz="0.0 0.0315 0" />
+  </joint>
+  <link name="head_left_camera_frame_optical" />
+  <joint name="head_left_camera_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0.0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="head_left_camera_frame" />
+    <child link="head_left_camera_frame_optical" />
+  </joint>
+  <link name="head_right_camera_frame" />
+  <joint name="head_right_camera_joint" type="fixed">
+    <parent link="head_camera_center" />
+    <child link="head_right_camera_frame" />
+    <origin rpy="0 0 0" xyz="0.0 -0.0315 0" />
+  </joint>
+  <link name="head_right_camera_frame_optical" />
+  <joint name="head_right_camera_optical_joint" type="fixed">
+    <origin rpy="-1.5707963267948966 0.0 -1.5707963267948966" xyz="0 0 0" />
+    <parent link="head_right_camera_frame" />
+    <child link="head_right_camera_frame_optical" />
+  </joint>
+  <joint name="head_camera_mounting_joint" type="fixed">
+    <parent link="head_camera_mounting_point" />
+    <child link="head_camera_link" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+</robot>

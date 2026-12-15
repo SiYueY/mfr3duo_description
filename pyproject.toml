@@ -1,0 +1,29 @@
+[project]
+name = "mfr3duo-description"
+version = "2.0.0"
+description = "Native MuJoCo reference consumer and model qualification tools for Mobile FR3 Duo"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "mujoco==3.17.0",
+    "numpy==2.5.5",
+    "pyyaml==6.0.4",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+constraint-dependencies = [
+    "absl-py==2.5.1",
+    "etils==1.15.0",
+    "fsspec==2026.9.0",
+    "glfw==2.11.1",
+    "pyopengl==4.0.0",
+    "typing-extensions==4.16.0",
+    "websockets==17.4",
+    "zipp==4.1.2",
+]
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true

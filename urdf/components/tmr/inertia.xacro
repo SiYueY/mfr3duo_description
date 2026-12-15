@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modified for MFR3Duo: component organization and physical description adaptation. See NOTICE. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="inertia-cylinder" params="mass radius h rpy">
+    <inertial>
+      <origin xyz="0 0 0" rpy="${rpy}"/>
+      <mass value="${mass}"/>
+      <inertia ixx="${1./12 * mass * (3 * radius**2 + h**2)}" ixy="0" ixz="0" iyy="${1./12 * mass * (3 * radius**2 + h**2)}" iyz="0" izz="${1./2  * mass * radius**2}"/>
+    </inertial>
+  </xacro:macro>
+</robot>

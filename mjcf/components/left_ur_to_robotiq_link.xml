@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="left_ur_to_robotiq_link" pos="0 0 0" quat="0.7071067811865476 0 0 -0.7071067811865475">
+    <inertial pos="0 0 0.00545" mass="0.01" fullinertia="3.753633333333333e-06 3.753633333333333e-06 7.03125e-06 0 0 0" />
+    <geom name="left_ur_to_robotiq_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_06759a99fd979c5c" group="2" contype="0" conaffinity="0" rgba="0.04 0.04 0.04 1" />
+    <geom name="left_ur_to_robotiq_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_ad80bfd61266e9fa" group="2" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1" />
+    <geom name="left_ur_to_robotiq_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_2b4fe7d984bb7cbc" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+    <body name="left_gripper_mount_link" pos="0 0 0.011" quat="1 0 0 0">
+      <body name="left_robotiq_85_base_link" pos="0 0 0" quat="1 0 0 0">
+        <inertial pos="0.0 2.274e-05 0.03232288" mass="6.6320197e-01" fullinertia="0.00051617816 0.00058802208 0.00039462776 2.936e-08 0 -3.2296e-07" />
+        <geom name="left_robotiq_85_base_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_2e333b7a0d204cfa" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+        <geom name="left_robotiq_85_base_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_0a88162ad14b0f41" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+        <geom name="left_robotiq_85_base_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_de3bfa48f74aaa11" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+        <body name="left_robotiq_85_left_knuckle_link" pos="0.03060114 0.0 0.05490452" quat="1 0 0 0">
+          <inertial pos="0.01213197 0.0002 -0.00058647" mass="1.384773208e-02" fullinertia="3.5232e-07 2.31944e-06 2.23136e-06 0 1.1744e-07 0" />
+          <joint name="left_robotiq_85_left_knuckle_joint" type="hinge" axis="0 -1 0" damping="0" frictionloss="0" limited="true" range="0.0 0.8" actuatorfrcrange="-50 50" />
+          <geom name="left_robotiq_85_left_knuckle_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_a5204347f23e5f18" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+          <geom name="left_robotiq_85_left_knuckle_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_649b1fc8808e8729" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <body name="left_robotiq_85_left_finger_link" pos="0.03152616 0.0 -0.00376347" quat="1 0 0 0">
+            <inertial pos="0.00346899 -0.00079447 0.01867121" mass="4.260376752e-02" fullinertia="1.385792e-05 1.183208e-05 5.19672e-06 0 -2.17264e-06 0" />
+            <geom name="left_robotiq_85_left_finger_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d83f860ead0783b0" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+            <geom name="left_robotiq_85_left_finger_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_7d524d16c94ab71d" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+            <geom name="left_robotiq_85_left_finger_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d9097cf79ba7b61f" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+            <body name="left_robotiq_85_left_finger_tip_link" pos="0.00563134 0.0 0.04718515" quat="1 0 0 0">
+              <inertial pos="-0.01456706 -0.0008 0.01649701" mass="4.268588744e-02" fullinertia="1.048152e-05 1.197888e-05 4.22784e-06 0 3.5232e-06 0" />
+              <joint name="left_robotiq_85_left_finger_tip_joint" type="hinge" axis="0 -1 0" damping="0" frictionloss="0" limited="true" range="-0.8 0.0" actuatorfrcrange="-50 50" />
+              <geom name="left_robotiq_85_left_finger_tip_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_f3b62c755eb84fc7" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+              <geom name="left_robotiq_85_left_finger_tip_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_920c102c0f84d971" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+              <geom name="left_robotiq_85_left_finger_tip_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_24666eb824d44b13" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+              <geom name="left_robotiq_85_left_finger_tip_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_f3b62c755eb84fc7" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+              <geom name="left_robotiq_85_left_finger_tip_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_920c102c0f84d971" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+            </body>
+            <geom name="left_robotiq_85_left_finger_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d83f860ead0783b0" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+            <geom name="left_robotiq_85_left_finger_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_7d524d16c94ab71d" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+          </body>
+          <geom name="left_robotiq_85_left_knuckle_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_a5204347f23e5f18" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+        </body>
+        <body name="left_robotiq_85_right_knuckle_link" pos="-0.03060114 0.0 0.05490452" quat="1 0 0 0">
+          <inertial pos="-0.01213197 0.0002 -0.00058647" mass="1.384773208e-02" fullinertia="3.5232e-07 2.31944e-06 2.23136e-06 0 -1.1744e-07 0" />
+          <joint name="left_robotiq_85_right_knuckle_joint" type="hinge" axis="0 -1 0" damping="0" frictionloss="0" limited="true" range="-0.8 0.0" actuatorfrcrange="-50 50" />
+          <geom name="left_robotiq_85_right_knuckle_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_58c7674ad16359ac" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+          <geom name="left_robotiq_85_right_knuckle_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_0990042cd91f0570" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <body name="left_robotiq_85_right_finger_link" pos="-0.03152616 0.0 -0.00376347" quat="1 0 0 0">
+            <inertial pos="-0.00346899 -5.53e-06 0.01867121" mass="4.260376752000000e-02" fullinertia="1.385792e-05 1.183208e-05 5.19672e-06 0 2.17264e-06 0" />
+            <geom name="left_robotiq_85_right_finger_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_75308475cff9198b" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+            <geom name="left_robotiq_85_right_finger_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_38af43c02cd685ec" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+            <geom name="left_robotiq_85_right_finger_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d48748ffccde5077" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+            <body name="left_robotiq_85_right_finger_tip_link" pos="-0.00563134 0.0 0.04718515" quat="1 0 0 0">
+              <inertial pos="0.01456706 5e-05 0.01649701" mass="4.268588744e-02" fullinertia="1.048152e-05 1.197888e-05 4.22784e-06 0 -3.5232e-06 0" />
+              <joint name="left_robotiq_85_right_finger_tip_joint" type="hinge" axis="0 -1 0" damping="0" frictionloss="0" limited="true" range="0.0 0.8" actuatorfrcrange="-50 50" />
+              <geom name="left_robotiq_85_right_finger_tip_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_b8387366119ae4f8" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+              <geom name="left_robotiq_85_right_finger_tip_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d28bd0db531c0f10" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+              <geom name="left_robotiq_85_right_finger_tip_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_f82bec7066f7b5ea" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+              <geom name="left_robotiq_85_right_finger_tip_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_b8387366119ae4f8" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+              <geom name="left_robotiq_85_right_finger_tip_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_d28bd0db531c0f10" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+            </body>
+            <geom name="left_robotiq_85_right_finger_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_75308475cff9198b" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+            <geom name="left_robotiq_85_right_finger_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_38af43c02cd685ec" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+          </body>
+          <geom name="left_robotiq_85_right_knuckle_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_58c7674ad16359ac" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+        </body>
+        <body name="left_robotiq_85_left_inner_knuckle_link" pos="0.0127 0.0 0.06142" quat="1 0 0 0">
+          <inertial pos="0.01897699 0.00015001 0.02247101" mass="2.969376448e-02" fullinertia="9.57136e-06 8.69056e-06 8.19144e-06 0 -3.93424e-06 0" />
+          <joint name="left_robotiq_85_left_inner_knuckle_joint" type="hinge" axis="0 -1 0" damping="0" frictionloss="0" limited="true" range="0.0 0.8" actuatorfrcrange="-50 50" />
+          <geom name="left_robotiq_85_left_inner_knuckle_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_8248d14f2654d112" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+          <geom name="left_robotiq_85_left_inner_knuckle_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_2e0fd2a6a7e4c775" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+          <geom name="left_robotiq_85_left_inner_knuckle_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3f3d3780f4a07708" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <geom name="left_robotiq_85_left_inner_knuckle_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_8248d14f2654d112" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+          <geom name="left_robotiq_85_left_inner_knuckle_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_2e0fd2a6a7e4c775" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+        </body>
+        <body name="left_robotiq_85_right_inner_knuckle_link" pos="-0.0127 0.0 0.06142" quat="1 0 0 0">
+          <inertial pos="-0.01926824 5.001e-05 0.02222178" mass="2.969376448e-02" fullinertia="9.42456e-06 8.69056e-06 8.33824e-06 0 3.9636e-06 0" />
+          <joint name="left_robotiq_85_right_inner_knuckle_joint" type="hinge" axis="0 -1 0" damping="0" frictionloss="0" limited="true" range="-0.8 0.0" actuatorfrcrange="-50 50" />
+          <geom name="left_robotiq_85_right_inner_knuckle_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_336edcb1146cc78c" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+          <geom name="left_robotiq_85_right_inner_knuckle_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_87526c0f44a9e9cc" group="2" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+          <geom name="left_robotiq_85_right_inner_knuckle_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3cd96b33b3f474b2" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <geom name="left_robotiq_85_right_inner_knuckle_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_336edcb1146cc78c" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+          <geom name="left_robotiq_85_right_inner_knuckle_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_87526c0f44a9e9cc" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+        </body>
+        <body name="left__wrist_camera_mount_casing_link" pos="0.0 0.027 0.0363" quat="1 0 0 0">
+          <inertial pos="0.0 0.0 0.0" mass="0.05" fullinertia="0.0001 0.0001 0.0001 0 0 0" />
+          <geom name="left__wrist_camera_mount_casing_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_97fd640423edbe5b" group="2" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+          <geom name="left__wrist_camera_mount_casing_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_426d68e78012cad3" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <body name="left__wrist_camera_mount_link" pos="0 0.0186 0.008" quat="0.5792279653395692 -0.4055797876726388 -0.4055797876726389 -0.5792279653395691">
+            <body name="left__wrist_camera_bottom_screw_frame" pos="0 0 0" quat="1 0 0 0">
+              <body name="left__wrist_camera_link" pos="0.01085 0.009 0.021" quat="1 0 0 0">
+                <inertial pos="-0.0078 -0.009 0" mass="0.058" fullinertia="1.7052e-05 1.108283333333333e-05 1.108283333333333e-05 0 0 0" />
+                <geom name="left__wrist_camera_link_visual_0" pos="0.0038 -0.009 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_79a66ca0a3107539" group="2" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+                <geom name="left__wrist_camera_link_collision_0" pos="-0.0078 -0.009 0" quat="1 0 0 0" type="box" size="0.0115 0.021 0.021" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+                <body name="left__wrist_camera_depth_frame" pos="0 0 0" quat="1 0 0 0">
+                  <body name="left__wrist_camera_depth_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5">
+                    <camera name="left__wrist_camera_depth_optical_frame" quat="0 1 0 0" fovy="58.335226759155596" resolution="848 480" />
+                  </body>
+                </body>
+                <body name="left__wrist_camera_infra1_frame" pos="0 0.0 0" quat="1 0 0 0">
+                  <body name="left__wrist_camera_infra1_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5" />
+                </body>
+                <body name="left__wrist_camera_infra2_frame" pos="0 -0.018 0" quat="1 0 0 0">
+                  <body name="left__wrist_camera_infra2_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5" />
+                </body>
+                <body name="left__wrist_camera_color_frame" pos="0 0.0 0" quat="1 0 0 0">
+                  <body name="left__wrist_camera_color_optical_frame" pos="0 0 0" quat="0.5000000000000001 -0.5 0.4999999999999999 -0.5">
+                    <camera name="left__wrist_camera_color_optical_frame" quat="0 1 0 0" fovy="58.335226759155596" resolution="848 480" />
+                  </body>
+                </body>
+                <geom name="left__wrist_camera_link_visual_0_lod" pos="0.0038 -0.009 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="mesh" mesh="mesh_79a66ca0a3107539" group="5" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 1" />
+              </body>
+            </body>
+          </body>
+          <geom name="left__wrist_camera_mount_casing_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_97fd640423edbe5b" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+        </body>
+        <geom name="left_robotiq_85_base_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_2e333b7a0d204cfa_lod" group="5" contype="0" conaffinity="0" rgba="0.031505 0.031505 0.031505 1" />
+        <geom name="left_robotiq_85_base_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_0a88162ad14b0f41_lod" group="5" contype="0" conaffinity="0" rgba="0.799103 0.799103 0.799103 1" />
+      </body>
+    </body>
+    <geom name="left_ur_to_robotiq_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_06759a99fd979c5c_lod" group="5" contype="0" conaffinity="0" rgba="0.04 0.04 0.04 1" />
+    <geom name="left_ur_to_robotiq_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_ad80bfd61266e9fa" group="5" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1" />
+  </body>
+</mujocoinclude>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <asset>
+    <mesh name="mesh_06759a99fd979c5c" file="meshes/robotiq_2f85__visual__ur_to_robotiq_adapter_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0990042cd91f0570" file="../meshes/robotiq_2f85/collision/right_knuckle.stl" scale="1 1 1" />
+    <mesh name="mesh_0a88162ad14b0f41" file="meshes/robotiq_2f85__visual__robotiq_base_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_20b7b9db90e79ae7" file="../meshes/sensors/realsense/d455.stl" scale="0.001 0.001 0.001" inertia="shell" />
+    <mesh name="mesh_22a9265369042b00" file="meshes/sensors__nanoscan3__NANS3_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_24666eb824d44b13" file="../meshes/robotiq_2f85/collision/left_finger_tip.stl" scale="1 1 1" />
+    <mesh name="mesh_2b4fe7d984bb7cbc" file="../meshes/robotiq_2f85/collision/ur_to_robotiq_adapter.stl" scale="1 1 1" />
+    <mesh name="mesh_2e0fd2a6a7e4c775" file="meshes/robotiq_2f85__visual__left_inner_knuckle_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_2e333b7a0d204cfa" file="meshes/robotiq_2f85__visual__robotiq_base_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_336edcb1146cc78c" file="meshes/robotiq_2f85__visual__right_inner_knuckle_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_38af43c02cd685ec" file="meshes/robotiq_2f85__visual__right_finger_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3918095c99f66a63" file="meshes/sensors__nanoscan3__NANS3_3.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_3cd96b33b3f474b2" file="../meshes/robotiq_2f85/collision/right_inner_knuckle.stl" scale="1 1 1" />
+    <mesh name="mesh_3f3d3780f4a07708" file="../meshes/robotiq_2f85/collision/left_inner_knuckle.stl" scale="1 1 1" />
+    <mesh name="mesh_426d68e78012cad3" file="../meshes/sensors/wrist_mount/collision/wristcam_mount_D405_robotiq.stl" scale="1 1 1" />
+    <mesh name="mesh_53649a0c54ab5d22" file="meshes/sensors__nanoscan3__NANS3_6.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_54eaa75711f27951" file="meshes/sensors__imu__olv-imu01_2.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_58c7674ad16359ac" file="meshes/robotiq_2f85__visual__right_knuckle_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_63681605c37ee2b4" file="meshes/sensors__nanoscan3__NANS3_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_649b1fc8808e8729" file="../meshes/robotiq_2f85/collision/left_knuckle.stl" scale="1 1 1" />
+    <mesh name="mesh_6d6686df1e4dea3b" file="../meshes/sensors/nanoscan3/NANS3_collision.stl" scale="1 1 1" />
+    <mesh name="mesh_75308475cff9198b" file="meshes/robotiq_2f85__visual__right_finger_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_79a66ca0a3107539" file="../meshes/sensors/realsense/d405.stl" scale="0.001 0.001 0.001" inertia="shell" />
+    <mesh name="mesh_7d524d16c94ab71d" file="meshes/robotiq_2f85__visual__left_finger_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_8248d14f2654d112" file="meshes/robotiq_2f85__visual__left_inner_knuckle_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_87526c0f44a9e9cc" file="meshes/robotiq_2f85__visual__right_inner_knuckle_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_920c102c0f84d971" file="meshes/robotiq_2f85__visual__left_finger_tip_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_97fd640423edbe5b" file="meshes/sensors__wrist_mount__visual__wristcam_mount_D405_robotiq_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_9aac3f961d35391c" file="../meshes/sensors/zed_mini/zedm.stl" scale="1 1 1" />
+    <mesh name="mesh_a22b9be9709e910d" file="meshes/sensors__imu__olv-imu01_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_a5204347f23e5f18" file="meshes/robotiq_2f85__visual__left_knuckle_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_ad80bfd61266e9fa" file="meshes/robotiq_2f85__visual__ur_to_robotiq_adapter_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_b543002e71628aee" file="meshes/sensors__nanoscan3__NANS3_5.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_b8387366119ae4f8" file="meshes/robotiq_2f85__visual__right_finger_tip_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_c7aea36e991cd2af" file="meshes/sensors__imu__olv-imu01_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_d160e378e3adeaac" file="meshes/sensors__nanoscan3__NANS3_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_d28bd0db531c0f10" file="meshes/robotiq_2f85__visual__right_finger_tip_1.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_d48748ffccde5077" file="../meshes/robotiq_2f85/collision/right_finger.stl" scale="1 1 1" />
+    <mesh name="mesh_d83f860ead0783b0" file="meshes/robotiq_2f85__visual__left_finger_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_d9097cf79ba7b61f" file="../meshes/robotiq_2f85/collision/left_finger.stl" scale="1 1 1" />
+    <mesh name="mesh_de3bfa48f74aaa11" file="../meshes/robotiq_2f85/collision/robotiq_base.stl" scale="1 1 1" />
+    <mesh name="mesh_eb8498226a66a2f5" file="../meshes/sensors/zed_mini/zedm.stl" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_f0c7f5860b082498" file="meshes/sensors__nanoscan3__NANS3_4.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_f3b62c755eb84fc7" file="meshes/robotiq_2f85__visual__left_finger_tip_0.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_f82bec7066f7b5ea" file="../meshes/robotiq_2f85/collision/right_finger_tip.stl" scale="1 1 1" />
+    <mesh name="mesh_06759a99fd979c5c_lod" file="meshes/robotiq_2f85__visual__ur_to_robotiq_adapter_0_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_0a88162ad14b0f41_lod" file="meshes/robotiq_2f85__visual__robotiq_base_1_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_2e333b7a0d204cfa_lod" file="meshes/robotiq_2f85__visual__robotiq_base_0_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_54eaa75711f27951_lod" file="meshes/sensors__imu__olv-imu01_2_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_a22b9be9709e910d_lod" file="meshes/sensors__imu__olv-imu01_0_lod.obj" scale="1 1 1" inertia="shell" />
+    <mesh name="mesh_c7aea36e991cd2af_lod" file="meshes/sensors__imu__olv-imu01_1_lod.obj" scale="1 1 1" inertia="shell" />
+  </asset>
+</mujocoinclude>

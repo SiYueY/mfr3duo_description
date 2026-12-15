@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="head_link" pos="0.0 0.0 0.167" quat="1 0 0 0">
+    <inertial pos="0 0 0" mass="0.350865" fullinertia="0.003020352 0.003067069 0.000160526 -2.194e-05 0.00016159 -5.8102e-05" />
+    <geom name="head_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_753868dc76a3fcdb" group="2" contype="0" conaffinity="0" rgba="1 0.985271 0.875571 1" />
+    <geom name="head_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_ce4ed82fe2fdb2e7" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+    <body name="head_camera_mounting_point" pos="0.042463788936189344 -0.014113 0.22352590079539492" quat="0.9366695614965711 0 0.3502144094206023 0">
+      <inertial pos="0 0 0" mass="0.001" fullinertia="1e-07 1e-07 1e-07 0 0 0" />
+    </body>
+    <geom name="head_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_753868dc76a3fcdb_lod" group="5" contype="0" conaffinity="0" rgba="1 0.985271 0.875571 1" />
+  </body>
+</mujocoinclude>

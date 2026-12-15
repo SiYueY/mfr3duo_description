@@ -1,0 +1,281 @@
+schema_version: 1
+configuration: vision_kit
+calibration: synthetic_simulation
+source: Franka Robotics franka_simulation v0.1.0 (nominal numerical parameters)
+devices:
+- id: head_camera
+  type: camera
+  model: zed_mini
+  streams:
+  - id: head_zed_left_rgb
+    frame_id: head_left_camera_frame_optical
+    outputs:
+    - rgb
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 700.0
+      fy: 700.0
+      cx: 640.0
+      cy: 360.0
+    baseline_m: 0.063
+  - id: head_zed_right_rgb
+    frame_id: head_right_camera_frame_optical
+    outputs:
+    - rgb
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 700.0
+      fy: 700.0
+      cx: 640.0
+      cy: 360.0
+    baseline_m: 0.063
+  - id: head_zed_depth
+    frame_id: head_left_camera_frame_optical
+    outputs:
+    - depth
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 700.0
+      fy: 700.0
+      cx: 640.0
+      cy: 360.0
+    depth_noise_std_m: 0.01
+    min_range_m: 0.1
+    max_range_m: 10.0
+- id: left_wrist
+  type: camera
+  model: realsense_d405
+  streams:
+  - id: left_wrist_d405_rgb
+    frame_id: left__wrist_camera_color_optical_frame
+    outputs:
+    - rgb
+    intrinsics:
+      width: 848
+      height: 480
+      fx: 430.0
+      fy: 430.0
+      cx: 424.0
+      cy: 240.0
+  - id: left_wrist_d405_depth
+    frame_id: left__wrist_camera_depth_optical_frame
+    outputs:
+    - depth
+    intrinsics:
+      width: 848
+      height: 480
+      fx: 430.0
+      fy: 430.0
+      cx: 424.0
+      cy: 240.0
+    depth_noise_std_m: 0.005
+    min_range_m: 0.07
+    max_range_m: 0.5
+- id: right_wrist
+  type: camera
+  model: realsense_d405
+  streams:
+  - id: right_wrist_d405_rgb
+    frame_id: right__wrist_camera_color_optical_frame
+    outputs:
+    - rgb
+    intrinsics:
+      width: 848
+      height: 480
+      fx: 430.0
+      fy: 430.0
+      cx: 424.0
+      cy: 240.0
+  - id: right_wrist_d405_depth
+    frame_id: right__wrist_camera_depth_optical_frame
+    outputs:
+    - depth
+    intrinsics:
+      width: 848
+      height: 480
+      fx: 430.0
+      fy: 430.0
+      cx: 424.0
+      cy: 240.0
+    depth_noise_std_m: 0.005
+    min_range_m: 0.07
+    max_range_m: 0.5
+- id: camera_front
+  type: camera
+  model: realsense_d455
+  streams:
+  - id: camera_front_d455_rgb
+    frame_id: camera_front_color_optical_frame
+    outputs:
+    - rgb
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+  - id: camera_front_d455_depth
+    frame_id: camera_front_depth_optical_frame
+    outputs:
+    - depth
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+    depth_noise_std_m: 0.01
+    min_range_m: 0.4
+    max_range_m: 6.0
+- id: camera_rear
+  type: camera
+  model: realsense_d455
+  streams:
+  - id: camera_rear_d455_rgb
+    frame_id: camera_rear_color_optical_frame
+    outputs:
+    - rgb
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+  - id: camera_rear_d455_depth
+    frame_id: camera_rear_depth_optical_frame
+    outputs:
+    - depth
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+    depth_noise_std_m: 0.01
+    min_range_m: 0.4
+    max_range_m: 6.0
+- id: camera_left
+  type: camera
+  model: realsense_d455
+  streams:
+  - id: camera_left_d455_rgb
+    frame_id: camera_left_color_optical_frame
+    outputs:
+    - rgb
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+  - id: camera_left_d455_depth
+    frame_id: camera_left_depth_optical_frame
+    outputs:
+    - depth
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+    depth_noise_std_m: 0.01
+    min_range_m: 0.4
+    max_range_m: 6.0
+- id: camera_right
+  type: camera
+  model: realsense_d455
+  streams:
+  - id: camera_right_d455_rgb
+    frame_id: camera_right_color_optical_frame
+    outputs:
+    - rgb
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+  - id: camera_right_d455_depth
+    frame_id: camera_right_depth_optical_frame
+    outputs:
+    - depth
+    intrinsics:
+      width: 1280
+      height: 720
+      fx: 650.0
+      fy: 650.0
+      cx: 640.0
+      cy: 360.0
+    depth_noise_std_m: 0.01
+    min_range_m: 0.4
+    max_range_m: 6.0
+- id: lidar_front
+  type: lidar
+  model: sick_nanoscan3
+  streams:
+  - id: lidar_front_sick
+    frame_id: lidar_front
+    outputs:
+    - range_scan
+    - point_cloud
+    min_range_m: 0.05
+    max_range_m: 40.0
+    horizontal_fov_deg: 275.0
+    scan_frequency_hz: 30.0
+    range_noise_std_m: 0.02
+- id: lidar_rear
+  type: lidar
+  model: sick_nanoscan3
+  streams:
+  - id: lidar_rear_sick
+    frame_id: lidar_rear
+    outputs:
+    - range_scan
+    - point_cloud
+    min_range_m: 0.05
+    max_range_m: 40.0
+    horizontal_fov_deg: 275.0
+    scan_frequency_hz: 30.0
+    range_noise_std_m: 0.02
+- id: imu
+  type: imu
+  model: olv_imu01
+  streams:
+  - id: olv_imu
+    frame_id: imu_body_link
+    outputs:
+    - linear_acceleration
+    - angular_velocity
+    sample_rate_hz: 100.0
+    accel_noise_std_m_s2: 0.05
+    gyro_noise_std_rad_s: 0.01
+coordinate_conventions:
+  camera_optical:
+    x: image_right
+    y: image_down
+    z: forward
+    depth: optical_z_m
+    distortion: ideal_pinhole
+  lidar:
+    plane: frame_xy
+    angle_zero: +x
+    positive_angle: right_hand_about_+z
+    angle_interval: symmetric_about_zero
+    range_unit: m
+    note: local +z points down on this robot; output is in declared sensor frame
+  imu:
+    frame: declared_frame_id
+    linear_acceleration: specific_force_m_s2_including_gravity_response
+    angular_velocity: rad_s
+    note: local +z points down on this robot
+  sampling: Runtime selects camera rates and ray count; no implicit hardware values.

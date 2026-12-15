@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="mfr3duo_vision_kit">
+  <compiler angle="radian" inertiafromgeom="false" autolimits="true" fusestatic="false" />
+  <option timestep=".001" integrator="implicitfast" iterations="80" gravity="0 0 -9.81" />
+  <visual>
+    <global offwidth="1280" offheight="720" />
+    <map znear=".001" zfar="50" />
+  </visual>
+  <include file="components/assets_common.xml" />
+  <include file="variants/vision_kit/assets.xml" />
+  <include file="variants/vision_kit/robot.xml" />
+  <include file="variants/vision_kit/contact.xml" />
+  <include file="variants/vision_kit/equality.xml" />
+  <include file="variants/vision_kit/actuator.xml" />
+  <include file="variants/vision_kit/sensor.xml" />
+  <keyframe>
+    <key name="reference" qpos="0 0 0.001 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.59697855 0 2.530728 0 0 0 0 0 0 0 0 0 0 -1.59697855 0 2.530728 0 0 0 0 0 0 0" ctrl="0 0 0 0 377.1822526670448 -0.3209717973680574 -0.1650367144801786 -0.3233571182130335 -1.41590240333705 0.01270722962588327 2.555840385891155 -0.0009574354622142956 0.3142557056247329 -0.1650367144801791 0.3184474411824555 -1.415902403337051 -0.0007543634492124696 2.555840385891155 7.985021981449236e-06 0 0" />
+  </keyframe>
+</mujoco>

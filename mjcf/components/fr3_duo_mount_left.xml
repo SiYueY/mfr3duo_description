@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="fr3_duo_mount_left" pos="0.0 0.05018 0.0" quat="0.8658066723311492 -0.4368783191950845 0.02228791485061223 -0.2429390648202789">
+    <include file="components/left_base.xml" />
+  </body>
+</mujocoinclude>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="right_fr3v2_1_hand" pos="0 0 0" quat="0.9238795325112867 0 0 -0.3826834323650898">
+    <inertial pos="-0.0000376 0.0119128 0.0207260" mass="0.6544" fullinertia="0.00186 0.0003 0.00174 0 0 -2e-05" />
+    <geom name="right_fr3v2_1_hand_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_150c04b708b9be36" group="2" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1c69abbcaa7eb251" group="2" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_75f3a812f6ba12aa" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_3" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_35952e60fe5cb628" group="2" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_4" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_92397edce75755e4" group="2" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+    <geom name="right_fr3v2_1_hand_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_8edfe603fa78fe64" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+    <body name="right_fr3v2_1_hand_tcp" pos="0 0 0.1034" quat="1 0 0 0" />
+    <body name="right_fr3v2_1_leftfinger" pos="0 0 0.0584" quat="1 0 0 0">
+      <inertial pos="0 0.0152850 0.0219675" mass="0.0291" fullinertia="8.49e-06 8.53e-06 1.77e-06 0 0 -1.06e-06" />
+      <joint name="right_fr3v2_1_finger_joint1" type="slide" axis="0 1 0" damping="0.3" frictionloss="0" limited="true" range="0.0 0.04" actuatorfrcrange="-100 100" />
+      <geom name="right_fr3v2_1_leftfinger_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_c8509bb04e4f14db" group="2" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+      <geom name="right_fr3v2_1_leftfinger_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_488de4a1e3d691c4" group="2" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+      <geom name="right_fr3v2_1_leftfinger_collision_0" pos="0 18.5e-3 11e-3" quat="1 0 0 0" type="box" size="0.011 0.0075 0.01" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_leftfinger_collision_1" pos="0 6.8e-3 2.2e-3" quat="1 0 0 0" type="box" size="0.011 0.0044 0.0019" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_leftfinger_collision_2" pos="0 15.9e-3 28.35e-3" quat="0.9659258262890683 0.2588190451025207 0 0" type="box" size="0.008750000000000001 0.0035 0.01175" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_leftfinger_collision_3" pos="0 7.58e-3 45.25e-3" quat="1 0 0 0" type="box" size="0.008750000000000001 0.0076 0.00925" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_leftfinger_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_c8509bb04e4f14db" group="5" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+      <geom name="right_fr3v2_1_leftfinger_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_488de4a1e3d691c4" group="5" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+    </body>
+    <body name="right_fr3v2_1_rightfinger" pos="0 0 0.0584" quat="6.123233995736766e-17 0 0 1">
+      <inertial pos="0 0.0152850 0.0219675" mass="0.0291" fullinertia="8.49e-06 8.53e-06 1.77e-06 0 0 -1.06e-06" />
+      <joint name="right_fr3v2_1_finger_joint2" type="slide" axis="0 1 0" damping="0.3" frictionloss="0" limited="true" range="0.0 0.04" actuatorfrcrange="-100 100" />
+      <geom name="right_fr3v2_1_rightfinger_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_c8509bb04e4f14db" group="2" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+      <geom name="right_fr3v2_1_rightfinger_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_488de4a1e3d691c4" group="2" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+      <geom name="right_fr3v2_1_rightfinger_collision_0" pos="0 18.5e-3 11e-3" quat="1 0 0 0" type="box" size="0.011 0.0075 0.01" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_rightfinger_collision_1" pos="0 6.8e-3 2.2e-3" quat="1 0 0 0" type="box" size="0.011 0.0044 0.0019" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_rightfinger_collision_2" pos="0 15.9e-3 28.35e-3" quat="5.914589856893349e-17 -1.584809575715882e-17 -0.2588190451025207 0.9659258262890683" type="box" size="0.008750000000000001 0.0035 0.01175" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_rightfinger_collision_3" pos="0 7.58e-3 45.25e-3" quat="1 0 0 0" type="box" size="0.008750000000000001 0.0076 0.00925" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" solimp=".99 .995 .001 .5 2" solmix="100" />
+      <geom name="right_fr3v2_1_rightfinger_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_c8509bb04e4f14db" group="5" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+      <geom name="right_fr3v2_1_rightfinger_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_488de4a1e3d691c4" group="5" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+    </body>
+    <geom name="right_fr3v2_1_hand_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_150c04b708b9be36" group="5" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1c69abbcaa7eb251" group="5" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_75f3a812f6ba12aa_lod" group="5" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_35952e60fe5cb628" group="5" contype="0" conaffinity="0" rgba="0.901961 0.921569 0.929412 1" />
+    <geom name="right_fr3v2_1_hand_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_92397edce75755e4" group="5" contype="0" conaffinity="0" rgba="0.25098 0.25098 0.25098 1" />
+  </body>
+</mujocoinclude>

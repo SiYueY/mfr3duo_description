@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modified for MFR3Duo: component organization and supported configuration specialization. See NOTICE. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Include RealSense D405 camera description -->
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/realsense/d405.urdf.xacro"/>
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/robotiq_2f85/gripper.xacro"/>
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/robotiq_2f85/adapter.xacro"/>
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/wrist_camera_mount.xacro"/>
+  <xacro:macro name="robotiq_gripper_with_realsense_camera" params="prefix parent">
+    <!-- Adapter -->
+    <xacro:ur_to_robotiq prefix="${prefix}" parent="${parent}" child="${prefix}gripper_mount_link" rotation="${-pi/2}"/>
+    <!-- Robotiq 2F-85 Gripper -->
+    <xacro:robotiq_gripper prefix="${prefix}" parent="${prefix}gripper_mount_link">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </xacro:robotiq_gripper>
+    <!-- Wrist Camera Mount -->
+    <xacro:wrist_camera_mount prefix="${prefix}" parent="${prefix}robotiq_85_base_link" inertials="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/sensors/wrist_camera_mount_inertials.yaml')}">
+      <origin xyz="0.0 0.027 0.0363" rpy="0 0 0"/>
+    </xacro:wrist_camera_mount>
+    <!-- D405 Wrist Camera -->
+    <xacro:sensor_d405 parent="${prefix}_wrist_camera_mount_link" name="${prefix}_wrist_camera" use_nominal_extrinsics="true">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </xacro:sensor_d405>
+  </xacro:macro>
+</robot>

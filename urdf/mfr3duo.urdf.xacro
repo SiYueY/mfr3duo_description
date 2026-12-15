@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="mobile_fr3_duo_v0_2">
+  <xacro:arg name="configuration" default="vision_kit"/>
+  <xacro:property name="configuration" value="$(arg configuration)"/>
+  <xacro:unless value="${configuration in ['base', 'vision_kit', 'franka_hand']}">
+    <xacro:property name="invalid" value="${xacro.fatal('Unsupported MFR3Duo configuration: ' + configuration)}" lazy_eval="false"/>
+  </xacro:unless>
+  <xacro:include filename="components/tmr/tmrv0_2.xacro"/>
+  <xacro:include filename="components/spine/franka_spine.xacro"/>
+  <xacro:include filename="components/duo_mount/fr3_duo_mount.xacro"/>
+  <xacro:include filename="components/head/franka_head.xacro"/>
+  <xacro:include filename="components/fr3/fr3.xacro"/>
+  <xacro:macro name="mounted_arm" params="side">
+    <joint name="${side}_base_joint" type="fixed">
+      <parent link="fr3_duo_mount_${side}"/>
+      <child link="${side}_base"/>
+    </joint>
+    <xacro:franka_arm arm_prefix="${side}_" connected_to="${side}_base"/>
+    <xacro:if value="${configuration == 'franka_hand'}">
+      <xacro:include filename="$(find mfr3duo_description)/urdf/components/franka_hand/franka_hand.xacro"/>
+      <xacro:include filename="$(find mfr3duo_description)/urdf/components/franka_hand/utils.xacro"/>
+      <xacro:franka_hand connected_to="${side}_fr3v2_1_link8" arm_prefix="${side}_"
+        ee_inertials="${xacro.load_yaml('$(find mfr3duo_description)/urdf/components/franka_hand/inertials.yaml')}"/>
+    </xacro:if>
+  </xacro:macro>
+  <xacro:tmrv0_2/>
+  <xacro:franka_spine parent="base_link"/>
+  <xacro:mount name="mount" parent="franka_spine_mounting_point" left_prefix="left" right_prefix="right"/>
+  <xacro:head parent="fr3_duo_mount_mounting_point"/>
+  <xacro:mounted_arm side="left"/>
+  <xacro:mounted_arm side="right"/>
+  <xacro:if value="${configuration == 'vision_kit'}">
+    <xacro:include filename="components/sensors/mobile_sensors.xacro"/>
+    <xacro:include filename="components/sensors/vision_kit.xacro"/>
+    <xacro:sensor_suite/>
+    <xacro:vision_kit_components/>
+  </xacro:if>
+</robot>

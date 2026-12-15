@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="franka_spine_mounting_point" pos="0.266711 0.0 0.1" quat="1 0 0 0">
+    <inertial pos="0 0 0" mass="0.01" fullinertia="0.0001 0.0001 0.0001 0 0 0" />
+    <joint name="franka_spine_vertical_joint" type="slide" axis="0 0 1" damping="0" frictionloss="0" limited="true" range="0.0 0.85" actuatorfrcrange="-600 600" />
+    <include file="components/fr3_duo_mount_mounting_point.xml" />
+  </body>
+</mujocoinclude>

@@ -1,0 +1,1422 @@
+{
+  "schema_version": 1,
+  "method": "Assimp triangulation and material separation, exact vertex deduplication, optional vertex-cluster LOD",
+  "source_meshes": {
+    "meshes/duo_mount/visual/fr3_duo_cover.dae": {
+      "source_sha256": "9edcb6c7f801c012e98767b85230804f942fbf4f12e5043652663d22489a9302",
+      "parts": [
+        {
+          "file": "mjcf/meshes/duo_mount__visual__fr3_duo_cover_0.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 16213,
+          "faces": 32466,
+          "sha256": "cf52ec41eba552b752104767deaea002b43a2ce01e46096e89e4d0da6676416f",
+          "lod": {
+            "file": "mjcf/meshes/duo_mount__visual__fr3_duo_cover_0_lod.obj",
+            "sha256": "8a4e9b569e1ea1e95df9b2690db0d3047d63006d0a665365ccd3bb6c942e433d"
+          }
+        }
+      ]
+    },
+    "meshes/duo_mount/visual/fr3_duo_mount.dae": {
+      "source_sha256": "1c8c15c350ae2e722aa6174847a829fd8a9b04344271eaac4434032035efc01d",
+      "parts": [
+        {
+          "file": "mjcf/meshes/duo_mount__visual__fr3_duo_mount_0.obj",
+          "rgba": [
+            0.438325,
+            0.438325,
+            0.438325,
+            1.0
+          ],
+          "vertices": 111080,
+          "faces": 222326,
+          "sha256": "953da8801acfe0f98728bdc0e29550e9598d73737a4d7b4764fba0d16b7fc2a5",
+          "lod": {
+            "file": "mjcf/meshes/duo_mount__visual__fr3_duo_mount_0_lod.obj",
+            "sha256": "4afaa296c7bc5cf09f416f8ae344f405fe45d2e6952761d8f9e8356d71215ecd"
+          }
+        }
+      ]
+    },
+    "meshes/fr3/visual/link0.dae": {
+      "source_sha256": "2942c6609deb1412eacaebdaef5674b8a370caeb13d39bc34dc7d4604b5dc1c0",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_0.obj",
+          "rgba": [
+            0.64629,
+            0.64629,
+            0.64629,
+            1.0
+          ],
+          "vertices": 143,
+          "faces": 140,
+          "sha256": "b37bd013a2089a99d116f1cf369adbe96b3fcdba0be1f297820652e1fe62b9f3"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_1.obj",
+          "rgba": [
+            0.0185002,
+            0.0185002,
+            0.0185002,
+            1.0
+          ],
+          "vertices": 5208,
+          "faces": 9903,
+          "sha256": "f7518008c0c8a77f2bbca847c2bd1530cc673ddaac43e9d1301916c905acecd8",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link0_1_lod.obj",
+            "sha256": "1883e27f6b0c19929dd878bf35b0a83500aa384723ca13cb6b0381e2c9af2b70"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_2.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 2964,
+          "faces": 5455,
+          "sha256": "479c2376de95ea4ebf228878769a5da074b6bcc606028b9517fa5926c0703d68",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link0_2_lod.obj",
+            "sha256": "f1dd5a2ab725321177ed1f018f4dea92a67971947d81ff63cea1dba24866faed"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_3.obj",
+          "rgba": [
+            1.0,
+            0.947674,
+            0.947674,
+            1.0
+          ],
+          "vertices": 109,
+          "faces": 105,
+          "sha256": "28e9bfa14a61179ee2bfd23bf94335af974453802b83ccec07110bfaa21bd020"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_4.obj",
+          "rgba": [
+            0.953449,
+            0.989899,
+            0.932347,
+            1.0
+          ],
+          "vertices": 104,
+          "faces": 100,
+          "sha256": "5f173acab902af4b4f9e49961ab46a2c02484d8a05d893f6a4db2f278190f08b"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_5.obj",
+          "rgba": [
+            0.637271,
+            0.637271,
+            0.637271,
+            1.0
+          ],
+          "vertices": 51,
+          "faces": 49,
+          "sha256": "30c736c6a7affac691314658bcc450804507a058489d76d00fbd7505f8b5531c"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_6.obj",
+          "rgba": [
+            1.0,
+            0.0722716,
+            0.0395463,
+            1.0
+          ],
+          "vertices": 11336,
+          "faces": 22664,
+          "sha256": "d5cb14026953a781fe88a6ff7b67d86bd2b43180a4027f4c2a374c2c1400bfb2",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link0_6_lod.obj",
+            "sha256": "6239f4126b024b112f0b48f27fb7b322713a21bfbe33ce2888d9b2d8ec5f88bb"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_7.obj",
+          "rgba": [
+            0.87736,
+            0.923579,
+            0.934307,
+            1.0
+          ],
+          "vertices": 284,
+          "faces": 465,
+          "sha256": "d02a7beb8a6d179e25838134e85d5c22e0a24ebe0c8726c8b89bb46b82e1f34d"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_8.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 29,
+          "faces": 27,
+          "sha256": "68d4d784272da4f7f7d5b680b1653a265b745c6fc94c5ab1000cb4af67ed6f32"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_9.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 15075,
+          "faces": 26899,
+          "sha256": "c0cae64dd7574c9d37268ee65dd0312d1041cd2d054fce3f9eea63db0da020d2",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link0_9_lod.obj",
+            "sha256": "73ead9f468fb8c6b61ed8621c1883ad87ff9c582d395ba4a4906a9a27d96ffc2"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link0_10.obj",
+          "rgba": [
+            0.0382043,
+            0.0497065,
+            0.0561285,
+            1.0
+          ],
+          "vertices": 5133,
+          "faces": 7894,
+          "sha256": "0e898f96da9a72fd376da525fc99eab850e21698442a1d0fde78ad72ce569f08",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link0_10_lod.obj",
+            "sha256": "8ebb2dfa13857fa173fda600e65c056776f156347e6db6ec02fcd85cde89d849"
+          }
+        }
+      ]
+    },
+    "meshes/fr3/visual/link1.dae": {
+      "source_sha256": "0017ad393987fe989aae6cd8a86f501ee928801d81084dd9c7435aa7ada5fed8",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link1_0.obj",
+          "rgba": [
+            0.973444,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 39,
+          "faces": 37,
+          "sha256": "472800fe9fa14ffe9d5db9dc52ac44ba7a9fabf9119c00fb73207352a8c3a1a5"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link1_1.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 58,
+          "faces": 54,
+          "sha256": "fd4a3798f45a96db94e1fecf8315212328c79eebf55537ee9b00a69244a31c08"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link1_2.obj",
+          "rgba": [
+            0.964685,
+            0.991101,
+            0.964686,
+            1.0
+          ],
+          "vertices": 116,
+          "faces": 124,
+          "sha256": "8af60c749e39009ca2aaa7e4b15931728b80db4c30cc7f157108268063823321"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link1_3.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 4757,
+          "faces": 9294,
+          "sha256": "5ef62322eb1919b1d71d480018e280737a582be55b2d20d7b629ad6118ac6509",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link1_3_lod.obj",
+            "sha256": "f91c2f9ce377e76949997221c446e591d067beb904242caf59f52116cb74cf1e"
+          }
+        }
+      ]
+    },
+    "meshes/fr3/visual/link2.dae": {
+      "source_sha256": "69075fd922c83532ecd1b566dba5a6da22253378b32cc98dc83ab6f16092c2bd",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link2_0.obj",
+          "rgba": [
+            0.97093,
+            1.0,
+            0.998062,
+            1.0
+          ],
+          "vertices": 73,
+          "faces": 71,
+          "sha256": "6b0ac82ae3f8e4c4f1ee6745ce115e9c08a6ec37df6e4aad43d23d7710df3166"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link2_1.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 58,
+          "faces": 54,
+          "sha256": "c7eec7acbbe6a2fbb85f4e5b06bfe07cdf19d8ced4bd361b80f6506220f185f8"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link2_2.obj",
+          "rgba": [
+            0.966878,
+            0.989899,
+            0.967645,
+            1.0
+          ],
+          "vertices": 203,
+          "faces": 206,
+          "sha256": "4ba71abdd47d877411f3ef3eadb9fe0c7bd752d239ebba77b57dc9c1d8a3c0ca"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link2_3.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 5078,
+          "faces": 9810,
+          "sha256": "894e8789ae4fcf87407e17f9a370ca491e190ebf536bfccef592a98675805c7f",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link2_3_lod.obj",
+            "sha256": "57136f744c3cc43e2cc065823f5815ee53c41955c60d3ca6e8136fc96d0fe9b2"
+          }
+        }
+      ]
+    },
+    "meshes/fr3/visual/link3.dae": {
+      "source_sha256": "f60d3f5bbe778355ed3572ae934c3cf646d997e5c3677ec963257a095d94cc66",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link3_0.obj",
+          "rgba": [
+            0.97093,
+            1.0,
+            0.998062,
+            1.0
+          ],
+          "vertices": 87,
+          "faces": 85,
+          "sha256": "e522125ffb64ea0b519e0f2f13c647fe8f78bb9f747f96226f404b09411f97b7"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link3_1.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 94,
+          "faces": 92,
+          "sha256": "5fe94d6ff6a2a92f6c7c592152e087b6ae745f0dce839e25c02bb4de06099fcb"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link3_2.obj",
+          "rgba": [
+            0.966878,
+            0.989899,
+            0.967645,
+            1.0
+          ],
+          "vertices": 118,
+          "faces": 126,
+          "sha256": "00f6d8138ce70b5d91e78c23b90e54e03cdb1958f98b35165f3eeb190cc3ec5c"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link3_3.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 4958,
+          "faces": 9595,
+          "sha256": "06b050b39f918b26571558475f9ce5e04ebd835764d74a40420ff42ae2d3bf7f",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link3_3_lod.obj",
+            "sha256": "e5f01e63fa5f46d9fc7b5f0068df1abcceab62efed4cae2aa3339761d7888c11"
+          }
+        }
+      ]
+    },
+    "meshes/fr3/visual/link4.dae": {
+      "source_sha256": "cde9c576ddd543e2abbf18f9e70cdf2a3407640cf4a52ba503ccdde6a8f5aeab",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link4_0.obj",
+          "rgba": [
+            0.97093,
+            1.0,
+            0.998062,
+            1.0
+          ],
+          "vertices": 155,
+          "faces": 156,
+          "sha256": "8e72ae34e02928a010d25b700a6e3238e425c211fb2bd42101448b6fb31632fe"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link4_1.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 93,
+          "faces": 91,
+          "sha256": "3f7677f23e4893f01799df1ef7a2b8b088e477cccb88f19ee3fe71d774e2a1c4"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link4_2.obj",
+          "rgba": [
+            0.966878,
+            0.989899,
+            0.967645,
+            1.0
+          ],
+          "vertices": 197,
+          "faces": 197,
+          "sha256": "ab1ae78e7bd66c9e415b408ad61c2958d4262bdeace2331b042c51c1a69abc37"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link4_3.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 5243,
+          "faces": 10014,
+          "sha256": "3263bf5b36643351ec5cc3cc20f42f07509d16f436515dbdad24407fb434eda0",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link4_3_lod.obj",
+            "sha256": "4c9b6682431417c8d4dcd2f7d314341d5d452ca7a2e314db1eb0a0e905beef77"
+          }
+        }
+      ]
+    },
+    "meshes/fr3/visual/link5.dae": {
+      "source_sha256": "73ca429bff20d4f1e500837b6602ba4cba5d99b0896108c462c3404d12342c6c",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link5_0.obj",
+          "rgba": [
+            0.97093,
+            1.0,
+            0.998062,
+            1.0
+          ],
+          "vertices": 81,
+          "faces": 79,
+          "sha256": "73cdb0212a2830a7f378aed82b1e32d1fee986209a546a975f111a5a437c4892"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link5_1.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 66,
+          "faces": 68,
+          "sha256": "6dd09b4e650523e1c1a26b88486745c375c4e3282bbc5f69bf7291769ff7ea97"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link5_2.obj",
+          "rgba": [
+            0.966878,
+            0.989899,
+            0.967645,
+            1.0
+          ],
+          "vertices": 120,
+          "faces": 128,
+          "sha256": "b65373f71341b4fbe75909a62891601bb509ed047e777e5d3c5f188c75974ef5"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link5_3.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 6088,
+          "faces": 11105,
+          "sha256": "b1647ed65cd7b61eeb1fd415b8a65d771955d4bb58ddf4fc022f4184eafef59c",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link5_3_lod.obj",
+            "sha256": "cd58cc2c29efaf6b42071ef517a86cbf17a01121c938c02cfe99fabbba83c940"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link5_4.obj",
+          "rgba": [
+            0.0382043,
+            0.0497065,
+            0.0561285,
+            1.0
+          ],
+          "vertices": 830,
+          "faces": 818,
+          "sha256": "87e1866c794917c1939928002c589f7d2b4f9e90f94246eb0b7c1ae810ff14cf"
+        }
+      ]
+    },
+    "meshes/fr3/visual/link6.dae": {
+      "source_sha256": "f362b51dd85a03efb2e0e4d542c535ef52975019d22ca20d79255a676fd3d1fb",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_0.obj",
+          "rgba": [
+            0.97093,
+            1.0,
+            0.998062,
+            1.0
+          ],
+          "vertices": 239,
+          "faces": 239,
+          "sha256": "19592b4d75525a498fb01f3145628743098c830a2a2982b1c80f8333326e1459"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_1.obj",
+          "rgba": [
+            0.0174604,
+            0.40908,
+            0.750239,
+            1.0
+          ],
+          "vertices": 135,
+          "faces": 135,
+          "sha256": "48078518f9c3e0599c2365536787628b0bd0f31e6513afdc516e4996a0a8e460"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_2.obj",
+          "rgba": [
+            0.142461,
+            0.555134,
+            0.0485008,
+            1.0
+          ],
+          "vertices": 7,
+          "faces": 5,
+          "sha256": "d28e51197534072e2bd21a6958618c2b92352cc12cdeeb52eee21c4f4156fbc3"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_3.obj",
+          "rgba": [
+            0.703251,
+            0.050031,
+            0.073112,
+            1.0
+          ],
+          "vertices": 24,
+          "faces": 22,
+          "sha256": "39c941a84b7fdca6af9cc93f30eb1f5fcdad3445661ea9e0c8f29e7fa2b67a6a"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_4.obj",
+          "rgba": [
+            0.87736,
+            0.923579,
+            0.934307,
+            1.0
+          ],
+          "vertices": 1405,
+          "faces": 2472,
+          "sha256": "60752915c332ab0ddeb2f11c2db0900de3abf7f042c2e254a8c69f45d2f58fae"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_5.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 1137,
+          "faces": 1678,
+          "sha256": "ecfe91219eb2ff49006245dbea6316ec180c1b3c5924b2ac4417a548b7fc0871"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_6.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 61,
+          "faces": 60,
+          "sha256": "ea1a8aea540545409394d6f4c6caec9e949a66898de81b2aa92e7df551d53d72"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_7.obj",
+          "rgba": [
+            0.966878,
+            0.989899,
+            0.967645,
+            1.0
+          ],
+          "vertices": 116,
+          "faces": 124,
+          "sha256": "0eb7f30f8eb65e0a033d877cfca9ade84fe080e4c827d92b460750105f2e821c"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_8.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 6484,
+          "faces": 12526,
+          "sha256": "0f3fc22df9e51dda44979fce063978597c94d063c4614d338422d533c3581c3b",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link6_8_lod.obj",
+            "sha256": "5433429d37c17a8e0c2e1ffd318eec360306ab2749baa2cd55582b77744785f7"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link6_9.obj",
+          "rgba": [
+            0.0382043,
+            0.0497065,
+            0.0561285,
+            1.0
+          ],
+          "vertices": 30861,
+          "faces": 60765,
+          "sha256": "64936988f6ee11a4e9892ab63629878a1caa96e07590a408a21191f08d6c4390",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link6_9_lod.obj",
+            "sha256": "bf36565c7b6525df427fc91e99199a6b58f0e4566dd84cd67672ee99b109819d"
+          }
+        }
+      ]
+    },
+    "meshes/fr3/visual/link7.dae": {
+      "source_sha256": "bbbf2024a9501df643273b7696dc4da8e007bbfef51299586e82e67e7e54eefd",
+      "parts": [
+        {
+          "file": "mjcf/meshes/fr3__visual__link7_0.obj",
+          "rgba": [
+            0.97093,
+            1.0,
+            0.998062,
+            1.0
+          ],
+          "vertices": 58,
+          "faces": 60,
+          "sha256": "691518255ff67739d64267527b729146bcc35a10f96d7e49c6f9795ec2596e66"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link7_1.obj",
+          "rgba": [
+            0.0185002,
+            0.0185002,
+            0.0185002,
+            1.0
+          ],
+          "vertices": 3223,
+          "faces": 6371,
+          "sha256": "42c255157a4d3db82962caedfc829b303dfd2333b0d30e287329f38786d0b29f",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link7_1_lod.obj",
+            "sha256": "5be25314c9863b4b7483bd457d962200a536ec4e5a63702ddd2644eb17da51be"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link7_2.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 4936,
+          "faces": 9616,
+          "sha256": "1f6ead6254ad4a8f887ef632fd57b20b3bf76cecdce0086fb61db771a7b404ee",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link7_2_lod.obj",
+            "sha256": "a32f2163c847305e0e6b604e9aae1283f978d0f5d8adcf607ddb698137001475"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link7_3.obj",
+          "rgba": [
+            0.667369,
+            0.678494,
+            0.681913,
+            1.0
+          ],
+          "vertices": 32,
+          "faces": 33,
+          "sha256": "d2f20eb6bfa2b3237b2751e0d0a29184f44441f8a92b0e42c29953a90ba7723e"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link7_4.obj",
+          "rgba": [
+            0.966878,
+            0.989899,
+            0.967646,
+            1.0
+          ],
+          "vertices": 114,
+          "faces": 122,
+          "sha256": "48ab371df23d7a47a3a68188a3dc379485d22528c901886cb0ba0174a2bd5836"
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link7_5.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 9055,
+          "faces": 17717,
+          "sha256": "c83f188479f5cbcf8fdfa864c23e88b0f133dbb67fb1c346a4dcd57f0a06367b",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link7_5_lod.obj",
+            "sha256": "0b4ebd8eaa25d77191acd6729491e91bd95ff096db9698ab34d71d572219493a"
+          }
+        },
+        {
+          "file": "mjcf/meshes/fr3__visual__link7_6.obj",
+          "rgba": [
+            0.0382043,
+            0.0497065,
+            0.0561285,
+            1.0
+          ],
+          "vertices": 4742,
+          "faces": 9058,
+          "sha256": "e59bb82b9e7f891641740ca24fab33d5c63e521ae8aebd60e1ce782f2fe4186c",
+          "lod": {
+            "file": "mjcf/meshes/fr3__visual__link7_6_lod.obj",
+            "sha256": "cf196bc3277c0902c17d25a356ede07d89cb05e645f4e6aa7cbff1d82fd916ed"
+          }
+        }
+      ]
+    },
+    "meshes/franka_hand/visual/finger.dae": {
+      "source_sha256": "12c7bc9b55ffd0d1d0e3442d3e213ecc4fbebbced15259a20195af464f871fcd",
+      "parts": [
+        {
+          "file": "mjcf/meshes/franka_hand__visual__finger_0.obj",
+          "rgba": [
+            0.901961,
+            0.921569,
+            0.929412,
+            1.0
+          ],
+          "vertices": 185,
+          "faces": 362,
+          "sha256": "e36aea6509c090695c52b90c5987e758105079a53ba69d31167113fa02eed02e"
+        },
+        {
+          "file": "mjcf/meshes/franka_hand__visual__finger_1.obj",
+          "rgba": [
+            0.25098,
+            0.25098,
+            0.25098,
+            1.0
+          ],
+          "vertices": 133,
+          "faces": 262,
+          "sha256": "ea05a506f27c904d6b09de26276d528e66c9e529d3d75ffad7ae4b70263a91f1"
+        }
+      ]
+    },
+    "meshes/franka_hand/visual/hand.dae": {
+      "source_sha256": "1b50601d3157f810176aba6db7164d6bdb4ec8b6546a8a725baba2fa2a21c58a",
+      "parts": [
+        {
+          "file": "mjcf/meshes/franka_hand__visual__hand_0.obj",
+          "rgba": [
+            0.25098,
+            0.25098,
+            0.25098,
+            1.0
+          ],
+          "vertices": 246,
+          "faces": 488,
+          "sha256": "ffc145d5f05761b467b2af3279bc02711fc274402daed176944a27bf9196b6b3"
+        },
+        {
+          "file": "mjcf/meshes/franka_hand__visual__hand_1.obj",
+          "rgba": [
+            0.901961,
+            0.921569,
+            0.929412,
+            1.0
+          ],
+          "vertices": 356,
+          "faces": 690,
+          "sha256": "d72c9d485afefd37cd37e60bf2e2b40ff0dd0e468f6a07bacff6a404d697a395"
+        },
+        {
+          "file": "mjcf/meshes/franka_hand__visual__hand_2.obj",
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vertices": 1860,
+          "faces": 3548,
+          "sha256": "b517731a08dafb74f24b4c1338a4d844990cb1cc1b8ddf5b9c1b98effdfbb70d",
+          "lod": {
+            "file": "mjcf/meshes/franka_hand__visual__hand_2_lod.obj",
+            "sha256": "2d038d1e6bd81d7fb99607df138977d9cede20cf4019b768fbfd5972725170d1"
+          }
+        },
+        {
+          "file": "mjcf/meshes/franka_hand__visual__hand_3.obj",
+          "rgba": [
+            0.901961,
+            0.921569,
+            0.929412,
+            1.0
+          ],
+          "vertices": 46,
+          "faces": 42,
+          "sha256": "b13d8226ab2f388961f74fb54bb665267c1ae7d7a7cfe91e28dc5094559b6485"
+        },
+        {
+          "file": "mjcf/meshes/franka_hand__visual__hand_4.obj",
+          "rgba": [
+            0.25098,
+            0.25098,
+            0.25098,
+            1.0
+          ],
+          "vertices": 1151,
+          "faces": 2310,
+          "sha256": "0bdf1c4fb2b6f8e50bd0f68b1b1f2b4a6095d5c152e8cd6ca141db46ff9b0536"
+        }
+      ]
+    },
+    "meshes/head/visual/franka_head.dae": {
+      "source_sha256": "8dec352a3f2bfb66ffb186644c2713af712655177baa740ec8312ba1d54eb50d",
+      "parts": [
+        {
+          "file": "mjcf/meshes/head__visual__franka_head_0.obj",
+          "rgba": [
+            1.0,
+            0.985271,
+            0.875571,
+            1.0
+          ],
+          "vertices": 70143,
+          "faces": 140290,
+          "sha256": "243fa7b2626936165c6f96340c00f509b85173cdf7add167091f2a80d2af1726",
+          "lod": {
+            "file": "mjcf/meshes/head__visual__franka_head_0_lod.obj",
+            "sha256": "37f4587ed112d217fe48a1d887d176a82d3e37ca18c8a956b0f9eb95b503d1b8"
+          }
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/left_finger.dae": {
+      "source_sha256": "5fb9e5659c735e48eb55269da431cf61b3b7a6745922c1932a7adefb1db86dc3",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__left_finger_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 1202,
+          "faces": 2360,
+          "sha256": "398980cd4a4b63df7150238a1d05432b498f7828eeb73f6f4711e7dfe58c3283"
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__left_finger_1.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 317,
+          "faces": 570,
+          "sha256": "28b56f3e8c83c878e89056ba88213e14a1d8f298328f4d0febd3cc7e79d48032"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/left_finger_tip.dae": {
+      "source_sha256": "785ec7a83b4fc6357c211a39bb117833b1cfd4e9bccbef2efc7f35aeb2fdb92e",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__left_finger_tip_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 875,
+          "faces": 1668,
+          "sha256": "91b0797defc852601e283a08717329b5b905d9012548be27cca7e2a1213c9016"
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__left_finger_tip_1.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 535,
+          "faces": 950,
+          "sha256": "5ed21e670e4ac78a8374d59339c66d361161aa9fb39f7a53cb314ca525b67cf4"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/left_inner_knuckle.dae": {
+      "source_sha256": "2df009ef28868c90a4904370f5f4995c74ec84e0b8ca1371044e0ea669edcd71",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__left_inner_knuckle_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 883,
+          "faces": 1732,
+          "sha256": "49a041e572af33b853e368be2adf4933f4076b7a3b468f851d86866b5a2e711e"
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__left_inner_knuckle_1.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 54,
+          "faces": 46,
+          "sha256": "d870399de4b320c236b6b0cd5b271a724575ed48b601aac11386d878c6ad036b"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/left_knuckle.dae": {
+      "source_sha256": "1b82214363d9548f3562be70e25cd23217a304c72ccd37bc1551cf1a3a64029d",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__left_knuckle_0.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 606,
+          "faces": 1216,
+          "sha256": "96e571f56deb1de8bc38c520c574abb9b491e122cf2e7f02f2d31823ff3b943b"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/right_finger.dae": {
+      "source_sha256": "3b2245b5537eb596d7f8a4c64b12e3aedea46e365fc589019184d3b4200e664f",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__right_finger_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 1174,
+          "faces": 2308,
+          "sha256": "acde9297b40e173fd629ed5a8a82e1e6875ebdc4b13b41b98c4aad13bff4c528"
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__right_finger_1.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 341,
+          "faces": 622,
+          "sha256": "fa0843efb22d782fbe7c46fc1121258cbc462cf579d46e86e2f8f364fa482116"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/right_finger_tip.dae": {
+      "source_sha256": "568371d25ddbcee8e432c0610bdcc7afcd1393d48d973eed92168e353eb4edf5",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__right_finger_tip_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 875,
+          "faces": 1668,
+          "sha256": "2134dc5193941706e1305430a5fcbe57290ebcd06d8c0662b20901802b923983"
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__right_finger_tip_1.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 535,
+          "faces": 950,
+          "sha256": "16c854c7122d60d8af010d07f8669ceccaefaab477e520a2af2550eab1213e58"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/right_inner_knuckle.dae": {
+      "source_sha256": "4cc6de99e177773ba755805b58b67537c3af24b2fd8f3a1bf4bbced87d6240a5",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__right_inner_knuckle_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 883,
+          "faces": 1732,
+          "sha256": "b6675ae83f77ec706ffb3236257715a89b74244a12af1c9d276dcbc989ccf9f2"
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__right_inner_knuckle_1.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 54,
+          "faces": 46,
+          "sha256": "e844625abfbb016210640673058e2423db3152c9c9feff0d52d28ddd6da2094d"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/right_knuckle.dae": {
+      "source_sha256": "532b6f6f8794883ff34995701036ca392461f26127757f92003db127693bc57c",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__right_knuckle_0.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 606,
+          "faces": 1216,
+          "sha256": "5a6c417b47402f2eb5dbc5ae9ee24e6196906fe18fb711c98f53d11fe3acc105"
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/robotiq_base.dae": {
+      "source_sha256": "761a79d586a48d367d60f146ca77ef7d2821ad790f7b1b1c93b061ac59799267",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__robotiq_base_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 12224,
+          "faces": 23476,
+          "sha256": "98182bc7fe4a65347f778d30f33aa925bd0b2664ca2e44a3a4d5bcb4762380ce",
+          "lod": {
+            "file": "mjcf/meshes/robotiq_2f85__visual__robotiq_base_0_lod.obj",
+            "sha256": "866f411e18a3b9048d46d140e9590ebd36ca1ed12f61b3ecc94bf4bde742042f"
+          }
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__robotiq_base_1.obj",
+          "rgba": [
+            0.799103,
+            0.799103,
+            0.799103,
+            1.0
+          ],
+          "vertices": 3407,
+          "faces": 5802,
+          "sha256": "bb2ad88c4725b7c7c7235d09e40a7256c0e404d1bb4008fddb3b77f2842b1259",
+          "lod": {
+            "file": "mjcf/meshes/robotiq_2f85__visual__robotiq_base_1_lod.obj",
+            "sha256": "1066c8b6d4d647c88227468891dfe18439ebd82031731fbd07f69616f394eb46"
+          }
+        }
+      ]
+    },
+    "meshes/robotiq_2f85/visual/ur_to_robotiq_adapter.dae": {
+      "source_sha256": "ed326c745df2942d2efb8dd902ecfafa84c692d360a7c03ce9276ad491614ac4",
+      "parts": [
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__ur_to_robotiq_adapter_0.obj",
+          "rgba": [
+            0.04,
+            0.04,
+            0.04,
+            1.0
+          ],
+          "vertices": 1321,
+          "faces": 2565,
+          "sha256": "ba0561d27a8e8b8889276cb9495b74eb53f305dac0eafa236e3e828680b959af",
+          "lod": {
+            "file": "mjcf/meshes/robotiq_2f85__visual__ur_to_robotiq_adapter_0_lod.obj",
+            "sha256": "c05a237044dfa423fc661e09241e95873941706ff79b994da2ca17f7786f74d3"
+          }
+        },
+        {
+          "file": "mjcf/meshes/robotiq_2f85__visual__ur_to_robotiq_adapter_1.obj",
+          "rgba": [
+            0.3,
+            0.3,
+            0.3,
+            1.0
+          ],
+          "vertices": 79,
+          "faces": 79,
+          "sha256": "5bad962399d5e497ed6cc384dab7e7c9ef29df1a315fa074156bb6d5d54ea783"
+        }
+      ]
+    },
+    "meshes/sensors/imu/olv-imu01.dae": {
+      "source_sha256": "2937ad78ab73eedf5048561158af8d2ecab35dc56712acd5b1c5f064ada49a42",
+      "parts": [
+        {
+          "file": "mjcf/meshes/sensors__imu__olv-imu01_0.obj",
+          "rgba": [
+            0.980392,
+            0.980392,
+            0.980392,
+            1.0
+          ],
+          "vertices": 28526,
+          "faces": 57104,
+          "sha256": "4d490e6e66aeceb8bf5fdade4a4c99fb3e00d0fbbcb95cee2821ca45ddc155c8",
+          "lod": {
+            "file": "mjcf/meshes/sensors__imu__olv-imu01_0_lod.obj",
+            "sha256": "4246318ad6871375bb363ee6969d4a1d7d60b72bec71cd7559daac13d245dac9"
+          }
+        },
+        {
+          "file": "mjcf/meshes/sensors__imu__olv-imu01_1.obj",
+          "rgba": [
+            0.490196,
+            0.486275,
+            0.486275,
+            1.0
+          ],
+          "vertices": 1986,
+          "faces": 3984,
+          "sha256": "48a09e545f7d2920b42ad2b0472c147059ca7fee94c5b2222295d99938f073c7",
+          "lod": {
+            "file": "mjcf/meshes/sensors__imu__olv-imu01_1_lod.obj",
+            "sha256": "e2624b574dcf56498d920c645216f425278fcc967d7c1549ec54f4ae0434f149"
+          }
+        },
+        {
+          "file": "mjcf/meshes/sensors__imu__olv-imu01_2.obj",
+          "rgba": [
+            0.490196,
+            0.486275,
+            0.486275,
+            1.0
+          ],
+          "vertices": 22766,
+          "faces": 45548,
+          "sha256": "b3265bbc6efed68d98da88875c3e4c64eac1459516dd77265ce8cd660ffe41fa",
+          "lod": {
+            "file": "mjcf/meshes/sensors__imu__olv-imu01_2_lod.obj",
+            "sha256": "57d0979ecc4d3c553267fb1b759b971871310f0b8f93b2bbca552483ac2188ee"
+          }
+        }
+      ]
+    },
+    "meshes/sensors/nanoscan3/NANS3.dae": {
+      "source_sha256": "4d898d8016d91c9b7affda2cad4e3367814e4e7e6ce2d16ad8ac12ce700191f5",
+      "parts": [
+        {
+          "file": "mjcf/meshes/sensors__nanoscan3__NANS3_0.obj",
+          "rgba": [
+            0.2,
+            0.2,
+            0.2,
+            1.0
+          ],
+          "vertices": 8,
+          "faces": 12,
+          "sha256": "b70626370fe59c6765508e73ffe55c52601285ab8ec34a11b28b60f6685ff68f"
+        },
+        {
+          "file": "mjcf/meshes/sensors__nanoscan3__NANS3_1.obj",
+          "rgba": [
+            0.2,
+            0.2,
+            0.2,
+            1.0
+          ],
+          "vertices": 8,
+          "faces": 12,
+          "sha256": "b115698f89bf1f730f0a51a99d902cac5348b096e6d96109e45bd3339f6475ad"
+        },
+        {
+          "file": "mjcf/meshes/sensors__nanoscan3__NANS3_2.obj",
+          "rgba": [
+            0.2,
+            0.2,
+            0.2,
+            1.0
+          ],
+          "vertices": 252,
+          "faces": 500,
+          "sha256": "757ecec7d4cdbf771339e8dbd32ea8f28c0a674b86422178ae343799e33e0fb5"
+        },
+        {
+          "file": "mjcf/meshes/sensors__nanoscan3__NANS3_3.obj",
+          "rgba": [
+            0.2,
+            0.2,
+            0.2,
+            1.0
+          ],
+          "vertices": 252,
+          "faces": 500,
+          "sha256": "b9a8660626b426b21718fc9528cfb44f87da705abf7e2e5aa6c6b3a16883d3d7"
+        },
+        {
+          "file": "mjcf/meshes/sensors__nanoscan3__NANS3_4.obj",
+          "rgba": [
+            0.2,
+            0.2,
+            0.2,
+            1.0
+          ],
+          "vertices": 252,
+          "faces": 500,
+          "sha256": "f5e4167261a36714ce8e544a8d55c0e110058674efff885233673d34f5859ecb"
+        },
+        {
+          "file": "mjcf/meshes/sensors__nanoscan3__NANS3_5.obj",
+          "rgba": [
+            0.2,
+            0.2,
+            0.2,
+            1.0
+          ],
+          "vertices": 252,
+          "faces": 500,
+          "sha256": "1adec0f823d0e0662d6df437f0d3b1fe88ad2c0e02a9d30d64fc4b25ea938a20"
+        },
+        {
+          "file": "mjcf/meshes/sensors__nanoscan3__NANS3_6.obj",
+          "rgba": [
+            0.2,
+            0.2,
+            0.2,
+            1.0
+          ],
+          "vertices": 252,
+          "faces": 500,
+          "sha256": "f1c826fe2a1b8ec6b9cb7f08cda9fe26f9f2d780ace46bc7a496d7d58773fa97"
+        }
+      ]
+    },
+    "meshes/sensors/wrist_mount/visual/wristcam_mount_D405_robotiq.dae": {
+      "source_sha256": "ab913a6b6606dd08a31fcad6f19a96fcc6f68e51ea96bc559f8360313a40f736",
+      "parts": [
+        {
+          "file": "mjcf/meshes/sensors__wrist_mount__visual__wristcam_mount_D405_robotiq_0.obj",
+          "rgba": [
+            0.031505,
+            0.031505,
+            0.031505,
+            1.0
+          ],
+          "vertices": 1174,
+          "faces": 2364,
+          "sha256": "055a34e96985e83ddac07748af09ba2e4e8a2c8159add4b0cceece16ff204a16"
+        }
+      ]
+    },
+    "meshes/spine/visual/franka_spine.dae": {
+      "source_sha256": "54ef715b45c5df1fdca7515edbd0fa50ccad029b063144f100b70dbe7c8b9c9e",
+      "parts": [
+        {
+          "file": "mjcf/meshes/spine__visual__franka_spine_0.obj",
+          "rgba": [
+            0.411765,
+            0.411765,
+            0.411765,
+            1.0
+          ],
+          "vertices": 413,
+          "faces": 692,
+          "sha256": "73dbad60ce437feb51edc67846b554dd78312f751fc878b60d20e7160543e9ab"
+        },
+        {
+          "file": "mjcf/meshes/spine__visual__franka_spine_1.obj",
+          "rgba": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "vertices": 54,
+          "faces": 82,
+          "sha256": "bcd773fd62c3d6a4a722adbc052c5514de24142769521b94ab32a6e5c4819ce1"
+        },
+        {
+          "file": "mjcf/meshes/spine__visual__franka_spine_2.obj",
+          "rgba": [
+            0.980392,
+            0.980392,
+            0.980392,
+            1.0
+          ],
+          "vertices": 1256,
+          "faces": 1877,
+          "sha256": "582968fb5f43e7fc21d50fc6e6f1efddcb75ba9d014fa8b2456f8511a217f6c4"
+        }
+      ]
+    },
+    "meshes/tmr/visual/tmrv0_2.dae": {
+      "source_sha256": "38b09909297f064a3441de6801479b760ad7213045d96a4f9c8edf72c4376d92",
+      "parts": [
+        {
+          "file": "mjcf/meshes/tmr__visual__tmrv0_2_0.obj",
+          "rgba": [
+            0.980392,
+            0.980392,
+            0.980392,
+            1.0
+          ],
+          "vertices": 22837,
+          "faces": 44104,
+          "sha256": "ef79805fbc9146ba2ea0605d53812a2554806193746a6cf90dc5c061a62a03b5",
+          "lod": {
+            "file": "mjcf/meshes/tmr__visual__tmrv0_2_0_lod.obj",
+            "sha256": "e25293d9d631bd1485ba8008ee496eee83d08a98fc9f5211462cd8c492aa654b"
+          }
+        },
+        {
+          "file": "mjcf/meshes/tmr__visual__tmrv0_2_1.obj",
+          "rgba": [
+            0.745098,
+            0.196078,
+            0.196078,
+            1.0
+          ],
+          "vertices": 39277,
+          "faces": 70901,
+          "sha256": "2c6b7c741f3a6159349e33e514d1337bc8c718d334774f200b8da8f74deacaac",
+          "lod": {
+            "file": "mjcf/meshes/tmr__visual__tmrv0_2_1_lod.obj",
+            "sha256": "756dadfe8be2a31de665eefe468bf9ec1126aba1d13de22c7288cd21a3c0ba72"
+          }
+        },
+        {
+          "file": "mjcf/meshes/tmr__visual__tmrv0_2_2.obj",
+          "rgba": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "vertices": 27302,
+          "faces": 52740,
+          "sha256": "6d9fcc63ea092cee26c738e5bc33eca29312d4e20ac6979f572a7988324dc4fa",
+          "lod": {
+            "file": "mjcf/meshes/tmr__visual__tmrv0_2_2_lod.obj",
+            "sha256": "ca9d87178b560667774bf5b275ba7151be1d2ff7f2fd99ff9a8dd977bb332445"
+          }
+        },
+        {
+          "file": "mjcf/meshes/tmr__visual__tmrv0_2_3.obj",
+          "rgba": [
+            0.745098,
+            0.745098,
+            0.745098,
+            1.0
+          ],
+          "vertices": 2716,
+          "faces": 3142,
+          "sha256": "cf81aac8d18c4087eb444ea808d10aa051d1e1089025447d9863a1456b74fb1a",
+          "lod": {
+            "file": "mjcf/meshes/tmr__visual__tmrv0_2_3_lod.obj",
+            "sha256": "ba7d294916eda1b3a3feec1738f53e06f01ead596b1fd84c7ba715fafacc53df"
+          }
+        },
+        {
+          "file": "mjcf/meshes/tmr__visual__tmrv0_2_4.obj",
+          "rgba": [
+            0.937255,
+            0.937255,
+            0.152941,
+            1.0
+          ],
+          "vertices": 16207,
+          "faces": 26428,
+          "sha256": "b867d3d77e47286b4fa186d6980403732b8a2c6958b1bc5311ff28a2f772f6b6",
+          "lod": {
+            "file": "mjcf/meshes/tmr__visual__tmrv0_2_4_lod.obj",
+            "sha256": "8f0200ff13984c81796eb399c1e35072769d9058a6efd563de3ed8b91bcc2c6b"
+          }
+        }
+      ]
+    }
+  }
+}

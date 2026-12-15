@@ -1,0 +1,54 @@
+schema_version: 1
+model_scope: nominal_v0_2_digital_model
+hardware_identified: false
+source_baseline:
+  franka_description: 2.9.0
+  franka_ros2: 3.6.2
+  franka_simulation: 0.1.0
+  prototype_manual: R04245_EN
+mass_accounting:
+  # Explicit model masses, not measured system weights.
+  configurations_kg:
+    base: 176.758303
+    vision_kit: 180.76203154608
+    franka_hand: 178.183503
+  optional_sensor_mass_policy: additive_to_bare_digital_model
+  base_inertia_policy: preserve_upstream_aggregate
+  rocker_inertia_policy: preserve_upstream_tensor_simplified_visual_not_mass_envelope
+  prototype_mass_kg: 225
+  prototype_mass_mapping: unverified
+spine:
+  joint: franka_spine_vertical_joint
+  source_urdf:
+    stroke_m: 0.85
+    velocity_m_s: 0.1
+    effort_N: 100
+    total_force_authority_verified: false
+  prototype_manual:
+    stroke_m: 0.827
+    velocity_m_s: 0.3
+    payload_kg: 50
+    screw_lead_m_per_rev: 0.020
+    max_input_torque_Nm: 2.37
+    max_holding_torque_Nm: 1.91
+  # Research qualification envelope; not certified actuator ratings.
+  nominal_motion_probe:
+    stroke_m: [0.0, 0.827]
+    velocity_m_s: 0.1
+    gravity_compensation: true
+    feedback_force_limit_N: 100
+    total_force_limit_N: 600
+    additional_test_load_kg: [0, 5, 10]
+  consumer_note: "Do not use the upstream 100 N as a qualified total actuator limit. The research probe bound is not a hardware specification."
+collision_geometry:
+  # These four pairs intersect in source collision meshes but not in source visual
+  # triangle meshes at 81 samples per side across the 0..0.8 rad master interval.
+  # This is an identified proxy limitation, not a blanket contact exclusion.
+  wrist_proxy_intersections:
+    - [left__wrist_camera_mount_casing_link, left_robotiq_85_left_inner_knuckle_link]
+    - [left__wrist_camera_mount_casing_link, left_robotiq_85_right_inner_knuckle_link]
+    - [right__wrist_camera_mount_casing_link, right_robotiq_85_left_inner_knuckle_link]
+    - [right__wrist_camera_mount_casing_link, right_robotiq_85_right_inner_knuckle_link]
+  sampled_min_visual_surface_distance_m: 0.00111879
+  hardware_clearance_verified: false
+  consumer_note: "Retain official geometry. Resolve known proxy overlaps with explicit per-pair policy or qualified collision representation; preserve external contacts and opposing finger-pad contacts."

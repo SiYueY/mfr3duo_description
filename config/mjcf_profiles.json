@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "physics_step_s": 0.001,
+  "profiles": {
+    "physics": {
+      "state_hz": 100,
+      "imu_hz": 0,
+      "lidar_hz": 0,
+      "camera_hz": 0,
+      "camera_devices": [],
+      "image_scale": 1.0,
+      "visual_lod": false
+    },
+    "navigation": {
+      "state_hz": 100,
+      "imu_hz": 100,
+      "lidar_hz": 30,
+      "camera_hz": 5,
+      "camera_devices": [
+        "camera_front",
+        "camera_rear",
+        "camera_left",
+        "camera_right"
+      ],
+      "image_scale": 0.25,
+      "visual_lod": true
+    },
+    "manipulation": {
+      "state_hz": 100,
+      "imu_hz": 100,
+      "lidar_hz": 0,
+      "camera_hz": 5,
+      "camera_devices": [
+        "head_camera",
+        "left_wrist",
+        "right_wrist"
+      ],
+      "image_scale": 0.25,
+      "visual_lod": true
+    },
+    "learning": {
+      "state_hz": 100,
+      "imu_hz": 0,
+      "lidar_hz": 0,
+      "camera_hz": 10,
+      "camera_devices": [
+        "left_wrist",
+        "right_wrist"
+      ],
+      "image_scale": 0.25,
+      "visual_lod": true
+    },
+    "full_sensor": {
+      "state_hz": 100,
+      "imu_hz": 100,
+      "lidar_hz": 30,
+      "camera_hz": 1,
+      "camera_devices": [
+        "*"
+      ],
+      "image_scale": 1.0,
+      "visual_lod": false
+    }
+  },
+  "policy": {
+    "camera": "latest_snapshot_bounded_queue",
+    "timestamps": "simulation_time_at_capture_and_wall_delivery",
+    "lidar_ray_count": 1651,
+    "invalid_range_depth": "NaN",
+    "noise": "nominal_profile_seeded_gaussian",
+    "self_filter": "environment_only_lidar",
+    "note": "Research defaults; not manufacturer camera rates. Scale intrinsics with actual raster dimensions. Learning applications select streams and rates for their trained policy."
+  }
+}

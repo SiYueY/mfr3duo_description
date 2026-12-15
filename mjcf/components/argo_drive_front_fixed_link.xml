@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="argo_drive_front_fixed_link" pos="0.3 -0.2 0.05" quat="1 0 0 0">
+    <inertial pos="-0.00019 0.04522 0.02947" mass="7.0" fullinertia="0.07060497424000001 0.03433835031 0.08926325955 -0.00025482709 -6.283102e-05 0.00249596715" />
+    <geom name="argo_drive_front_fixed_link_visual_0" pos="0 0.039999999999999994 0.0345" quat="1 0 0 0" type="box" size="0.08500000000000001 0.125 0.0385" group="2" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+    <geom name="argo_drive_front_fixed_link_collision_0" pos="0 0.039999999999999994 0.0345" quat="1 0 0 0" type="box" size="0.08500000000000001 0.125 0.0385" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+    <body name="argo_drive_front_steering_link" pos="0 0 0" quat="1 0 0 0">
+      <inertial pos="0 0 0" mass="2.0" fullinertia="0.001 0.001 0.001 0 0 0" />
+      <joint name="tmrv0_2_joint_0" type="hinge" axis="0 0 1" damping="20.0" frictionloss="5.0" limited="false" actuatorfrcrange="-500 500" />
+      <body name="argo_drive_front_link" pos="0 0 0" quat="1 0 0 0">
+        <inertial pos="0 0 0" mass="2.5" fullinertia="0.001895833333333334 0.003125000000000001 0.001895833333333334 0 0 -2.729298268870177e-19" />
+        <joint name="tmrv0_2_joint_1" type="hinge" axis="0 1 0" damping="5.0" frictionloss="1.0" limited="false" actuatorfrcrange="-500 500" />
+        <geom name="argo_drive_front_link_visual_0" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.05 0.02" group="2" contype="0" conaffinity="0" rgba="0.8 0.6 0.2 1.0" />
+        <geom name="argo_drive_front_link_collision_0" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.05 0.02" group="3" contype="1" conaffinity="1" friction="1 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+        <geom name="argo_drive_front_link_visual_0_lod" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.05 0.02" group="5" contype="0" conaffinity="0" rgba="0.8 0.6 0.2 1.0" />
+      </body>
+    </body>
+    <geom name="argo_drive_front_fixed_link_visual_0_lod" pos="0 0.039999999999999994 0.0345" quat="1 0 0 0" type="box" size="0.08500000000000001 0.125 0.0385" group="5" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+  </body>
+</mujocoinclude>

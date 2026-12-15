@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <worldbody>
+    <geom name="floor" type="plane" size="8 8 .1" rgba=".25 .28 .31 1" friction="1 .005 .0001" condim="4" group="0" />
+    <light pos="0 0 4" dir="0 0 -1" diffuse=".8 .8 .8" castshadow="false" />
+  </worldbody>
+</mujocoinclude>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modified for MFR3Duo: component organization and supported configuration specialization. See NOTICE. -->
+<robot xmlns:xacro="http://wiki.ros.org/xacro">
+  <!-- joint offsets when mounted on frame -->
+  <xacro:property name="sensor_z" value="0.04"/>
+  <xacro:macro name="nanoscan3" params="name parent *origin">
+    <!-- SENSOR BASE without mount-->
+    <joint name="${name}_base_joint" type="fixed">
+      <xacro:insert_block name="origin"/>
+      <parent link="${parent}"/>
+      <child link="${name}_base"/>
+    </joint>
+    <link name="${name}_base"/>
+    <!-- SENSOR FRAME -->
+    <joint name="${name}_joint" type="fixed">
+      <parent link="${name}_base"/>
+      <child link="${name}"/>
+      <origin xyz="0 0 0" rpy="0 0 -1.57"/>
+    </joint>
+    <link name="${name}">
+      <visual>
+        <!-- These values were determined empirically -->
+        <origin xyz="-0.01 -0.08 ${-sensor_z}" rpy="0 0 1.57"/>
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3.dae"/>
+        </geometry>
+        <material name="black">
+          <color rgba="0.0 0.0 0.0 1.0"/>
+        </material>
+      </visual>
+      <collision>
+        <!-- These values were determined empirically -->
+        <origin xyz="-0.01 -0.08 ${-sensor_z}" rpy="0 0 1.57"/>
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/nanoscan3/NANS3_collision.stl"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <!-- SICK NANS3-AAAZ30AN1 nominal 0.67 kg; collision mesh AABB uniform-box approximation. Optional kit mass added to bare base by model convention. -->
+        <origin xyz="-0.002435771168344046 0.0006553797757885476 -0.0189050711" rpy="0 0 1.57"/>
+        <mass value="0.67"/>
+        <inertia ixx="0.0011300529807275876" ixy="0" ixz="0" iyy="0.000994952995771619" iyz="0" izz="0.0014065978267440331"/>
+      </inertial>
+    </link>
+  </xacro:macro>
+</robot>

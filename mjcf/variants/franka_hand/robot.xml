@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <worldbody>
+    <body name="base_link">
+      <freejoint name="floating_base" />
+      <geom name="base_link_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_6e66395e9aea4ca8" group="2" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+      <geom name="base_link_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1a2c136662e492e4" group="2" contype="0" conaffinity="0" rgba="0.745098 0.196078 0.196078 1" />
+      <geom name="base_link_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_977d09a205adab06" group="2" contype="0" conaffinity="0" rgba="0 0 0 1" />
+      <geom name="base_link_visual_0_3" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3807c13e87b95480" group="2" contype="0" conaffinity="0" rgba="0.745098 0.745098 0.745098 1" />
+      <geom name="base_link_visual_0_4" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_53e4482657fbf72e" group="2" contype="0" conaffinity="0" rgba="0.9372549999999999 0.9372549999999999 0.152941 1" />
+      <geom name="base_link_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_dc60852b8c54b8be" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+      <include file="components/base_inertia.xml" />
+      <include file="components/caster_front_left_fixed_link.xml" />
+      <include file="components/argo_drive_front_fixed_link.xml" />
+      <include file="components/rocker_arm_link.xml" />
+      <body name="imu_mounting_point" pos="0.260 0.0 0.1478" quat="6.123233995736766e-17 1 0 0" />
+      <body name="front_mounting_point" pos="0.380705 0.0 0.2345" quat="6.123233995736766e-17 1 0 0" />
+      <body name="rear_mounting_point" pos="-0.380705 0.0 0.2345" quat="3.749399456654644e-33 6.123233995736766e-17 1 6.123233995736766e-17" />
+      <body name="right_mounting_point" pos="0.0 -0.272712 0.1145" quat="4.329780281177467e-17 0.7071067811865476 -0.7071067811865475 -4.329780281177466e-17" />
+      <body name="left_mounting_point" pos="0.0 0.272712 0.1145" quat="4.329780281177467e-17 0.7071067811865476 0.7071067811865475 4.329780281177466e-17" />
+      <body name="lidar_front_mounting_point" pos="0.3275 0.2175 0.19065" quat="2.34326020266315e-17 -0.9238795325112867 0.3826834323650898 5.657130561438501e-17" />
+      <body name="lidar_rear_mounting_point" pos="-0.3275 -0.2175 0.19065" quat="-5.657130561438501e-17 -0.3826834323650899 -0.9238795325112867 2.34326020266315e-17" />
+      <include file="components/franka_spine_franka_hand.xml" />
+      <geom name="base_link_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_6e66395e9aea4ca8_lod" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+      <geom name="base_link_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1a2c136662e492e4_lod" group="5" contype="0" conaffinity="0" rgba="0.745098 0.196078 0.196078 1" />
+      <geom name="base_link_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_977d09a205adab06_lod" group="5" contype="0" conaffinity="0" rgba="0 0 0 1" />
+      <geom name="base_link_visual_0_3_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_3807c13e87b95480_lod" group="5" contype="0" conaffinity="0" rgba="0.745098 0.745098 0.745098 1" />
+      <geom name="base_link_visual_0_4_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_53e4482657fbf72e_lod" group="5" contype="0" conaffinity="0" rgba="0.9372549999999999 0.9372549999999999 0.152941 1" />
+    </body>
+  </worldbody>
+</mujocoinclude>

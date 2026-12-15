@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modified for MFR3Duo: component organization and supported configuration specialization. See NOTICE. -->
+<!--
+// Copyright 2026 Stereolabs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+-->
+<robot xmlns:xacro="http://wiki.ros.org/xacro">
+  <xacro:include filename="$(find mfr3duo_description)/urdf/components/sensors/zed_mini/materials.xacro"/>
+  <xacro:property name="M_PI" value="3.1415926535897931"/>
+  <xacro:macro name="zed_camera" params="name">
+    <xacro:property name="baseline" value="0.063"/>
+    <xacro:property name="height" value="0.0265"/>
+    <xacro:property name="bottom_slope" value="0.0"/>
+    <xacro:property name="screw_offset_x" value="0.0"/>
+    <xacro:property name="screw_offset_z" value="0.0"/>
+    <xacro:property name="optical_offset_x" value="0.0"/>
+    <xacro:property name="mono" value="false"/>
+    <!-- Camera mounting point (the threaded screw hole in the bottom) -->
+    <link name="${name}_camera_link"/>
+    <!-- Camera Center -->
+    <link name="${name}_camera_center">
+      <visual>
+        <origin xyz="${screw_offset_x} 0 ${screw_offset_z}" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/zedm.stl"/>
+        </geometry>
+        <material name="zedm_mat"/>
+      </visual>
+      <collision>
+        <origin xyz="${screw_offset_x} 0 ${screw_offset_z}" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://mfr3duo_description/meshes/sensors/zed_mini/zedm.stl"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <!-- Stereolabs ZED Mini ZED-121210 nominal 60 g; STL AABB box approximation. -->
+        <origin xyz="0.00705662255 0.0077707019 -2.110125e-05" rpy="0 0 0"/>
+        <mass value="0.06"/>
+        <inertia ixx="8.192179906792689e-05" ixy="0" ixz="0" iyy="7.89690939498357e-06" iyz="0" izz="8.272566807909639e-05"/>
+      </inertial>
+    </link>
+    <joint name="${name}_camera_center_joint" type="fixed">
+      <parent link="${name}_camera_link"/>
+      <child link="${name}_camera_center"/>
+      <origin xyz="0 0 ${height/2}" rpy="0 ${bottom_slope} 0"/>
+    </joint>
+    <!-- Left Camera -->
+    <link name="${name}_left_camera_frame"/>
+    <joint name="${name}_left_camera_joint" type="fixed">
+      <parent link="${name}_camera_center"/>
+      <child link="${name}_left_camera_frame"/>
+      <origin xyz="${optical_offset_x} ${baseline/2} 0" rpy="0 0 0"/>
+    </joint>
+    <link name="${name}_left_camera_frame_optical"/>
+    <joint name="${name}_left_camera_optical_joint" type="fixed">
+      <origin xyz="0 0 0" rpy="-${M_PI/2} 0.0 -${M_PI/2}"/>
+      <parent link="${name}_left_camera_frame"/>
+      <child link="${name}_left_camera_frame_optical"/>
+    </joint>
+    <!-- Right Camera -->
+    <link name="${name}_right_camera_frame"/>
+    <joint name="${name}_right_camera_joint" type="fixed">
+      <parent link="${name}_camera_center"/>
+      <child link="${name}_right_camera_frame"/>
+      <origin xyz="${optical_offset_x} -${baseline/2} 0" rpy="0 0 0"/>
+    </joint>
+    <link name="${name}_right_camera_frame_optical"/>
+    <joint name="${name}_right_camera_optical_joint" type="fixed">
+      <origin xyz="0 0 0" rpy="-${M_PI/2} 0.0 -${M_PI/2}"/>
+      <parent link="${name}_right_camera_frame"/>
+      <child link="${name}_right_camera_frame_optical"/>
+    </joint>
+    <!-- ZED2 Sensors -->
+  </xacro:macro>
+</robot>

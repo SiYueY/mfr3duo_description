@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="franka_spine" pos="0.138289 0.0 0.35" quat="1 0 0 0">
+    <inertial pos="0.042358 0.000378 0.495198" mass="21.909124" fullinertia="3.338968145 3.324560297 0.281489258 -0.000642887 0.299962762 -0.004488422" />
+    <geom name="franka_spine_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1bcca9bcf95eedc8" group="2" contype="0" conaffinity="0" rgba="0.411765 0.411765 0.411765 1" />
+    <geom name="franka_spine_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_19aa44c417aa9d5a" group="2" contype="0" conaffinity="0" rgba="0 0 0 1" />
+    <geom name="franka_spine_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_5428c0a2b87049d0" group="2" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+    <geom name="franka_spine_collision_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_947ca97efc1f7a69" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+    <include file="components/franka_spine_mounting_point_franka_hand.xml" />
+    <geom name="franka_spine_visual_0_0_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_1bcca9bcf95eedc8" group="5" contype="0" conaffinity="0" rgba="0.411765 0.411765 0.411765 1" />
+    <geom name="franka_spine_visual_0_1_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_19aa44c417aa9d5a" group="5" contype="0" conaffinity="0" rgba="0 0 0 1" />
+    <geom name="franka_spine_visual_0_2_lod" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="mesh_5428c0a2b87049d0" group="5" contype="0" conaffinity="0" rgba="0.980392 0.980392 0.980392 1" />
+  </body>
+</mujocoinclude>

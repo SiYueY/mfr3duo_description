@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="rocker_arm_link" pos="-0.3 0.0 0.0845" quat="1 0 0 0">
+    <inertial pos="-0.000344 -0.021232 0.038239" mass="5.183973" fullinertia="0.06708756001500001 0.023113173265 0.081148329632 -7.8335851e-05 4.1831678e-05 0.007148473123" />
+    <joint name="rocker_arm_joint" type="hinge" axis="1 0 0" damping="0.003" frictionloss="0.0" limited="true" range="-0.16 0.18" actuatorfrcrange="-500 500" />
+    <geom name="rocker_arm_link_visual_0" pos="0 0 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="cylinder" size="0.015 0.01125" group="2" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+    <body name="caster_rear_right_fixed_link" pos="0.0 -0.2 -0.004500000000000004" quat="1 0 0 0">
+      <inertial pos="-0.02365 0.00005 -0.03651" mass="0.3" fullinertia="0.00049538079 0.0007042410899999999 0.00048449394 -4.2663e-07 0.00020926011 -5.0221e-07" />
+      <geom name="caster_rear_right_fixed_link_visual_0" pos="0 0 -0.0015" quat="1 0 0 0" type="box" size="0.02 0.015 0.0015" group="2" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+      <geom name="caster_rear_right_fixed_link_collision_0" pos="0 0 -0.0015" quat="1 0 0 0" type="box" size="0.02 0.015 0.0015" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+      <body name="caster_rear_right_steering_link" pos="0 0 0" quat="1 0 0 0">
+        <inertial pos="0 0 0" mass="0.2" fullinertia="0.0001 0.0001 0.0001 0 0 0" />
+        <joint name="caster_rear_right_steering_joint" type="hinge" axis="0 0 1" damping="0.003" frictionloss="0.0" limited="false" actuatorfrcrange="-500 500" />
+        <body name="caster_rear_right_link" pos="-0.035 0 -0.05" quat="1 0 0 0">
+          <inertial pos="0 0 0" mass="0.2" fullinertia="0.0001 0.0001 0.0001 0 0 0" />
+          <joint name="caster_rear_right_joint" type="hinge" axis="0 1 0" damping="0.003" frictionloss="0.0" limited="false" actuatorfrcrange="-500 500" />
+          <geom name="caster_rear_right_link_visual_0" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.03 0.0075" group="2" contype="0" conaffinity="0" rgba="1.0 0.5 0.0 1.0" />
+          <geom name="caster_rear_right_link_collision_0" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.03 0.0075" group="3" contype="1" conaffinity="1" friction="1 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <geom name="caster_rear_right_link_visual_0_lod" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.03 0.0075" group="5" contype="0" conaffinity="0" rgba="1.0 0.5 0.0 1.0" />
+        </body>
+      </body>
+      <geom name="caster_rear_right_fixed_link_visual_0_lod" pos="0 0 -0.0015" quat="1 0 0 0" type="box" size="0.02 0.015 0.0015" group="5" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+    </body>
+    <body name="argo_drive_rear_fixed_link" pos="0.0 0.2 -0.0345" quat="1 0 0 0">
+      <inertial pos="-0.00019 -0.04522 0.02947" mass="7.0" fullinertia="0.07060497424000001 0.03433835031 0.08926325955 -0.00025482709 6.283102e-05 -0.00249596715" />
+      <geom name="argo_drive_rear_fixed_link_visual_0" pos="0 -0.039999999999999994 0.0345" quat="1 0 0 0" type="box" size="0.08500000000000001 0.125 0.0385" group="2" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+      <geom name="argo_drive_rear_fixed_link_collision_0" pos="0 -0.039999999999999994 0.0345" quat="1 0 0 0" type="box" size="0.08500000000000001 0.125 0.0385" group="3" contype="1" conaffinity="1" friction=".7 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+      <body name="argo_drive_rear_steering_link" pos="0 0 0" quat="1 0 0 0">
+        <inertial pos="0 0 0" mass="2.0" fullinertia="0.001 0.001 0.001 0 0 0" />
+        <joint name="tmrv0_2_joint_2" type="hinge" axis="0 0 1" damping="20.0" frictionloss="5.0" limited="false" actuatorfrcrange="-500 500" />
+        <body name="argo_drive_rear_link" pos="0 0 0" quat="1 0 0 0">
+          <inertial pos="0 0 0" mass="2.5" fullinertia="0.001895833333333334 0.003125000000000001 0.001895833333333334 0 0 -2.729298268870177e-19" />
+          <joint name="tmrv0_2_joint_3" type="hinge" axis="0 1 0" damping="5.0" frictionloss="1.0" limited="false" actuatorfrcrange="-500 500" />
+          <geom name="argo_drive_rear_link_visual_0" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.05 0.02" group="2" contype="0" conaffinity="0" rgba="0.8 0.6 0.2 1.0" />
+          <geom name="argo_drive_rear_link_collision_0" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.05 0.02" group="3" contype="1" conaffinity="1" friction="1 .005 .0001" condim="4" rgba=".4 .5 .6 .35" />
+          <geom name="argo_drive_rear_link_visual_0_lod" pos="0 0 0" quat="0.7071067811865476 0.7071067811865475 0 0" type="cylinder" size="0.05 0.02" group="5" contype="0" conaffinity="0" rgba="0.8 0.6 0.2 1.0" />
+        </body>
+      </body>
+      <geom name="argo_drive_rear_fixed_link_visual_0_lod" pos="0 -0.039999999999999994 0.0345" quat="1 0 0 0" type="box" size="0.08500000000000001 0.125 0.0385" group="5" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+    </body>
+    <geom name="rocker_arm_link_visual_0_lod" pos="0 0 0" quat="0.5000000000000001 0.5 0.4999999999999999 0.5" type="cylinder" size="0.015 0.01125" group="5" contype="0" conaffinity="0" rgba="0.3 0.3 0.3 1.0" />
+  </body>
+</mujocoinclude>

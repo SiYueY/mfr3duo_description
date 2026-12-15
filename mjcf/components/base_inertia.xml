@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <body name="base_inertia" pos="0 0 0" quat="1 0 0 0">
+    <inertial pos="0.006619 -0.002210 0.184355" mass="88.954183" fullinertia="3.245524271774 4.162370636125 5.841473351812 0.007060314402 -0.134604220439 -0.01077054763" />
+  </body>
+</mujocoinclude>
