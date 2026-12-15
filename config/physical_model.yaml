@@ -11,7 +11,6 @@ mass_accounting:
   configurations_kg:
     base: 176.758303
     vision_kit: 180.76203154608
-    franka_hand: 178.183503
   optional_sensor_mass_policy: additive_to_bare_digital_model
   base_inertia_policy: preserve_upstream_aggregate
   rocker_inertia_policy: preserve_upstream_tensor_simplified_visual_not_mass_envelope

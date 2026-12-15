@@ -11,7 +11,17 @@ is maintained independently against the same mechanical contract.
 | :--- | ---: | ---: | ---: |
 | Base | 74 | 73 | 176.758303 |
 | Vision Kit | 193 | 192 | 180.762032 |
-| Franka Hand | 82 | 81 | 178.183503 |
+
+The official franka_simulation 0.1.0 base USD has no hand or installed
+perception kit, while the reference USD contains the Robotiq and perception
+assemblies. The upstream franka_description 2.9.0 Xacro independently
+defaults to hand=true, ee_id=franka_hand; that configurable option is not
+a separate maintained release assembly here.
+The two published USD joint inventories match the respective 24 and 36
+non-fixed URDF joints. The Vision Kit authored USD mass (179.152 kg) differs
+from this package by approximately 1.610 kg because the nominal inertial
+policy here adds modeled sensor and attachment masses; it is not an exact
+USD dynamics reproduction.
 
 The figures are sums of modeled inertial masses, not measured system
 weights. The 225 kg prototype manual figure is not substituted for
@@ -60,8 +70,7 @@ of surface detail. Diffuse colors and material segmentation are
 retained; exact original shader and normal appearance are not guaranteed.
 
 Global native contact settings retain the pyramidal cone and impratio=1.
-Four Robotiq fingertip meshes and sixteen Franka Hand finger collision
-boxes use local solimp=".99 .995 .001 .5 2" and solmix="100".
+Four Robotiq fingertip meshes use local solimp=".99 .995 .001 .5 2" and solmix="100".
 These are numerical contact settings, not identified material stiffness.
 No adhesion, object weld or blanket collision disabling is used.
 
@@ -78,7 +87,7 @@ from the body frame.
 ## 6. Qualification envelope
 
 Known-pose, low-speed tests cover independent 80–240 g box/cylinder
-grasping with both gripper types and top-down 240–480 g shared loads.
+grasping with Robotiq and top-down 240–480 g shared loads.
 The centered 240 g shared-load fixture is a maintained regression.
 A horizontal eccentric 240 g fixture failed orientation and placement
 criteria and is not qualified. No arbitrary grasp, motion-planning

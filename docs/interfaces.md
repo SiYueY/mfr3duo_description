@@ -16,11 +16,10 @@ motion. Mimic followers are not independent commands.
 | franka_spine_vertical_joint | Motor force | N |
 | Fourteen FR3 joints | Position-servo target | rad |
 | Robotiq master joints | Position-servo target | rad |
-| Franka Hand master joints | Position-servo target | m |
 
 The variant actuator.xml files define the actual limits and gains.
-Do not treat all ctrl values as joint angles. The reference consumer
-applies gravity compensation, requires a 1 ms model and checks the
+Do not treat all ctrl values as joint angles. The internal qualification consumer
+applies bias compensation, requires a 1 ms model and checks the
 supported actuator layout. Custom scenes with additional DOFs must
 extend the reference keyframe or explicitly initialize those DOFs.
 
@@ -30,7 +29,7 @@ Native sensors expose joint position, velocity and actuator effort,
 flange/TCP pose and velocity, flange reaction wrench, and IMU values.
 The TCP sites are nominal research grasp references. Raw flange wrench
 includes gravity, inertia and reaction forces. External-arm effort in
-the example sums environment contact and applied body-wrench Jacobian
+the qualification helper sums environment contact and applied body-wrench Jacobian
 projections; direct generalized loads are separate. Neither estimate
 implements a libfranka observer.
 
@@ -49,7 +48,7 @@ frame IDs, ranges and noise are declared in config/sensors.yaml; output
 intrinsics scale with the actual image raster. These are synthetic
 measurement parameters, not calibration of a particular device.
 
-## 5. Runtime output
+## 5. Finite qualification output
 
 | File | Contract |
 | :--- | :--- |

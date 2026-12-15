@@ -16,8 +16,7 @@ p = argparse.ArgumentParser()
 p.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
 args, rest = p.parse_known_args()
 ROOT = args.package_root.resolve()
-sys.path.insert(0, str(ROOT / "examples"))
-from mjcf_runtime import Robot, run  # noqa: E402 - import the selected installed example
+from support.mjcf_runtime import Robot, run
 
 
 class SensorTest(unittest.TestCase):

@@ -6,7 +6,7 @@
 | :--- | :--- |
 | URDF/Xacro and RViz | Ubuntu 22.04 amd64, ROS 2 Humble |
 | Native model | MuJoCo 3.17.0 |
-| Reference consumer | Linux x86-64, Python 3.12.12, uv lockfile |
+| Internal qualification consumer | Linux x86-64, Python 3.12.12, uv lockfile |
 | CPU rendering | OSMesa, software OpenGL |
 
 Other platforms or engine versions are not claimed qualified. ROS
@@ -25,7 +25,7 @@ The tests do not qualify all robot tasks or hardware control.
 | Area | Boundary |
 | :--- | :--- |
 | Hardware | Mass, actuator, contact and sensor assumptions are nominal |
-| Gazebo Fortress | Basic motion and scoped ROS/MoveIt and Franka Hand tests passed; full application not qualified |
+| Gazebo Fortress | Historical basic motion and scoped ROS/MoveIt evidence; full application not qualified |
 | Robotiq in Fortress | Installed physics backend lacks qualified mechanical coupling |
 | CPU Gazebo perception | Software rendering performance is insufficient for full realtime perception |
 | Native Full Sensor | Low-rate diagnostic profile; no hard realtime guarantee |

@@ -2,7 +2,6 @@
 """Real-contact regression for the nominal low-speed model, not a hardware test."""
 
 import argparse
-import math
 import sys
 import tempfile
 import unittest
@@ -22,18 +21,16 @@ def simulate(root, tmp, variant, shape, mass, radius, friction):
     """
     M = root / "mjcf"
     (tmp / "mjcf").mkdir()
-    for directory in ("components", "variants", "meshes", "scenes"):
+    for directory in ("components", "variants", "scenes"):
         (tmp / "mjcf" / directory).symlink_to(M / directory, target_is_directory=True)
     (tmp / "meshes").symlink_to(root / "meshes", target_is_directory=True)
-    sys.path.insert(0, str(root / "examples"))
-    from mjcf_runtime import Robot
+    from support.mjcf_runtime import Robot
 
     a = m.MjModel.from_xml_path(str(M / f"scene_{variant}.xml"))
     r = Robot(a)
     r.target[r.spine] = 0.1
-    hand = variant == "franka_hand"
-    openq = 0.04 if hand else 0.0
-    closeq = 0.0 if hand else 0.64
+    openq = 0.0
+    closeq = 0.64
     r.target[r.grip] = openq
     for _ in range(1500):
         r.step()
@@ -42,9 +39,6 @@ def simulate(root, tmp, variant, shape, mass, radius, friction):
     d.qpos[:] = r.data.qpos
     m.mj_forward(a, d)
     Q = np.array([[0, 1, 0], [1, 0, 0], [0, 0, -1]], float)
-    if hand:
-        c = math.sqrt(0.5)
-        Q = Q @ np.array([[c, -c, 0], [c, c, 0], [0, 0, 1.0]])
     target = r.target.copy()
     for side in ("left", "right"):
         ids = np.array(
@@ -86,8 +80,8 @@ def simulate(root, tmp, variant, shape, mass, radius, friction):
         r.target[:] = init + (target - init) * min(1, (i + 1) / 4000)
         r.step()
     m.mj_forward(a, r.data)
-    depth = 0.1034 if hand else 0.155
-    half = 0.012 if hand else 0.021
+    depth = 0.155
+    half = 0.021
     p0 = {
         s: r.data.site(s + "_flange").xpos
         + r.data.site(s + "_flange").xmat.reshape(3, 3) @ np.array([0, 0, depth])
@@ -185,10 +179,7 @@ def simulate(root, tmp, variant, shape, mass, radius, friction):
                         continue
                     other = b2 if b1 == b else b1
                     n = m.mj_id2name(aa, m.mjtObj.mjOBJ_BODY, int(other))
-                    if n.startswith(side) and (
-                        "finger_tip_link" in n
-                        or n.endswith(("leftfinger", "rightfinger"))
-                    ):
+                    if n.startswith(side) and "finger_tip_link" in n:
                         hits[side].add(n)
                         f = np.zeros(6)
                         m.mj_contactForce(aa, dd, j, f)
@@ -258,8 +249,8 @@ def simulate(root, tmp, variant, shape, mass, radius, friction):
 
 
 class GraspRegression(unittest.TestCase):
-    def test_cylinder_grasp_both_tools(self):
-        for variant, radius in (("vision_kit", 0.018), ("franka_hand", 0.016)):
+    def test_cylinder_grasp_both_arms(self):
+        for variant, radius in (("vision_kit", 0.018),):
             with (
                 self.subTest(variant=variant),
                 tempfile.TemporaryDirectory() as directory,

@@ -16,7 +16,6 @@ ROOT = Path(__file__).resolve().parents[1]
 VARIANTS = {
     "base": (31, 30, 19, 0, 87, 0),
     "vision_kit": (43, 42, 21, 10, 115, 14),
-    "franka_hand": (35, 34, 21, 2, 97, 0),
 }
 
 
@@ -62,7 +61,7 @@ class NativeModelTest(unittest.TestCase):
             self.assertTrue(np.all(a.body_mass >= 0))
 
     def test_pad_contact_contract(self):
-        for variant, expected in (("base", 0), ("vision_kit", 4), ("franka_hand", 16)):
+        for variant, expected in (("base", 0), ("vision_kit", 4)):
             a = self.load(variant)
             self.assertEqual(a.opt.cone, mj.mjtCone.mjCONE_PYRAMIDAL)
             self.assertEqual(a.opt.impratio, 1.0)
@@ -118,8 +117,7 @@ class NativeModelTest(unittest.TestCase):
                     self.assertTrue((ROOT / "mjcf" / f).is_file(), f)
 
     def test_state_and_external_load(self):
-        sys.path.insert(0, str(ROOT / "examples"))
-        from mjcf_runtime import Robot
+        from support.mjcf_runtime import Robot
 
         a = self.load("vision_kit")
         r = Robot(a)

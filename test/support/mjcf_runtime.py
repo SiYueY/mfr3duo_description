@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone CPU reference consumer; not a hardware driver or realtime framework."""
+"""Finite CPU qualification consumer; not a public runtime or hardware driver."""
 
 import argparse
 import json
@@ -13,7 +13,7 @@ import mujoco as mj
 import numpy as np
 import yaml
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 class Robot:
@@ -57,7 +57,6 @@ class Robot:
         tools = [
             set(),
             {f"{side}_robotiq_85_left_knuckle_joint" for side in ("left", "right")},
-            {f"{side}_fr3v2_1_finger_joint1" for side in ("left", "right")},
         ]
         if not required <= set(self.names) or set(self.names) - required not in tools:
             raise ValueError(
@@ -68,12 +67,51 @@ class Robot:
             for side in ("left", "right")
             for i in range(1, 8)
         ]
-        self.grip = [
-            i for i, n in enumerate(self.names) if "knuckle" in n or "finger_joint" in n
-        ]
+        self.grip = [i for i, n in enumerate(self.names) if "knuckle" in n]
         self.spine = self.names.index("franka_spine_vertical_joint")
         self.wheel = [self.names.index(f"tmrv0_2_joint_{i}") for i in range(4)]
         self.target = self.data.qpos[self.qids].copy()
+        # The finite test controller uses torque motors and position servos with
+        # unit joint transmission. A matching joint name alone is insufficient.
+        for i in range(model.nu):
+            gain = model.actuator_gainprm[i, 0]
+            bias = model.actuator_biasprm[i, :3]
+            common = (
+                model.actuator_dyntype[i] == mj.mjtDyn.mjDYN_NONE
+                and model.actuator_gaintype[i] == mj.mjtGain.mjGAIN_FIXED
+                and np.array_equal(model.actuator_gear[i], [1, 0, 0, 0, 0, 0])
+            )
+            if i in self.arm or i in self.grip:
+                valid = (
+                    model.actuator_biastype[i] == mj.mjtBias.mjBIAS_AFFINE
+                    and np.isfinite(gain)
+                    and gain > 0
+                    and np.isfinite(bias).all()
+                    and np.isclose(bias[0], 0)
+                    and np.isclose(bias[1], -gain)
+                    and bias[2] <= 0
+                    and model.actuator_forcelimited[i]
+                )
+            else:
+                valid = (
+                    model.actuator_biastype[i] == mj.mjtBias.mjBIAS_NONE
+                    and np.isclose(gain, 1)
+                    and model.actuator_ctrllimited[i]
+                    and np.isfinite(model.actuator_ctrlrange[i]).all()
+                    and model.actuator_ctrlrange[i, 0]
+                    < 0
+                    < model.actuator_ctrlrange[i, 1]
+                )
+            if not common or not valid:
+                raise ValueError(f"unsupported actuator semantics: {self.names[i]}")
+        self.arm_gains = model.actuator_gainprm[self.arm, 0].copy()
+        self.position_indices = np.asarray([self.spine, *self.arm, *self.grip])
+        position_joints = self.jids[self.position_indices]
+        if not np.all(model.jnt_limited[position_joints]):
+            raise ValueError("qualification position joints must have finite limits")
+        self.position_ranges = model.jnt_range[position_joints].copy()
+        if not np.isfinite(self.position_ranges).all():
+            raise ValueError("qualification position joints must have finite limits")
         self.robot_bodies = set()
         for b in range(1, model.nbody):
             p = b
@@ -82,11 +120,42 @@ class Robot:
             if p:
                 self.robot_bodies.add(b)
         mj.mj_forward(model, self.data)
+        base = self.data.body("base_link")
+        self.wheel_geometry = []
+        for si, di in (self.wheel[:2], self.wheel[2:]):
+            offset = base.xmat.reshape(3, 3).T @ (
+                self.data.xanchor[self.jids[si]] - base.xpos
+            )
+            body = model.jnt_bodyid[self.jids[di]]
+            wheels = [
+                g
+                for g in range(model.ngeom)
+                if model.geom_bodyid[g] == body
+                and model.geom_type[g] == mj.mjtGeom.mjGEOM_CYLINDER
+                and model.geom_contype[g] != 0
+            ]
+            if len(wheels) != 1 or model.geom_size[wheels[0], 0] <= 0:
+                raise ValueError(f"missing unique collision wheel: {self.names[di]}")
+            self.wheel_geometry.append(
+                (si, di, *offset[:2], model.geom_size[wheels[0], 0])
+            )
 
     def step(self, velocity=(0.0, 0.0, 0.0)):
         a, d, t = self.model, self.data, self.target
-        for i in self.arm:
-            d.ctrl[i] = t[i] + d.qfrc_bias[self.vids[i]] / 80.0
+        v = np.asarray(velocity, dtype=float)
+        if v.shape != (3,) or not np.isfinite(v).all():
+            raise ValueError("base velocity must contain three finite values")
+        if t.shape != (a.nu,) or not np.isfinite(t).all():
+            raise ValueError(
+                "joint target must contain finite values for all actuators"
+            )
+        targets = t[self.position_indices]
+        if np.any(targets < self.position_ranges[:, 0] - 1e-9) or np.any(
+            targets > self.position_ranges[:, 1] + 1e-9
+        ):
+            raise ValueError("joint target outside model position range")
+        for i, gain in zip(self.arm, self.arm_gains):
+            d.ctrl[i] = t[i] + d.qfrc_bias[self.vids[i]] / gain
         i = self.spine
         d.ctrl[i] = np.clip(
             d.qfrc_bias[self.vids[i]]
@@ -95,21 +164,19 @@ class Robot:
                 -100,
                 100,
             ),
-            -600,
-            600,
+            *a.actuator_ctrlrange[i],
         )
         for i in self.grip:
             d.ctrl[i] = t[i]
-        for k, x, y in ((0, 0.3, -0.2), (2, -0.3, 0.2)):
-            vx, vy, w = velocity
+        for si, di, x, y, radius in self.wheel_geometry:
+            vx, vy, w = v
             xx, yy = vx - w * y, vy + w * x
-            si, di = self.wheel[k : k + 2]
             angle = (
                 math.atan2(yy, xx)
                 if abs(xx) + abs(yy) > 1e-9
                 else d.qpos[self.qids[si]]
             )
-            speed = math.hypot(xx, yy) / 0.05
+            speed = math.hypot(xx, yy) / radius
 
             def wrap(x):
                 return math.atan2(math.sin(x), math.cos(x))
@@ -118,14 +185,15 @@ class Robot:
             if abs(err) > math.pi / 2:
                 err = wrap(err + math.pi)
                 speed = -speed
-            d.ctrl[si] = np.clip(100 * err - 12 * d.qvel[self.vids[si]], -500, 500)
+            d.ctrl[si] = np.clip(
+                100 * err - 12 * d.qvel[self.vids[si]], *a.actuator_ctrlrange[si]
+            )
             ref = speed * max(0, math.cos(err))
             d.ctrl[di] = np.clip(
                 8 * (ref - d.qvel[self.vids[di]])
                 + a.dof_damping[self.vids[di]] * ref
                 + a.dof_frictionloss[self.vids[di]] * np.sign(ref),
-                -500,
-                500,
+                *a.actuator_ctrlrange[di],
             )
         mj.mj_step(a, d)
 
@@ -202,11 +270,12 @@ def run(
     if (
         not math.isfinite(seconds)
         or seconds < 0.001
+        or seconds > 60.0
         or not math.isclose(
             seconds * 1000, round(seconds * 1000), abs_tol=1e-7, rel_tol=0.0
         )
     ):
-        raise ValueError("duration must be a positive integral number of 1 ms steps")
+        raise ValueError("duration must be 0.001–60 s in integral 1 ms steps")
     if not math.isfinite(worker_timeout) or worker_timeout <= 0:
         raise ValueError("worker_timeout must be finite and positive")
     if not math.isclose(a.opt.timestep, 0.001, abs_tol=1e-12, rel_tol=0.0):
@@ -407,7 +476,7 @@ def run(
                 mj.mj_forward(a, d)
             stamp = float(d.time)
 
-            def log(k):
+            def log(k, tick=tick, stamp=stamp):
                 stamps[k].append([tick, stamp, time.perf_counter() - wall0])
 
             if ds:
@@ -542,9 +611,7 @@ def main():
     )
     p.add_argument("--seconds", type=float, default=5.0)
     p.add_argument("--output", type=Path, required=True)
-    p.add_argument(
-        "--variant", choices=["base", "vision_kit", "franka_hand"], default="vision_kit"
-    )
+    p.add_argument("--variant", choices=["base", "vision_kit"], default="vision_kit")
     p.add_argument("--unpaced", action="store_true")
     p.add_argument("--model", type=Path)
     args = p.parse_args()

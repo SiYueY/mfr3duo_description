@@ -15,7 +15,7 @@ from launch import LaunchDescription
 def setup(context):
     root = Path(get_package_share_directory("mfr3duo_description"))
     configuration = LaunchConfiguration("configuration").perform(context)
-    if configuration not in ("base", "vision_kit", "franka_hand"):
+    if configuration not in ("base", "vision_kit"):
         raise ValueError(f"Unsupported configuration: {configuration}")
     description = (root / "urdf" / f"mfr3duo_{configuration}.urdf").read_text()
     gui = LaunchConfiguration("gui")
@@ -23,25 +23,11 @@ def setup(context):
         "reference_state"
     ][configuration]
     zeros = {"zeros." + name: float(value) for name, value in state.items()}
-    return [
+    nodes = [
         Node(
             package="robot_state_publisher",
             executable="robot_state_publisher",
             parameters=[{"robot_description": description}],
-            output="screen",
-        ),
-        Node(
-            package="joint_state_publisher_gui",
-            executable="joint_state_publisher_gui",
-            condition=IfCondition(gui),
-            parameters=[zeros],
-            output="screen",
-        ),
-        Node(
-            package="joint_state_publisher",
-            executable="joint_state_publisher",
-            condition=UnlessCondition(gui),
-            parameters=[zeros],
             output="screen",
         ),
         Node(
@@ -52,6 +38,26 @@ def setup(context):
             output="screen",
         ),
     ]
+    if LaunchConfiguration("publish_joint_states").perform(context) == "true":
+        nodes.extend(
+            [
+                Node(
+                    package="joint_state_publisher_gui",
+                    executable="joint_state_publisher_gui",
+                    condition=IfCondition(gui),
+                    parameters=[zeros],
+                    output="screen",
+                ),
+                Node(
+                    package="joint_state_publisher",
+                    executable="joint_state_publisher",
+                    condition=UnlessCondition(gui),
+                    parameters=[zeros],
+                    output="screen",
+                ),
+            ]
+        )
+    return nodes
 
 
 def generate_launch_description():
@@ -60,13 +66,19 @@ def generate_launch_description():
             DeclareLaunchArgument(
                 "configuration",
                 default_value="vision_kit",
-                choices=["base", "vision_kit", "franka_hand"],
+                choices=["base", "vision_kit"],
             ),
             DeclareLaunchArgument(
                 "gui", default_value="true", choices=["true", "false"]
             ),
             DeclareLaunchArgument(
                 "rviz", default_value="true", choices=["true", "false"]
+            ),
+            DeclareLaunchArgument(
+                "publish_joint_states",
+                default_value="true",
+                choices=["true", "false"],
+                description="Publish local joint states; disable for an external source",
             ),
             OpaqueFunction(function=setup),
         ]

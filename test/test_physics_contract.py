@@ -12,7 +12,7 @@ import numpy as np
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-VARIANTS = ("base", "vision_kit", "franka_hand")
+VARIANTS = ("base", "vision_kit")
 
 
 def read(variant):

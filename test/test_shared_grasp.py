@@ -7,7 +7,6 @@ isolated. No changes to contact settings, no weld or pose injection during motio
 import argparse
 import json
 import math
-import sys
 import tempfile
 import xml.etree.ElementTree as E
 from pathlib import Path
@@ -19,7 +18,7 @@ import numpy as np
 def qualify(P, fixture):
     M = P / "mjcf"
     (fixture / "mjcf").mkdir()
-    for name in ("components", "variants", "meshes", "scenes"):
+    for name in ("components", "variants", "scenes"):
         (fixture / "mjcf" / name).symlink_to(M / name, target_is_directory=True)
     (fixture / "meshes").symlink_to(P / "meshes", target_is_directory=True)
     depth, half, close = 0.155, 0.025, 0.78
@@ -34,8 +33,7 @@ def qualify(P, fixture):
         "min_both_fraction": 0.99,
         "max_slip_m": 0.025,
     }
-    sys.path.insert(0, str(P / "examples"))
-    from mjcf_runtime import Robot
+    from support.mjcf_runtime import Robot
 
     a = m.MjModel.from_xml_path(str(M / "scene_vision_kit.xml"))
     r = Robot(a)

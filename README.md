@@ -1,7 +1,7 @@
 # MFR3Duo Description
 
 Portable robot description and simulation assets for the **Mobile FR3 Duo**.
-The package provides three configurations in ROS-compatible URDF/Xacro and
+The package provides two configurations in ROS-compatible URDF/Xacro and
 native MuJoCo MJCF. All geometry is included; no external robot description
 package or runtime conversion is required.
 
@@ -12,9 +12,10 @@ package or runtime conversion is required.
 
 | Configuration | Equipment |
 | :--- | :--- |
-| `base` | Mobile base, vertical spine, head and two FR3 v2.1 arms |
-| `vision_kit` | Base, two Robotiq 2F-85 grippers, RGB-D and stereo cameras, LiDAR and IMU |
-| `franka_hand` | Base and two Franka Hand grippers |
+| `base` | Mobile FR3 Duo: mobile base, vertical spine, head and two FR3 v2.1 arms |
+| `vision_kit` | Mobile FR3 Duo reference setup: Base, two Robotiq 2F-85 grippers, RGB-D and stereo cameras, LiDAR and IMU |
+
+The two configurations follow the official [Robot Models & Simulation](https://franka.de/models-and-simulation) release assemblies (not every optional end-effector in the upstream Xacro).
 
 Each configuration has a static URDF, a standalone MJCF robot and a floor
 scene. Use the named reference pose before simulating the arms.
@@ -40,10 +41,10 @@ From the source checkout, with [uv](https://docs.astral.sh/uv/) installed:
 ```bash
 sudo apt-get install libosmesa6 libgl1
 uv sync --locked
-MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1 uv run --locked python examples/mjcf_runtime.py --profile learning --seconds 6 --output /tmp/mfr3duo-demo
+uv run --locked python -m mujoco.viewer --mjcf=mjcf/scene_vision_kit.xml
 ```
 
-MuJoCo does not require ROS. The Python environment is managed by uv;
+The native viewer requires a graphical display; use the named reference keyframe before stepping. It is not a gravity-compensated teleoperation tool. MuJoCo does not require ROS. The Python environment is managed by uv;
 ROS tools continue to use their system Python.
 
 ## Documentation

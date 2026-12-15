@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<mujocoinclude>
-  <body name="left_fr3v2_1_link7" pos="0.088 0 0" quat="0.7071067811865474 0.7071067811865477 0 0">
-    <include file="components/shared/left_fr3v2_1_link7_mechanics.xml" />
-    <include file="components/left_fr3v2_1_link8_franka_hand.xml" />
-    <include file="components/shared/left_fr3v2_1_link7_visual_lod.xml" />
-  </body>
-</mujocoinclude>

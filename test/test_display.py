@@ -22,7 +22,7 @@ def stop(process):
             process.wait(timeout=5)
 
 
-def run_variant(variant, env):
+def run_variant(variant, env, publish_joint_states=True):
     with tempfile.TemporaryFile(mode="w+") as log:
         process = subprocess.Popen(
             [
@@ -35,6 +35,7 @@ def run_variant(variant, env):
                 f"configuration:={variant}",
                 "gui:=false",
                 "rviz:=true",
+                f"publish_joint_states:={str(publish_joint_states).lower()}",
             ],
             env=env,
             stdout=log,
@@ -56,11 +57,10 @@ def run_variant(variant, env):
                 names = set(nodes.stdout.splitlines())
                 log.seek(0)
                 output = log.read()
-                if {
-                    "/robot_state_publisher",
-                    "/joint_state_publisher",
-                    "/rviz",
-                } <= names and "OpenGl version" in output:
+                expected = {"/robot_state_publisher", "/rviz"}
+                if publish_joint_states:
+                    expected.add("/joint_state_publisher")
+                if expected <= names and "OpenGl version" in output:
                     time.sleep(2)
                     log.seek(0)
                     output = log.read()
@@ -71,12 +71,19 @@ def run_variant(variant, env):
                         "process has died",
                         "[ERROR]",
                     )
+                    if not publish_joint_states and (
+                        "/joint_state_publisher" in names
+                        or "/joint_state_publisher_gui" in names
+                        or "joint_state_publisher]: process started" in output
+                        or "joint_state_publisher_gui]: process started" in output
+                    ):
+                        raise RuntimeError("unexpected local joint-state publisher")
                     if any(marker in output for marker in failures):
                         raise RuntimeError("RViz or launch reported an error")
                     if process.poll() is not None:
                         raise RuntimeError("display launch terminated")
                     print(
-                        f"PASS: {variant} installed display, ROS nodes and RViz OpenGL startup",
+                        f"PASS: {variant} installed display (local states={publish_joint_states}) and RViz OpenGL startup",
                         flush=True,
                     )
                     return
@@ -103,8 +110,9 @@ def main():
         LIBGL_ALWAYS_SOFTWARE="1",
         QT_X11_NO_MITSHM="1",
     )
-    for variant in ("base", "vision_kit", "franka_hand"):
+    for variant in ("base", "vision_kit"):
         run_variant(variant, env)
+    run_variant("vision_kit", env, publish_joint_states=False)
 
 
 if __name__ == "__main__":

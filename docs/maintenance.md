@@ -65,11 +65,13 @@ notices when updating source assets.
 
 ## 4. Test gates
 
+Qualification support is not an application API. The former examples/ consumer lives in test/support; do not import it as a downstream runtime. A future user-facing tool/ directory is reserved for independently designed tools, not test fixtures.
+
 | Gate | Scope |
 | :--- | :--- |
 | ROS description and physics contract | Static generation, model structure, limits and inertia |
-| Native model and equivalence | Three variants, 300 poses, 34,900 frame comparisons; direct axis, range, mimic, reference state, collision geometry and visual-source checks |
-| Native motion | 21 physical cases |
+| Native model and equivalence | Two variants, 200 poses, 26,700 frame comparisons; direct axis, range, mimic, reference state, collision geometry and visual-source checks |
+| Native motion | 14 physical cases |
 | Grasp and shared grasp | Known-pose free-body fixtures |
 | Runtime and sensors | Input validation, fault injection, CPU sensor outputs |
 | Provenance | Original and derived hashes, retained license text |
@@ -91,5 +93,5 @@ colcon test-result --verbose to inspect the actual result.
 
 CI runs ROS and native jobs on push and pull request; the ROS job checks
 RViz startup in an isolated virtual display after installation. Source tools
-and tests are not installed; use --package-root to validate a relocated
+and tests (including test/support/mjcf_runtime.py) are not installed; use --package-root to validate a relocated
 installed resource tree. Do not commit research logs or local environments.

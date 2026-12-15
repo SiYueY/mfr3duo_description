@@ -5,7 +5,7 @@
 | Consumer | Qualified baseline |
 | :--- | :--- |
 | ROS 2 | Humble on Ubuntu 22.04 (amd64) |
-| MuJoCo | 3.17.0 on Linux x86-64; CPython 3.12.12 for the example |
+| MuJoCo | 3.17.0 on Linux x86-64; CPython 3.12.12 for qualification tools |
 | Headless rendering | Mesa OSMesa software OpenGL |
 
 The two consumers are independent. Neither needs the other installed.
@@ -26,9 +26,12 @@ source install/setup.bash
 ros2 launch mfr3duo_description display.launch.py configuration:=vision_kit
 ```
 
-The launch arguments are `configuration` (base, vision_kit or franka_hand),
+The launch arguments are `configuration` (base or vision_kit),
 `gui` (joint-state GUI), and `rviz` (viewer). The last two accept true or false.
 Set both false for description and TF publication without a display.
+For a robot or simulator that already publishes /joint_states, use
+`publish_joint_states:=false` to disable both local joint-state publishers.
+The robot state publisher then consumes external states without a competing publisher.
 
 Use `ros2 pkg prefix --share mfr3duo_description` to locate installed assets.
 Resolve URDF package URIs against that share directory. The Xacro entry
@@ -40,7 +43,6 @@ point is `urdf/mfr3duo.urdf.xacro` with the same configuration argument.
 | :--- | :--- | :--- |
 | Base | `urdf/mfr3duo_base.urdf` | `mjcf/mfr3duo_base.xml` / `mjcf/scene_base.xml` |
 | Vision Kit | `urdf/mfr3duo_vision_kit.urdf` | `mjcf/mfr3duo_vision_kit.xml` / `mjcf/scene_vision_kit.xml` |
-| Franka Hand | `urdf/mfr3duo_franka_hand.urdf` | `mjcf/mfr3duo_franka_hand.xml` / `mjcf/scene_franka_hand.xml` |
 
 Preserve the relative directory layout when copying assets. Native XML
 includes and mesh paths are relative; no Xacro or URDF conversion is needed.
@@ -53,10 +55,14 @@ Run the following from a source checkout (or a writable copy of the installed sh
 ```bash
 sudo apt-get install libosmesa6 libgl1
 uv sync --locked
-MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1 uv run --locked python examples/mjcf_runtime.py --variant vision_kit --profile learning --seconds 6 --output /tmp/mfr3duo-demo
+uv run --locked python -m mujoco.viewer --mjcf=mjcf/scene_vision_kit.xml
 ```
 
 uv installs the pinned interpreter if needed and manages `.venv`.
+Interactive rendering requires a working graphical display. Headless OSMesa
+is used for qualification, not the interactive viewer. Pause the native
+viewer and load the reference keyframe in its Simulation panel before
+stepping; the generic viewer is not a compensated controller.
 The project is not a Python distribution; uv installs dependencies only.
 Do not install these packages into the ROS system interpreter. If an existing
 UV_DEFAULT_INDEX environment variable overrides the project index, use
@@ -78,7 +84,7 @@ mujoco.mj_forward(model, data)
 This initializes the model, not a complete gravity-compensated controller.
 See the [interface reference](interfaces.md) before setting controls.
 
-## 5. Reference consumer profiles
+## 5. Headless sensor qualification profiles
 
 | Profile | Image streams | Image rate (Hz) | Resolution scale | LiDAR (Hz) | IMU (Hz) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -90,8 +96,15 @@ See the [interface reference](interfaces.md) before setting controls.
 
 All profiles sample state at 100 Hz. Image rates are nominal simulation
 sampling targets, not hardware specifications. Only Vision Kit supports
-sensor profiles; Base and Franka Hand support Physics. Full Sensor is
+sensor profiles; Base supports Physics. Full Sensor is
 a low-rate diagnostic mode, not a hard real-time guarantee.
+
+The following source-checkout-only diagnostic (0.001–60 s per run) is
+finite qualification code, not a distributed runtime or a teleoperation tool:
+
+```bash
+MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1 uv run --locked python test/support/mjcf_runtime.py --variant vision_kit --profile learning --seconds 6 --output /tmp/mfr3duo-demo
+```
 
 Output files: `latest.npz` (latest modality values),
 `timestamps.json` (capture and delivery records), and `result.json`

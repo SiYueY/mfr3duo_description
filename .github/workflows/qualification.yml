@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-22.04
     container: ros:humble-ros-base-jammy
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Install ROS dependencies
         run: |
           apt-get update
@@ -28,7 +28,7 @@ jobs:
           colcon test-result --verbose
           source install/setup.bash
           root="$(ros2 pkg prefix --share mfr3duo_description)"
-          for v in base vision_kit franka_hand; do check_urdf "$root/urdf/mfr3duo_$v.urdf"; done
+          for v in base vision_kit; do check_urdf "$root/urdf/mfr3duo_$v.urdf"; done
           python3 scripts/verify_assets.py --package-root "$root"
           python3 test/test_display.py --package-root "$root"
   native:
@@ -40,8 +40,8 @@ jobs:
       OPENBLAS_NUM_THREADS: "1"
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           version: "0.12.24"
       - name: Install CPU renderer and Python dependencies
@@ -63,7 +63,7 @@ jobs:
       - name: Standalone native relocation
         run: |
           root="$(mktemp -d)"
-          cp -a meshes mjcf urdf config examples ASSET_MANIFEST.json LICENSE NOTICE "$root/"
+          cp -a meshes mjcf urdf config ASSET_MANIFEST.json LICENSE NOTICE "$root/"
           uv run --locked python scripts/verify_assets.py --package-root "$root"
           uv run --locked python test/test_mjcf.py --package-root "$root"
           uv run --locked python test/test_equivalence.py --package-root "$root"

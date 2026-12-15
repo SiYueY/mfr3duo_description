@@ -217,7 +217,7 @@ def main(R):
         "reference_state"
     ]
     out = []
-    for v in ("base", "vision_kit", "franka_hand"):
+    for v in ("base", "vision_kit"):
         root = E.parse(R / "urdf" / f"mfr3duo_{v}.urdf").getroot()
         a = m.MjModel.from_xml_path(str(R / "mjcf" / f"scene_{v}.xml"))
         verify_joint_contract(a, root, v, reference_states[v])

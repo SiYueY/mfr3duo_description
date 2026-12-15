@@ -10,7 +10,7 @@ the [developer guide](docs/maintenance.md) before opening a pull request.
   and physical tests.
 - For new or modified assets, record upstream commit, path, license and
   hashes; preserve required attribution in NOTICE.
-- Keep runtime examples portable. Use uv for native Python dependencies
+- Keep model qualification helpers portable. Use uv for native Python dependencies
   and the ROS distribution interpreter for ROS tools.
 - Include reproduction steps, test results and any changed limitations.
 

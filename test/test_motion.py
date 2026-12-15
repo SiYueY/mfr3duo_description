@@ -19,7 +19,7 @@ import yaml
 p = argparse.ArgumentParser()
 p.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
 R = p.parse_args().package_root.resolve()
-variants = ("base", "vision_kit", "franka_hand")
+variants = ("base", "vision_kit")
 refs = yaml.safe_load((R / "config/reference_state.yaml").read_text())[
     "reference_state"
 ]
@@ -43,7 +43,7 @@ def engine(v, cap=600, filtered=True):
         for i in range(a.nu)
     ]
     arm = [i for i, n in enumerate(names) if "fr3v2_1_joint" in n]
-    grip = [i for i, n in enumerate(names) if "knuckle" in n or "finger_joint" in n]
+    grip = [i for i, n in enumerate(names) if "knuckle" in n]
     wheel = [A("tmrv0_2_joint_" + str(i)) for i in range(4)]
     si = A("franka_spine_vertical_joint")
     spq = qids[si]
@@ -248,11 +248,7 @@ for v in variants:
             ]
         )
         if grip:
-            t[grip] = (
-                (0.2 + 0.15 * math.sin(2 * math.pi * s / 3))
-                if v == "vision_kit"
-                else (0.02 + 0.01 * math.sin(2 * math.pi * s / 3))
-            )
+            t[grip] = 0.2 + 0.15 * math.sin(2 * math.pi * s / 3)
         e["step"](d, t)
         q = d.qpos[qids[arm]]
         mins = np.minimum(mins, q)

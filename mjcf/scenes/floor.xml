@@ -1,7 +1,26 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <mujocoinclude>
+  <!-- Presentation only: the original floor geometry and contact contract are retained. -->
+  <visual>
+    <headlight diffuse="0.60 0.60 0.60" ambient="0.30 0.30 0.30" specular="0 0 0" />
+    <rgba haze="0.45 0.56 0.67 1" />
+    <global azimuth="135" elevation="-20" />
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.40 0.58 0.76" rgb2="0.70 0.77 0.84"
+      width="512" height="3072" />
+    <texture name="scene_ground" type="2d" builtin="checker" mark="edge"
+      rgb1="0.32 0.41 0.50" rgb2="0.25 0.33 0.41" markrgb="0.64 0.71 0.78"
+      width="300" height="300" />
+    <material name="scene_ground" texture="scene_ground" texuniform="true"
+      texrepeat="2 2" reflectance="0.05" />
+  </asset>
+
   <worldbody>
-    <geom name="floor" type="plane" size="8 8 .1" rgba=".25 .28 .31 1" friction="1 .005 .0001" condim="4" group="0" />
-    <light pos="0 0 4" dir="0 0 -1" diffuse=".8 .8 .8" castshadow="false" />
+    <geom name="floor" type="plane" size="8 8 .1" material="scene_ground"
+      friction="1 .005 .0001" condim="4" group="0" />
+    <light name="scene_key" pos="0 0 4" dir="0.25 0.35 -1"
+      directional="true" diffuse="0.65 0.65 0.65" castshadow="false" />
   </worldbody>
 </mujocoinclude>

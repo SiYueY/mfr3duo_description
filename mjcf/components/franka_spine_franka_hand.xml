@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<mujocoinclude>
-  <body name="franka_spine" pos="0.138289 0.0 0.35" quat="1 0 0 0">
-    <include file="components/shared/franka_spine_mechanics.xml" />
-    <include file="components/franka_spine_mounting_point_franka_hand.xml" />
-    <include file="components/shared/franka_spine_visual_lod.xml" />
-  </body>
-</mujocoinclude>

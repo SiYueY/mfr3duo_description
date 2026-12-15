@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the three static URDFs from the single canonical Xacro entry."""
+"""Generate the two static URDFs from the single canonical Xacro entry."""
 
 import argparse
 import os
@@ -8,7 +8,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-CONFIGURATIONS = ("base", "vision_kit", "franka_hand")
+CONFIGURATIONS = ("base", "vision_kit")
 HEADER = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Generated from mfr3duo.urdf.xacro; do not edit. -->\n'
 
 

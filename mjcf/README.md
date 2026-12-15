@@ -9,7 +9,6 @@ for MuJoCo 3.17.0. No runtime URDF conversion or ROS dependency is needed.
 | :--- | :--- | :--- |
 | Base | mfr3duo_base.xml | scene_base.xml |
 | Vision Kit | mfr3duo_vision_kit.xml | scene_vision_kit.xml |
-| Franka Hand | mfr3duo_franka_hand.xml | scene_franka_hand.xml |
 
 Shared component trees are in components/; variant assembly, actuation,
 equality, contact and sensor definitions are in variants/. All original
@@ -38,16 +37,16 @@ see the [interface reference](../docs/interfaces.md).
 Select group 2 or 5 for images, not both. Neither participates in
 physical contact. LOD is not suitable for precision visual metrology.
 
-## Reference consumer
+## Native viewer
 
 From the package root:
 
 ```bash
 uv sync --locked
-MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1 uv run --locked python examples/mjcf_runtime.py --profile learning --seconds 6 --output /tmp/mfr3duo-demo
+uv run --locked python -m mujoco.viewer --mjcf=mjcf/scene_vision_kit.xml
 ```
 
-See the [user guide](../docs/user-guide.md) for profiles and outputs,
+The viewer is not a controller. For source-only headless sensor diagnostics, see the [user guide](../docs/user-guide.md) for profiles and outputs,
 the [model reference](../docs/model-reference.md) for contact and
 qualification assumptions, and the [developer guide](../docs/maintenance.md)
 for tests and resource maintenance.

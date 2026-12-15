@@ -22,8 +22,7 @@ parser.add_argument(
 )
 args, rest = parser.parse_known_args()
 ROOT = args.package_root.resolve()
-sys.path.insert(0, str(ROOT / "examples"))
-from mjcf_runtime import Robot, run  # noqa: E402 - import the selected installed example
+from support.mjcf_runtime import Robot, run
 
 
 class RuntimeTest(unittest.TestCase):
@@ -41,10 +40,9 @@ class RuntimeTest(unittest.TestCase):
 
     def test_variant_profile_mismatch(self):
         with tempfile.TemporaryDirectory() as tmp:
-            for v in ("base", "franka_hand"):
-                r = self.robot(v)
-                with self.assertRaisesRegex(ValueError, "incompatible"):
-                    run(r, self.profiles["full_sensor"], self.sensors, 0.01, tmp)
+            r = self.robot("base")
+            with self.assertRaisesRegex(ValueError, "incompatible"):
+                run(r, self.profiles["full_sensor"], self.sensors, 0.01, tmp)
 
     def test_invalid_timestep_and_duration(self):
         a = mj.MjModel.from_xml_path(str(ROOT / "mjcf/scene_base.xml"))
@@ -53,9 +51,32 @@ class RuntimeTest(unittest.TestCase):
             Robot(a)
         r = self.robot("base")
         with tempfile.TemporaryDirectory() as tmp:
-            for seconds in (float("nan"), float("inf"), 0, -1, 0.0005, 0.0015):
+            for seconds in (float("nan"), float("inf"), 0, -1, 0.0005, 0.0015, 60.001):
                 with self.assertRaises(ValueError):
                     run(r, self.profiles["physics"], self.sensors, seconds, tmp)
+
+    def test_actuator_semantics_and_targets(self):
+        r = self.robot("base")
+        model = r.model
+        i = r.arm[0]
+        model.actuator_biastype[i] = mj.mjtBias.mjBIAS_NONE
+        with self.assertRaisesRegex(ValueError, "actuator semantics"):
+            Robot(model)
+        r = self.robot("base")
+        i = r.arm[0]
+        r.model.actuator_gainprm[i, 0] = 100
+        r.model.actuator_biasprm[i, 1] = -100
+        r = Robot(r.model)
+        self.assertEqual(r.arm_gains[0], 100)
+        target = r.target.copy()
+        for invalid in (float("nan"), float("inf"), 100.0):
+            r.target[i] = invalid
+            with self.assertRaises(ValueError):
+                r.step()
+        r.target[:] = target
+        with self.assertRaisesRegex(ValueError, "base velocity"):
+            r.step((0, float("nan"), 0))
+        r.step()
 
     def test_telemetry(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -78,7 +99,8 @@ class RuntimeTest(unittest.TestCase):
         with (
             tempfile.TemporaryDirectory() as tmp,
             patch(
-                "mjcf_runtime.mj.Renderer", side_effect=RuntimeError("injected failure")
+                "support.mjcf_runtime.mj.Renderer",
+                side_effect=RuntimeError("injected failure"),
             ),
         ):
             with self.assertRaisesRegex(RuntimeError, "injected failure"):
@@ -103,7 +125,7 @@ class RuntimeTest(unittest.TestCase):
 
         with (
             tempfile.TemporaryDirectory() as tmp,
-            patch("mjcf_runtime.mj.Renderer", side_effect=blocked),
+            patch("support.mjcf_runtime.mj.Renderer", side_effect=blocked),
         ):
             r = self.robot()
             start = time.monotonic()
@@ -161,7 +183,7 @@ class RuntimeTest(unittest.TestCase):
         profile["camera_devices"] = ["left_wrist"]
         with (
             tempfile.TemporaryDirectory() as tmp,
-            patch("mjcf_runtime.mj.Renderer", BlockedRenderer),
+            patch("support.mjcf_runtime.mj.Renderer", BlockedRenderer),
         ):
             try:
                 with self.assertRaisesRegex(RuntimeError, "shutdown timed out"):

@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<mujocoinclude>
-  <body name="left_fr3v2_1_link8" pos="0 0 0.107" quat="1 0 0 0">
-    <include file="components/left_fr3v2_1_hand.xml" />
-    <site name="left_flange" size=".004" rgba="0 0 0 0" group="4" />
-    <site name="left_tcp" pos="0 0 .1034" size=".003" rgba="0 0 0 0" group="4" />
-  </body>
-</mujocoinclude>

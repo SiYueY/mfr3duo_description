@@ -3,7 +3,7 @@ project(mfr3duo_description)
 
 find_package(ament_cmake REQUIRED)
 
-install(DIRECTORY urdf meshes config launch rviz mjcf examples
+install(DIRECTORY urdf meshes config launch rviz mjcf
   DESTINATION share/${PROJECT_NAME}
   PATTERN "__pycache__" EXCLUDE
   PATTERN "*.pyc" EXCLUDE)

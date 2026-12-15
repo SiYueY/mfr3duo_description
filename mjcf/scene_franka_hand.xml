@@ -1,5 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<mujoco model="mfr3duo_franka_hand_scene">
-  <include file="mfr3duo_franka_hand.xml" />
-  <include file="scenes/floor.xml" />
-</mujoco>

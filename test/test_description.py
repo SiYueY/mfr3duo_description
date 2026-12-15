@@ -18,7 +18,6 @@ ROOT = Path(__file__).resolve().parents[1]
 VARIANTS = {
     "base": (74, 73, 24, 0, 26, 29, 35),
     "vision_kit": (193, 192, 36, 10, 54, 61, 67),
-    "franka_hand": (82, 81, 28, 2, 29, 47, 41),
 }
 PREFIX = "package://mfr3duo_description/"
 
@@ -107,7 +106,7 @@ class DescriptionTest(unittest.TestCase):
                 if p.is_file() and p.suffix in (".dae", ".stl")
             },
         )
-        self.assertEqual(len(used), 57)
+        self.assertEqual(len(used), 54)
 
     def test_sensor_profile(self):
         profile = yaml.safe_load((ROOT / "config/sensors.yaml").read_text())
@@ -183,10 +182,13 @@ class DescriptionTest(unittest.TestCase):
             self.assertEqual(
                 semantic(ET.fromstring(default.stdout)), semantic(parsed("vision_kit"))
             )
-            invalid = subprocess.run(
-                cmd + ["configuration:=invalid"], env=env, capture_output=True
-            )
-            self.assertNotEqual(invalid.returncode, 0)
+            for invalid_configuration in ("invalid", "franka_hand"):
+                invalid = subprocess.run(
+                    cmd + [f"configuration:={invalid_configuration}"],
+                    env=env,
+                    capture_output=True,
+                )
+                self.assertNotEqual(invalid.returncode, 0)
 
 
 if __name__ == "__main__":
