@@ -1,0 +1,18 @@
+{
+  "authority": "PARAMETER_AUTHORITY.csv",
+  "baseline_inventory": "../../pc-20261216/PARAMETERS.csv",
+  "changed_exact_fields": "PARAMETER_CHANGES.json",
+  "selected_sensor_configuration": "sensors_selected.yaml",
+  "operating_rate": "OPERATING_RATE_DECISION.json",
+  "results": "REVIEW_RESULT.json",
+  "scope_rules": {
+    "COMPILED_SELECTED_MODEL": "exact compiled model value before control-mode changes; per-object keys are authoritative for nominal model",
+    "SV_EFFECTIVE_SENSOR_CONFIG": "effective VGA output and filters, separate from compiled camera metadata",
+    "LEGACY_PROFILE": "not active in SV; preserved historical formal repo profiles",
+    "REFERENCE_METADATA": "historical/manual values not overrides",
+    "SELECTED_FAMILY_OR_CONTRACT": "family controls or semantic requirements; per-object fields bind them",
+    "SELECTED_RUNTIME_CONSTANT": "explicit project-controller constants",
+    "RUNTIME_OPERATING_BOUNDARY": "measured host/backend rate, not manufacturer requirement"
+  },
+  "global_ruling": "HOLD_FULL_RATE_REALTIME_UNLESS_BOUNDARY_ACCEPTED"
+}

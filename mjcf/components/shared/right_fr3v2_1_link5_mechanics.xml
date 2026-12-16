@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mujocoinclude>
   <inertial pos="0.000039 0.011821 -0.054936" mass="2.190783" fullinertia="0.031874 0.029674 0.004751 0.000134 -0.000265 -0.004734" />
-  <joint name="right_fr3v2_1_joint5" type="hinge" axis="0 0 1" damping="0.003" frictionloss="0.2" limited="true" range="-2.87630335 2.87630335" actuatorfrcrange="-12 12" />
+  <joint name="right_fr3v2_1_joint5" type="hinge" axis="0 0 1" armature="0.1" damping="0.003" frictionloss="0.2" limited="true" range="-2.87630335 2.87630335" actuatorfrcrange="-12 12" />
   <geom name="right_fr3v2_1_link5_visual_0_0" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link5_visual_0" group="2" contype="0" conaffinity="0" rgba="0.97093 1 0.998062 1" />
   <geom name="right_fr3v2_1_link5_visual_0_1" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link5_visual_1" group="2" contype="0" conaffinity="0" rgba="0.667369 0.678494 0.681913 1" />
   <geom name="right_fr3v2_1_link5_visual_0_2" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="fr3_link5_visual_2" group="2" contype="0" conaffinity="0" rgba="0.966878 0.989899 0.967645 1" />

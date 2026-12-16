@@ -43,7 +43,7 @@ From the package root:
 
 ```bash
 uv sync --locked
-uv run --locked python -m mujoco.viewer --mjcf=mjcf/scene_vision_kit.xml
+uv run --locked python scripts/view_model.py --variant vision_kit
 ```
 
 The viewer is not a controller. For source-only headless sensor diagnostics, see the [user guide](../docs/user-guide.md) for profiles and outputs,

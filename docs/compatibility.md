@@ -28,7 +28,8 @@ The tests do not qualify all robot tasks or hardware control.
 | Gazebo Fortress | Historical basic motion and scoped ROS/MoveIt evidence; full application not qualified |
 | Robotiq in Fortress | Installed physics backend lacks qualified mechanical coupling |
 | CPU Gazebo perception | Software rendering performance is insufficient for full realtime perception |
-| Native Full Sensor | Low-rate diagnostic profile; no hard realtime guarantee |
+| Native Full Sensor | Legacy low-rate diagnostic profile; no hard realtime guarantee |
+| SV full VGA observation | 20/30 Hz lossless non-realtime intent; measured operating boundary OSMesa 0.5 Hz / EGL 1 Hz, not a guaranteed deadline |
 | Native camera timeout | Blocked native OpenGL calls cannot safely be killed by Python; terminate consumer process before reuse |
 
 The package does not ship hardware drivers, production controllers,

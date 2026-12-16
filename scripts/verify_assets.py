@@ -4,12 +4,14 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 
-def verify(root):
+def verify(root, document=None):
     root = root.resolve()
-    document = json.loads((root / "ASSET_MANIFEST.json").read_text())
+    if document is None:
+        document = json.loads((root / "ASSET_MANIFEST.json").read_text())
     if document["schema_version"] != 2:
         raise ValueError("unsupported asset manifest schema")
     entries = document["files"]
@@ -31,6 +33,15 @@ def verify(root):
         return hashlib.sha256(local(name).read_bytes()).hexdigest()
 
     checked_notices = set()
+    project_commits = {}
+
+    def hex_identity(value, size):
+        return (
+            isinstance(value, str)
+            and re.fullmatch(rf"[0-9a-f]{{{size}}}", value)
+            and int(value, 16) != 0
+        )
+
     for name, entry in entries.items():
         if digest(name) != entry["sha256"]:
             raise ValueError(f"hash mismatch: {name}")
@@ -49,12 +60,32 @@ def verify(root):
             if hashlib.sha256(content).hexdigest() != key[1]:
                 raise ValueError(f"license text mismatch: {original}")
             checked_notices.add(key)
-        if len(entry["commit"]) != 40 or not entry["upstream_path"]:
-            raise ValueError(f"missing upstream identity: {name}")
+        if not hex_identity(entry["commit"], 40) or not entry["upstream_path"]:
+            raise ValueError(f"invalid upstream identity: {name}")
+        for field in ("sha256", "upstream_sha256", "upstream_license_sha256"):
+            if not hex_identity(entry[field], 64):
+                raise ValueError(f"invalid {field}: {name}")
+        project = entry["upstream_project"]
+        if project_commits.setdefault(project, entry["commit"]) != entry["commit"]:
+            raise ValueError(f"inconsistent upstream commit: {project}")
+        if type(entry["modified"]) is not bool or (
+            not entry["modified"] and entry["sha256"] != entry["upstream_sha256"]
+        ):
+            raise ValueError(f"invalid modification attribution: {name}")
         if "derived_from" in entry:
             src = entries[entry["derived_from"]]
             if any(
-                entry[k] != src[k] for k in ("license", "commit", "upstream_sha256")
+                entry[k] != src[k]
+                for k in (
+                    "license",
+                    "license_file",
+                    "commit",
+                    "upstream_project",
+                    "upstream_path",
+                    "upstream_sha256",
+                    "upstream_license_path",
+                    "upstream_license_sha256",
+                )
             ):
                 raise ValueError(f"derived attribution mismatch: {name}")
     manifest = document["mesh_derivation"]["source_meshes"]

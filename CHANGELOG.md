@@ -24,4 +24,9 @@
   Model interfaces and numerical parameters are unchanged; internal paths,
   macros and mesh IDs are not backward-compatible.
 
+- Apply frozen SV nominal FR3 armature/servo parameters and Robotiq passive
+  dynamics; preserve URDF hardware reference parameters and model geometry.
+- Reference-initialized native viewer launcher, separate VGA effective sensor
+  configuration, complete numerical authority and strengthened negative gates.
+
 This is not a hardware-certified model. See docs/compatibility.md.

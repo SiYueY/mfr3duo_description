@@ -6,20 +6,20 @@
     <motor name="tmrv0_2_joint_2_motor" joint="tmrv0_2_joint_2" ctrlrange="-500 500" ctrllimited="true" />
     <motor name="tmrv0_2_joint_3_motor" joint="tmrv0_2_joint_3" ctrlrange="-500 500" ctrllimited="true" />
     <motor name="franka_spine_vertical_joint_motor" joint="franka_spine_vertical_joint" ctrlrange="-600 600" ctrllimited="true" />
-    <position name="left_fr3v2_1_joint1_motor" joint="left_fr3v2_1_joint1" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="left_fr3v2_1_joint2_motor" joint="left_fr3v2_1_joint2" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="left_fr3v2_1_joint3_motor" joint="left_fr3v2_1_joint3" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="left_fr3v2_1_joint4_motor" joint="left_fr3v2_1_joint4" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="left_fr3v2_1_joint5_motor" joint="left_fr3v2_1_joint5" kp="80" kv="10" forcelimited="true" forcerange="-12 12" />
-    <position name="left_fr3v2_1_joint6_motor" joint="left_fr3v2_1_joint6" kp="80" kv="10" forcelimited="true" forcerange="-12 12" />
-    <position name="left_fr3v2_1_joint7_motor" joint="left_fr3v2_1_joint7" kp="80" kv="10" forcelimited="true" forcerange="-12 12" />
-    <position name="right_fr3v2_1_joint1_motor" joint="right_fr3v2_1_joint1" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="right_fr3v2_1_joint2_motor" joint="right_fr3v2_1_joint2" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="right_fr3v2_1_joint3_motor" joint="right_fr3v2_1_joint3" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="right_fr3v2_1_joint4_motor" joint="right_fr3v2_1_joint4" kp="80" kv="10" forcelimited="true" forcerange="-87 87" />
-    <position name="right_fr3v2_1_joint5_motor" joint="right_fr3v2_1_joint5" kp="80" kv="10" forcelimited="true" forcerange="-12 12" />
-    <position name="right_fr3v2_1_joint6_motor" joint="right_fr3v2_1_joint6" kp="80" kv="10" forcelimited="true" forcerange="-12 12" />
-    <position name="right_fr3v2_1_joint7_motor" joint="right_fr3v2_1_joint7" kp="80" kv="10" forcelimited="true" forcerange="-12 12" />
+    <position name="left_fr3v2_1_joint1_motor" joint="left_fr3v2_1_joint1" kp="6000" kv="180" forcelimited="true" forcerange="-87 87" />
+    <position name="left_fr3v2_1_joint2_motor" joint="left_fr3v2_1_joint2" kp="6000" kv="180" forcelimited="true" forcerange="-87 87" />
+    <position name="left_fr3v2_1_joint3_motor" joint="left_fr3v2_1_joint3" kp="5000" kv="160" forcelimited="true" forcerange="-87 87" />
+    <position name="left_fr3v2_1_joint4_motor" joint="left_fr3v2_1_joint4" kp="5000" kv="160" forcelimited="true" forcerange="-87 87" />
+    <position name="left_fr3v2_1_joint5_motor" joint="left_fr3v2_1_joint5" kp="1800" kv="70" forcelimited="true" forcerange="-12 12" />
+    <position name="left_fr3v2_1_joint6_motor" joint="left_fr3v2_1_joint6" kp="1400" kv="60" forcelimited="true" forcerange="-12 12" />
+    <position name="left_fr3v2_1_joint7_motor" joint="left_fr3v2_1_joint7" kp="1000" kv="50" forcelimited="true" forcerange="-12 12" />
+    <position name="right_fr3v2_1_joint1_motor" joint="right_fr3v2_1_joint1" kp="6000" kv="180" forcelimited="true" forcerange="-87 87" />
+    <position name="right_fr3v2_1_joint2_motor" joint="right_fr3v2_1_joint2" kp="6000" kv="180" forcelimited="true" forcerange="-87 87" />
+    <position name="right_fr3v2_1_joint3_motor" joint="right_fr3v2_1_joint3" kp="5000" kv="160" forcelimited="true" forcerange="-87 87" />
+    <position name="right_fr3v2_1_joint4_motor" joint="right_fr3v2_1_joint4" kp="5000" kv="160" forcelimited="true" forcerange="-87 87" />
+    <position name="right_fr3v2_1_joint5_motor" joint="right_fr3v2_1_joint5" kp="1800" kv="70" forcelimited="true" forcerange="-12 12" />
+    <position name="right_fr3v2_1_joint6_motor" joint="right_fr3v2_1_joint6" kp="1400" kv="60" forcelimited="true" forcerange="-12 12" />
+    <position name="right_fr3v2_1_joint7_motor" joint="right_fr3v2_1_joint7" kp="1000" kv="50" forcelimited="true" forcerange="-12 12" />
     <position name="left_robotiq_85_left_knuckle_joint_motor" joint="left_robotiq_85_left_knuckle_joint" kp="40" kv="3" forcelimited="true" forcerange="-50 50" />
     <position name="right_robotiq_85_left_knuckle_joint_motor" joint="right_robotiq_85_left_knuckle_joint" kp="40" kv="3" forcelimited="true" forcerange="-50 50" />
   </actuator>

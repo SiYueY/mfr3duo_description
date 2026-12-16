@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Twenty-one independent native physical motion regressions.
+"""Independent native physical motion regressions.
 
 The controller is deliberately independent of the example, with steering
 prealignment and explicit nominal force limits; no runtime joint resets.
@@ -15,6 +15,7 @@ from pathlib import Path
 import mujoco as m
 import numpy as np
 import yaml
+from support.mjcf_fixture import Robot
 
 p = argparse.ArgumentParser()
 p.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
@@ -25,7 +26,7 @@ refs = yaml.safe_load((R / "config/reference_state.yaml").read_text())[
 ]
 
 
-def engine(v, cap=600, filtered=True):
+def engine(v, cap=None, filtered=True):
     a = m.MjModel.from_xml_path(str(R / "mjcf" / f"scene_{v}.xml"))
     u = E.parse(R / "urdf" / f"mfr3duo_{v}.urdf").getroot()
 
@@ -48,6 +49,8 @@ def engine(v, cap=600, filtered=True):
     si = A("franka_spine_vertical_joint")
     spq = qids[si]
     spd = vids[si]
+    bound = Robot(a)
+    cap = a.actuator_ctrlrange[si, 1] if cap is None else cap
 
     def reset(height=0.0):
         d = m.MjData(a)
@@ -76,7 +79,7 @@ def engine(v, cap=600, filtered=True):
 
     def step(d, target, vv=(0, 0, 0), pre=False):
         for i in arm:
-            d.ctrl[i] = target[i] + d.qfrc_bias[vids[i]] / 80
+            d.ctrl[i] = target[i] + d.qfrc_bias[vids[i]] / a.actuator_gainprm[i, 0]
         d.ctrl[si] = np.clip(
             d.qfrc_bias[spd]
             + np.clip(2500 * (target[si] - d.qpos[spq]) - 180 * d.qvel[spd], -100, 100),
@@ -85,21 +88,21 @@ def engine(v, cap=600, filtered=True):
         )
         for i in grip:
             d.ctrl[i] = target[i]
-        for k, x, y in [(0, 0.3, -0.2), (2, -0.3, 0.2)]:
+        for steer, drive, x, y, radius in bound.wheel_geometry:
             vx, vy, w = vv
             xx = vx - w * y
             yy = vy + w * x
-            steer = wheel[k]
-            drive = wheel[k + 1]
             angle = (
                 math.atan2(yy, xx) if abs(xx) + abs(yy) > 1e-9 else d.qpos[qids[steer]]
             )
-            speed = math.hypot(xx, yy) / 0.05
+            speed = math.hypot(xx, yy) / radius
             err = wrap(angle - d.qpos[qids[steer]])
             if abs(err) > math.pi / 2:
                 err = wrap(err + math.pi)
                 speed = -speed
-            d.ctrl[steer] = np.clip(100 * err - 12 * d.qvel[vids[steer]], -500, 500)
+            d.ctrl[steer] = np.clip(
+                100 * err - 12 * d.qvel[vids[steer]], *a.actuator_ctrlrange[steer]
+            )
             ref = 0 if pre else speed * max(0, math.cos(err))
             d.ctrl[drive] = np.clip(
                 8 * (ref - d.qvel[vids[drive]])
@@ -109,13 +112,12 @@ def engine(v, cap=600, filtered=True):
                     if abs(ref) > 1e-6
                     else 0
                 ),
-                -500,
-                500,
+                *a.actuator_ctrlrange[drive],
             )
         m.mj_step(a, d)
 
     def run(d, t, duration, vv=(0, 0, 0), pre=False, frames=None):
-        for k in range(round(duration / 0.001)):
+        for k in range(round(duration / a.opt.timestep)):
             step(d, t, vv, pre)
             if frames is not None and k % 40 == 0:
                 frames.append(d.qpos.copy())

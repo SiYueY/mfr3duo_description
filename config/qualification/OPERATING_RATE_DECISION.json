@@ -1,0 +1,50 @@
+{
+  "screening": "RTF>=1.10 and P95<=camera period; exact scheduled counts, all 138 fields, all depth positive, no warnings, process exits 0. Not strict paced or guaranteed realtime.",
+  "trials": [
+    {
+      "backend": "osmesa",
+      "rate": 0.5,
+      "workers": 3,
+      "seconds": 24,
+      "exit": 0,
+      "confirmation": true,
+      "rtf": 1.2903804959644656,
+      "p95": 0.5174708704929798
+    },
+    {
+      "backend": "egl",
+      "rate": 1.0,
+      "workers": 1,
+      "seconds": 24,
+      "exit": 0,
+      "confirmation": true,
+      "rtf": 1.3881207124442252,
+      "p95": 0.21605128943920135
+    }
+  ],
+  "selected": {
+    "osmesa": {
+      "backend": "osmesa",
+      "rate": 0.5,
+      "workers": 3,
+      "seconds": 24,
+      "exit": 0,
+      "confirmation": true,
+      "rtf": 1.2903804959644656,
+      "p95": 0.5174708704929798
+    },
+    "egl": {
+      "backend": "egl",
+      "rate": 1.0,
+      "workers": 1,
+      "seconds": 24,
+      "exit": 0,
+      "confirmation": true,
+      "rtf": 1.3881207124442252,
+      "p95": 0.21605128943920135
+    }
+  },
+  "nominal_observation_hz": 20,
+  "hardware_referenced_capture_hz": 30,
+  "full_rate_realtime": "not established; preserve non-real-time lossless stepping mode"
+}

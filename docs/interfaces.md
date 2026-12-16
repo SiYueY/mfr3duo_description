@@ -44,8 +44,9 @@ implements a libfranka observer.
 | IMU | Local specific force (m/s²), angular velocity (rad/s) |
 
 The consumer uses environment-only LiDAR self filtering. Intrinsics,
-frame IDs, ranges and noise are declared in config/sensors.yaml; output
-intrinsics scale with the actual image raster. These are synthetic
+frame IDs, ranges and noise are declared in config/sensors.yaml for the native diagnostic raster;
+config/sensors_sv.yaml is the frozen effective 640×480 observation raster.
+Resizing preserves vertical projection and uses centered pinhole intrinsics. These are synthetic
 measurement parameters, not calibration of a particular device.
 
 ## 5. Finite qualification output
@@ -67,3 +68,7 @@ independently. A latest-value collection is not a synchronized observation.
 
 Initialization and final result.json serialization are excluded from
 output_rtf. None of these measures guarantees hard real-time behavior.
+
+See [the frozen SV contract](simulation-contract.md) for 500 Hz state,
+100 Hz IMU, 30 Hz LiDAR, and the 20/30 Hz offline and reduced-rate runtime
+policies. These are not defaults or guarantees of the finite helper.

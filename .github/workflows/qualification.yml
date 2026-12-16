@@ -47,7 +47,7 @@ jobs:
       - name: Install CPU renderer and Python dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y libosmesa6 libgl1 libassimp-dev g++
+          sudo apt-get install -y libosmesa6 libgl1 libassimp-dev g++ xvfb xauth libgl1-mesa-dri
           uv sync --locked
       - name: Native contract, real physics and sensors
         run: |
@@ -60,6 +60,12 @@ jobs:
           uv run --locked python test/test_shared_grasp.py
           uv run --locked python test/test_mjcf_fixture.py
           uv run --locked python test/test_sensors.py
+          uv run --locked python test/test_sv_authority.py
+          uv run --locked python test/test_sensor_contract.py
+          uv run --locked python test/test_asset_provenance.py
+          for v in base vision_kit; do
+            MUJOCO_GL=glfw xvfb-run -a uv run --locked python scripts/view_model.py --variant "$v" --smoke
+          done
       - name: Standalone native relocation
         run: |
           root="$(mktemp -d)"
@@ -67,3 +73,5 @@ jobs:
           uv run --locked python scripts/verify_assets.py --package-root "$root"
           uv run --locked python test/test_mjcf.py --package-root "$root"
           uv run --locked python test/test_equivalence.py --package-root "$root"
+          uv run --locked python test/test_sv_authority.py --package-root "$root"
+          uv run --locked python scripts/view_model.py --package-root "$root" --variant vision_kit --check

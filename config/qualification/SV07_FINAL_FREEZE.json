@@ -1,0 +1,23 @@
+{
+  "decision_date": "2026-12-16",
+  "decision": "SV-07 FINAL GO — bounded nominal simulation design freeze; close SV research",
+  "user_acceptance": "User accepted the previously stated performance and hardware-identification boundaries. Full-rate realtime is deferred, not declared passed.",
+  "baseline": "33b4c530ad118e9d3bedbcee68fe16eef35a4d35",
+  "frozen_parameter_records": 14698,
+  "frozen_authority": "PARAMETER_AUTHORITY.csv",
+  "authority_sha256": "93ded691d731b100621efc54245316cbebfe8e01b6c4aa4e50f486bac29b6d2c",
+  "index_sha256": "a4f01954555a2e830a5b29d388e3d2bd6912d4594f6df01b5b90ebb158ed9fbb",
+  "original_review_sha256": "94f16baf58f54eba378ad565a6908a74e1bb05d993055201b3178cebdd1e1132",
+  "original_archive_manifest_sha256": "03537c9c32b3c46069f7626e42a001f8baba47925c8457b8ac1aa3ef0cdad368",
+  "sensor_config_sha256": "ed37ff452d5641f20cedeb8ca344a110a270154bcb506cb28e3e2ddf7228215a",
+  "operating_rate_decision_sha256": "ea45a92b6eed29fd0ae4221157f0210a02f4e27b68259ca38ed103625e7d1d1f",
+  "selected_rates_hz": {
+    "osmesa": 0.5,
+    "egl": 1.0
+  },
+  "full_native_20_30_hz_realtime": "NOT ACHIEVED; retain full-frequency lossless non-realtime operation; runtime optimization deferred to RoMuJoCo",
+  "scope": "Nominal bounded simulation only; not hardware identification, hard realtime, unrestricted loads, or production-model qualification. Preserve prior test scope and initialization contract.",
+  "next": "RMQ: implementation and qualification of frozen model and parameter contracts, close IQA engineering defects; no new research stage.",
+  "production_repo_modified": false,
+  "supersedes": "Only the HOLD ruling in REVIEW_RESULT.json / QUALIFICATION.md; all underlying evidence and parameters remain unchanged."
+}

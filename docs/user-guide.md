@@ -55,14 +55,14 @@ Run the following from a source checkout (or a writable copy of the installed sh
 ```bash
 sudo apt-get install libosmesa6 libgl1
 uv sync --locked
-uv run --locked python -m mujoco.viewer --mjcf=mjcf/scene_vision_kit.xml
+uv run --locked python scripts/view_model.py --variant vision_kit
 ```
 
 uv installs the pinned interpreter if needed and manages `.venv`.
 Interactive rendering requires a working graphical display. Headless OSMesa
-is used for qualification, not the interactive viewer. Pause the native
-viewer and load the reference keyframe in its Simulation panel before
-stepping; the generic viewer is not a compensated controller.
+is used for qualification, not the interactive viewer. The launcher initializes the reference keyframe and control targets before opening
+the native viewer. Raw python -m mujoco.viewer starts from default coordinates
+and is not a supported robot startup path. The viewer is not a compensated controller.
 The project is not a Python distribution; uv installs dependencies only.
 Do not install these packages into the ROS system interpreter. If an existing
 UV_DEFAULT_INDEX environment variable overrides the project index, use
@@ -94,7 +94,8 @@ See the [interface reference](interfaces.md) before setting controls.
 | Learning | 4 | 10 | 0.25 | 0 | 0 |
 | Full Sensor | 15 | 1 | 1.0 | 30 | 100 |
 
-All profiles sample state at 100 Hz. Image rates are nominal simulation
+These are legacy finite diagnostic profiles, not the selected SV operating
+profiles. All listed profiles sample state at 100 Hz. Image rates are nominal simulation
 sampling targets, not hardware specifications. Only Vision Kit supports
 sensor profiles; Base supports Physics. Full Sensor is
 a low-rate diagnostic mode, not a hard real-time guarantee.
@@ -110,6 +111,9 @@ Output files: `latest.npz` (latest modality values),
 `timestamps.json` (capture and delivery records), and `result.json`
 (counts, intrinsics, latency and throughput). They do not constitute
 a synchronized observation. See [interface reference](interfaces.md).
+
+The frozen VGA sensor configuration and operating boundaries are described in
+[simulation-contract.md](simulation-contract.md).
 
 ## 6. Troubleshooting
 

@@ -47,8 +47,10 @@ approximations, not calibrated measurements.
 
 The URDF spine has 0.85 m stroke, 0.1 m/s velocity and 100 N effort.
 The interpretation of that effort as total actuator authority is
-unverified. The nominal gravity-compensated research envelope uses
-0–0.827 m, 0.1 m/s, 100 N feedback and 600 N total force bounds.
+unverified. The earlier nominal motion probe used 0.1 m/s and 100 N feedback.
+The selected SV controller contract uses 0–0.827 m, 0.3 m/s reference
+velocity, 200 N feedback and 600 N total force bounds; the 0.32 m/s
+velocity guard is a controller policy, not an MJCF hard speed limit.
 The 0/5/10 kg load probes do not certify rated payload.
 
 Use `config/reference_state.yaml` or the MJCF reference keyframe.
@@ -93,6 +95,7 @@ A horizontal eccentric 240 g fixture failed orientation and placement
 criteria and is not qualified. No arbitrary grasp, motion-planning
 or real-hardware performance guarantee follows from these tests.
 
-Machine-readable authority: `config/physical_model.yaml`,
-`config/reference_state.yaml`, `config/sensors.yaml`, and native
-variant XML. See [compatibility](compatibility.md) for platform limits.
+The frozen numerical authority and traceability, including the SV runtime
+controller contract and effective sensors, are in
+[simulation-contract.md](simulation-contract.md). The XML implements the
+compiled fields; URDF retains original nominal mechanical descriptions. See [compatibility](compatibility.md) for platform limits.

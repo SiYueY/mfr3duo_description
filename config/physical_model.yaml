@@ -30,6 +30,8 @@ spine:
     screw_lead_m_per_rev: 0.020
     max_input_torque_Nm: 2.37
     max_holding_torque_Nm: 1.91
+  # Historical pre-SV probe, not the selected controller.
+  # See qualification/PARAMETER_AUTHORITY.csv.gz for the frozen SV controller.
   # Research qualification envelope; not certified actuator ratings.
   nominal_motion_probe:
     stroke_m: [0.0, 0.827]

@@ -1,0 +1,2344 @@
+[
+  {
+    "parameter": "base.dof.16.armature",
+    "joint": "left_fr3v2_1_joint1",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.17.armature",
+    "joint": "left_fr3v2_1_joint2",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.18.armature",
+    "joint": "left_fr3v2_1_joint3",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.19.armature",
+    "joint": "left_fr3v2_1_joint4",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.20.armature",
+    "joint": "left_fr3v2_1_joint5",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.21.armature",
+    "joint": "left_fr3v2_1_joint6",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.22.armature",
+    "joint": "left_fr3v2_1_joint7",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.23.armature",
+    "joint": "right_fr3v2_1_joint1",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.24.armature",
+    "joint": "right_fr3v2_1_joint2",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.25.armature",
+    "joint": "right_fr3v2_1_joint3",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.26.armature",
+    "joint": "right_fr3v2_1_joint4",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.27.armature",
+    "joint": "right_fr3v2_1_joint5",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.28.armature",
+    "joint": "right_fr3v2_1_joint6",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.dof.29.armature",
+    "joint": "right_fr3v2_1_joint7",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint1_motor.gainprm",
+    "joint": "left_fr3v2_1_joint1_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint1_motor.biasprm",
+    "joint": "left_fr3v2_1_joint1_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint2_motor.gainprm",
+    "joint": "left_fr3v2_1_joint2_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint2_motor.biasprm",
+    "joint": "left_fr3v2_1_joint2_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint3_motor.gainprm",
+    "joint": "left_fr3v2_1_joint3_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint3_motor.biasprm",
+    "joint": "left_fr3v2_1_joint3_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint4_motor.gainprm",
+    "joint": "left_fr3v2_1_joint4_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint4_motor.biasprm",
+    "joint": "left_fr3v2_1_joint4_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint5_motor.gainprm",
+    "joint": "left_fr3v2_1_joint5_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1800.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint5_motor.biasprm",
+    "joint": "left_fr3v2_1_joint5_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1800.0,
+      -70.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint6_motor.gainprm",
+    "joint": "left_fr3v2_1_joint6_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1400.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint6_motor.biasprm",
+    "joint": "left_fr3v2_1_joint6_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1400.0,
+      -60.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint7_motor.gainprm",
+    "joint": "left_fr3v2_1_joint7_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.left_fr3v2_1_joint7_motor.biasprm",
+    "joint": "left_fr3v2_1_joint7_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1000.0,
+      -50.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint1_motor.gainprm",
+    "joint": "right_fr3v2_1_joint1_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint1_motor.biasprm",
+    "joint": "right_fr3v2_1_joint1_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint2_motor.gainprm",
+    "joint": "right_fr3v2_1_joint2_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint2_motor.biasprm",
+    "joint": "right_fr3v2_1_joint2_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint3_motor.gainprm",
+    "joint": "right_fr3v2_1_joint3_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint3_motor.biasprm",
+    "joint": "right_fr3v2_1_joint3_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint4_motor.gainprm",
+    "joint": "right_fr3v2_1_joint4_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint4_motor.biasprm",
+    "joint": "right_fr3v2_1_joint4_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint5_motor.gainprm",
+    "joint": "right_fr3v2_1_joint5_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1800.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint5_motor.biasprm",
+    "joint": "right_fr3v2_1_joint5_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1800.0,
+      -70.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint6_motor.gainprm",
+    "joint": "right_fr3v2_1_joint6_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1400.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint6_motor.biasprm",
+    "joint": "right_fr3v2_1_joint6_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1400.0,
+      -60.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint7_motor.gainprm",
+    "joint": "right_fr3v2_1_joint7_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "base.actuator.right_fr3v2_1_joint7_motor.biasprm",
+    "joint": "right_fr3v2_1_joint7_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1000.0,
+      -50.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.dof.16.armature",
+    "joint": "left_fr3v2_1_joint1",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.17.armature",
+    "joint": "left_fr3v2_1_joint2",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.18.armature",
+    "joint": "left_fr3v2_1_joint3",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.19.armature",
+    "joint": "left_fr3v2_1_joint4",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.20.armature",
+    "joint": "left_fr3v2_1_joint5",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.21.armature",
+    "joint": "left_fr3v2_1_joint6",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.22.armature",
+    "joint": "left_fr3v2_1_joint7",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.23.damping",
+    "joint": "left_robotiq_85_left_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.23.armature",
+    "joint": "left_robotiq_85_left_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.23.frictionloss",
+    "joint": "left_robotiq_85_left_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.24.damping",
+    "joint": "left_robotiq_85_left_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.24.armature",
+    "joint": "left_robotiq_85_left_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.24.frictionloss",
+    "joint": "left_robotiq_85_left_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.25.damping",
+    "joint": "left_robotiq_85_right_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.25.armature",
+    "joint": "left_robotiq_85_right_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.25.frictionloss",
+    "joint": "left_robotiq_85_right_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.26.damping",
+    "joint": "left_robotiq_85_right_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.26.armature",
+    "joint": "left_robotiq_85_right_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.26.frictionloss",
+    "joint": "left_robotiq_85_right_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.27.damping",
+    "joint": "left_robotiq_85_left_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.27.armature",
+    "joint": "left_robotiq_85_left_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.27.frictionloss",
+    "joint": "left_robotiq_85_left_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.28.damping",
+    "joint": "left_robotiq_85_right_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.28.armature",
+    "joint": "left_robotiq_85_right_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.28.frictionloss",
+    "joint": "left_robotiq_85_right_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.29.armature",
+    "joint": "right_fr3v2_1_joint1",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.30.armature",
+    "joint": "right_fr3v2_1_joint2",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.31.armature",
+    "joint": "right_fr3v2_1_joint3",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.32.armature",
+    "joint": "right_fr3v2_1_joint4",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.33.armature",
+    "joint": "right_fr3v2_1_joint5",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.34.armature",
+    "joint": "right_fr3v2_1_joint6",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.35.armature",
+    "joint": "right_fr3v2_1_joint7",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.36.damping",
+    "joint": "right_robotiq_85_left_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.36.armature",
+    "joint": "right_robotiq_85_left_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.36.frictionloss",
+    "joint": "right_robotiq_85_left_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.37.damping",
+    "joint": "right_robotiq_85_left_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.37.armature",
+    "joint": "right_robotiq_85_left_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.37.frictionloss",
+    "joint": "right_robotiq_85_left_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.38.damping",
+    "joint": "right_robotiq_85_right_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.38.armature",
+    "joint": "right_robotiq_85_right_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.38.frictionloss",
+    "joint": "right_robotiq_85_right_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.39.damping",
+    "joint": "right_robotiq_85_right_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.39.armature",
+    "joint": "right_robotiq_85_right_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.39.frictionloss",
+    "joint": "right_robotiq_85_right_finger_tip_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.40.damping",
+    "joint": "right_robotiq_85_left_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.40.armature",
+    "joint": "right_robotiq_85_left_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.40.frictionloss",
+    "joint": "right_robotiq_85_left_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.dof.41.damping",
+    "joint": "right_robotiq_85_right_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 1.0
+  },
+  {
+    "parameter": "vision_kit.dof.41.armature",
+    "joint": "right_robotiq_85_right_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.01
+  },
+  {
+    "parameter": "vision_kit.dof.41.frictionloss",
+    "joint": "right_robotiq_85_right_inner_knuckle_joint",
+    "baseline": 0.0,
+    "effective": 0.1
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint1_motor.gainprm",
+    "joint": "left_fr3v2_1_joint1_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint1_motor.biasprm",
+    "joint": "left_fr3v2_1_joint1_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint2_motor.gainprm",
+    "joint": "left_fr3v2_1_joint2_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint2_motor.biasprm",
+    "joint": "left_fr3v2_1_joint2_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint3_motor.gainprm",
+    "joint": "left_fr3v2_1_joint3_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint3_motor.biasprm",
+    "joint": "left_fr3v2_1_joint3_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint4_motor.gainprm",
+    "joint": "left_fr3v2_1_joint4_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint4_motor.biasprm",
+    "joint": "left_fr3v2_1_joint4_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint5_motor.gainprm",
+    "joint": "left_fr3v2_1_joint5_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1800.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint5_motor.biasprm",
+    "joint": "left_fr3v2_1_joint5_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1800.0,
+      -70.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint6_motor.gainprm",
+    "joint": "left_fr3v2_1_joint6_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1400.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint6_motor.biasprm",
+    "joint": "left_fr3v2_1_joint6_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1400.0,
+      -60.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint7_motor.gainprm",
+    "joint": "left_fr3v2_1_joint7_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.left_fr3v2_1_joint7_motor.biasprm",
+    "joint": "left_fr3v2_1_joint7_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1000.0,
+      -50.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint1_motor.gainprm",
+    "joint": "right_fr3v2_1_joint1_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint1_motor.biasprm",
+    "joint": "right_fr3v2_1_joint1_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint2_motor.gainprm",
+    "joint": "right_fr3v2_1_joint2_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      6000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint2_motor.biasprm",
+    "joint": "right_fr3v2_1_joint2_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -6000.0,
+      -180.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint3_motor.gainprm",
+    "joint": "right_fr3v2_1_joint3_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint3_motor.biasprm",
+    "joint": "right_fr3v2_1_joint3_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint4_motor.gainprm",
+    "joint": "right_fr3v2_1_joint4_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      5000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint4_motor.biasprm",
+    "joint": "right_fr3v2_1_joint4_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -5000.0,
+      -160.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint5_motor.gainprm",
+    "joint": "right_fr3v2_1_joint5_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1800.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint5_motor.biasprm",
+    "joint": "right_fr3v2_1_joint5_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1800.0,
+      -70.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint6_motor.gainprm",
+    "joint": "right_fr3v2_1_joint6_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1400.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint6_motor.biasprm",
+    "joint": "right_fr3v2_1_joint6_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1400.0,
+      -60.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint7_motor.gainprm",
+    "joint": "right_fr3v2_1_joint7_motor",
+    "baseline": [
+      80.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      1000.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "vision_kit.actuator.right_fr3v2_1_joint7_motor.biasprm",
+    "joint": "right_fr3v2_1_joint7_motor",
+    "baseline": [
+      0.0,
+      -80.0,
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "effective": [
+      0.0,
+      -1000.0,
+      -50.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[0].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[0].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[0].intrinsics.fx",
+    "baseline": 700.0,
+    "effective": 466.6666666666667
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[0].intrinsics.fy",
+    "baseline": 700.0,
+    "effective": 466.6666666666667
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[0].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[0].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[1].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[1].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[1].intrinsics.fx",
+    "baseline": 700.0,
+    "effective": 466.6666666666667
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[1].intrinsics.fy",
+    "baseline": 700.0,
+    "effective": 466.6666666666667
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[1].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[1].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[2].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[2].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[2].intrinsics.fx",
+    "baseline": 700.0,
+    "effective": 466.6666666666667
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[2].intrinsics.fy",
+    "baseline": 700.0,
+    "effective": 466.6666666666667
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[2].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[0].streams[2].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[1].streams[0].intrinsics.width",
+    "baseline": 848,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[1].streams[0].intrinsics.cx",
+    "baseline": 424.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[1].streams[1].intrinsics.width",
+    "baseline": 848,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[1].streams[1].intrinsics.cx",
+    "baseline": 424.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[2].streams[0].intrinsics.width",
+    "baseline": 848,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[2].streams[0].intrinsics.cx",
+    "baseline": 424.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[2].streams[1].intrinsics.width",
+    "baseline": 848,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[2].streams[1].intrinsics.cx",
+    "baseline": 424.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[0].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[0].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[0].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[0].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[0].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[0].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[1].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[1].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[1].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[1].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[1].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[1].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[3].streams[1].min_range_m",
+    "baseline": 0.4,
+    "effective": 0.6
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[0].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[0].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[0].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[0].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[0].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[0].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[1].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[1].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[1].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[1].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[1].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[1].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[4].streams[1].min_range_m",
+    "baseline": 0.4,
+    "effective": 0.6
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[0].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[0].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[0].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[0].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[0].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[0].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[1].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[1].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[1].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[1].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[1].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[1].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[5].streams[1].min_range_m",
+    "baseline": 0.4,
+    "effective": 0.6
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[0].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[0].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[0].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[0].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[0].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[0].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[1].intrinsics.width",
+    "baseline": 1280,
+    "effective": 640
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[1].intrinsics.height",
+    "baseline": 720,
+    "effective": 480
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[1].intrinsics.fx",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[1].intrinsics.fy",
+    "baseline": 650.0,
+    "effective": 433.3333333333333
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[1].intrinsics.cx",
+    "baseline": 640.0,
+    "effective": 320.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[1].intrinsics.cy",
+    "baseline": 360.0,
+    "effective": 240.0
+  },
+  {
+    "parameter": "sensors.yaml.devices[6].streams[1].min_range_m",
+    "baseline": 0.4,
+    "effective": 0.6
+  }
+]

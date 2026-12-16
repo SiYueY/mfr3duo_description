@@ -41,10 +41,10 @@ From the source checkout, with [uv](https://docs.astral.sh/uv/) installed:
 ```bash
 sudo apt-get install libosmesa6 libgl1
 uv sync --locked
-uv run --locked python -m mujoco.viewer --mjcf=mjcf/scene_vision_kit.xml
+uv run --locked python scripts/view_model.py --variant vision_kit
 ```
 
-The native viewer requires a graphical display; use the named reference keyframe before stepping. It is not a gravity-compensated teleoperation tool. MuJoCo does not require ROS. The Python environment is managed by uv;
+The launcher loads the named reference keyframe and reference controls before opening the native viewer; a graphical display is required. It is not a gravity-compensated teleoperation tool. MuJoCo does not require ROS. The Python environment is managed by uv;
 ROS tools continue to use their system Python.
 
 ## Documentation
@@ -54,6 +54,7 @@ ROS tools continue to use their system Python.
 | [User guide](docs/user-guide.md) | Installation, entry points, display and simulation |
 | [Model reference](docs/model-reference.md) | Mechanical, inertial, contact and sensor assumptions |
 | [Interface reference](docs/interfaces.md) | Names, units, actuation, observations and timing |
+| [Frozen simulation contract](docs/simulation-contract.md) | Selected parameters, provenance, runtime operating boundaries |
 | [Compatibility](docs/compatibility.md) | Qualified platforms and limitations |
 | [Developer guide](docs/maintenance.md) | Resource maintenance, tests and CI |
 | [Release policy](docs/release.md) | Versioning and release criteria |

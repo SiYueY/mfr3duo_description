@@ -13,6 +13,11 @@ import mujoco as mj
 import numpy as np
 import yaml
 
+try:
+    from .sensor_contract import lidar_directions, valid_measurements, validate_streams
+except ImportError:  # direct script execution
+    from sensor_contract import lidar_directions, valid_measurements, validate_streams
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -285,6 +290,7 @@ def run(
             raise ValueError(f"invalid sample rate: {k}")
     if not 0 < profile["image_scale"] <= 1:
         raise ValueError("image_scale must be in (0, 1]")
+    validate_streams(a, sensors)
     output = Path(output)
     rng = np.random.default_rng(seed)
     cams = [
@@ -405,15 +411,10 @@ def run(
                     r.update_scene(private, camera=s["frame_id"], scene_option=option)
                     im = r.render().copy()
                     if dep:
-                        ok = (
-                            np.isfinite(im)
-                            & (im >= s["min_range_m"])
-                            & (im <= s["max_range_m"])
-                        )
-                        im = im + rgen.normal(0, s["depth_noise_std_m"], im.shape)
-                        ok &= (im >= s["min_range_m"]) & (im <= s["max_range_m"])
-                        im = np.where(ok, im, np.nan).astype(np.float32)
-                        valid[s["id"]] = int(ok.sum())
+                        im = valid_measurements(
+                            im, s, "depth_noise_std_m", rgen
+                        ).astype(np.float32)
+                        valid[s["id"]] = int(np.isfinite(im).sum())
                     batch[s["id"]] = im
                 camera_latest.clear()
                 camera_latest.update(batch)
@@ -446,8 +447,6 @@ def run(
             stop.set()
             worker.join(timeout=worker_timeout)
             raise RuntimeError(f"camera warmup failed or timed out: {errors}")
-    angles = np.linspace(-math.radians(275) / 2, math.radians(275) / 2, 1651)
-    local = np.column_stack([np.cos(angles), np.sin(angles), np.zeros(len(angles))])
     groups = np.array([1, 1, 0, 0, 0, 0], np.uint8)
     state_latest = {}
     scan_latest = {}
@@ -496,6 +495,7 @@ def run(
                 log("imu")
             if dl and lidars:
                 for s in lidars:
+                    local = lidar_directions(s)
                     site = d.site(s["frame_id"] + "_measurement")
                     dirs = (local @ site.xmat.reshape(3, 3).T).ravel()
                     dist = np.empty(len(local))
@@ -514,10 +514,7 @@ def run(
                         len(local),
                         s["max_range_m"],
                     )
-                    ok = (dist >= s["min_range_m"]) & (dist <= s["max_range_m"])
-                    noisy = dist + rng.normal(0, s["range_noise_std_m"], len(dist))
-                    ok &= (noisy >= s["min_range_m"]) & (noisy <= s["max_range_m"])
-                    rr = np.where(ok, noisy, np.nan)
+                    rr = valid_measurements(dist, s, "range_noise_std_m", rng)
                     scan_latest[s["id"]] = rr
                     scan_latest[s["id"] + "_pointcloud"] = local * rr[:, None]
                 log("lidar")
