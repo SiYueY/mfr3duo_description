@@ -47,7 +47,7 @@ def verify(root, document=None):
             raise ValueError(f"hash mismatch: {name}")
         license_path = local(entry["license_file"])
         original = entry["upstream_license_path"]
-        key = (original, entry["upstream_license_sha256"])
+        key = (original, entry["upstream_license_sha256"], license_path)
         if key not in checked_notices:
             content = license_path.read_bytes()
             if license_path.name == "NOTICE":

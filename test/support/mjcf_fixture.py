@@ -21,6 +21,28 @@ except ImportError:  # direct script execution
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def wheel_geometry(model, data, jids, wheel):
+    """Bind drive radii and base-frame offsets after forward kinematics."""
+    base = data.body("base_link")
+    result = []
+    for si, di in (wheel[:2], wheel[2:]):
+        offset = base.xmat.reshape(3, 3).T @ (data.xanchor[jids[si]] - base.xpos)
+        body = model.jnt_bodyid[jids[di]]
+        wheels = [
+            g
+            for g in range(model.ngeom)
+            if model.geom_bodyid[g] == body
+            and model.geom_type[g] == mj.mjtGeom.mjGEOM_CYLINDER
+            and model.geom_contype[g] != 0
+        ]
+        if len(wheels) != 1 or model.geom_size[wheels[0], 0] <= 0:
+            raise ValueError(
+                f"missing unique collision wheel: {model.joint(jids[di]).name}"
+            )
+        result.append((si, di, *offset[:2], model.geom_size[wheels[0], 0]))
+    return result
+
+
 class Robot:
     """Single writer of native integration state. Named native resource bindings."""
 
@@ -125,25 +147,7 @@ class Robot:
             if p:
                 self.robot_bodies.add(b)
         mj.mj_forward(model, self.data)
-        base = self.data.body("base_link")
-        self.wheel_geometry = []
-        for si, di in (self.wheel[:2], self.wheel[2:]):
-            offset = base.xmat.reshape(3, 3).T @ (
-                self.data.xanchor[self.jids[si]] - base.xpos
-            )
-            body = model.jnt_bodyid[self.jids[di]]
-            wheels = [
-                g
-                for g in range(model.ngeom)
-                if model.geom_bodyid[g] == body
-                and model.geom_type[g] == mj.mjtGeom.mjGEOM_CYLINDER
-                and model.geom_contype[g] != 0
-            ]
-            if len(wheels) != 1 or model.geom_size[wheels[0], 0] <= 0:
-                raise ValueError(f"missing unique collision wheel: {self.names[di]}")
-            self.wheel_geometry.append(
-                (si, di, *offset[:2], model.geom_size[wheels[0], 0])
-            )
+        self.wheel_geometry = wheel_geometry(model, self.data, self.jids, self.wheel)
 
     def step(self, velocity=(0.0, 0.0, 0.0)):
         a, d, t = self.model, self.data, self.target
@@ -290,7 +294,8 @@ def run(
             raise ValueError(f"invalid sample rate: {k}")
     if not 0 < profile["image_scale"] <= 1:
         raise ValueError("image_scale must be in (0, 1]")
-    validate_streams(a, sensors)
+    if a.ncam or any(profile[k] for k in ("camera_hz", "lidar_hz", "imu_hz")):
+        validate_streams(a, sensors)
     output = Path(output)
     rng = np.random.default_rng(seed)
     cams = [
@@ -302,9 +307,7 @@ def run(
     ]
     if not profile["camera_hz"]:
         cams = []
-    elif not cams or any(
-        mj.mj_name2id(a, mj.mjtObj.mjOBJ_CAMERA, s["frame_id"]) < 0 for s in cams
-    ):
+    elif not cams:
         raise ValueError("camera profile is incompatible with this model")
     devices = {dev["id"] for dev in sensors["devices"] if dev["type"] == "camera"}
     if set(profile["camera_devices"]) - devices - {"*"}:
@@ -314,20 +317,15 @@ def run(
         for dev in sensors["devices"]
         if dev["type"] == "lidar"
         for s in dev["streams"]
-        if mj.mj_name2id(a, mj.mjtObj.mjOBJ_SITE, s["frame_id"] + "_measurement") >= 0
     ]
-    imu = next(
+    imus = [
         s for dev in sensors["devices"] if dev["type"] == "imu" for s in dev["streams"]
-    )
-    if profile["lidar_hz"] and len(lidars) != sum(
-        len(dev["streams"]) for dev in sensors["devices"] if dev["type"] == "lidar"
-    ):
+    ]
+    if profile["lidar_hz"] and len(lidars) != 2:
         raise ValueError("lidar profile is incompatible with this model")
-    if profile["imu_hz"] and any(
-        mj.mj_name2id(a, mj.mjtObj.mjOBJ_SENSOR, n) < 0
-        for n in ("imu_specific_force", "imu_angular_velocity")
-    ):
+    if profile["imu_hz"] and len(imus) != 1:
         raise ValueError("IMU profile is incompatible with this model")
+    imu = imus[0] if imus else None
     output.mkdir(parents=True, exist_ok=True)
     stream_specs = {}
     for s in cams:

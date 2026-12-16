@@ -57,6 +57,8 @@ jobs:
           uv run --locked python test/test_mjcf.py
           uv run --locked python test/test_equivalence.py
           uv run --locked python test/test_motion.py
+          uv run --locked python test/test_rmq_motion.py
+          uv run --locked python test/test_rmq_grip.py
           uv run --locked python test/test_grasp.py
           uv run --locked python test/test_shared_grasp.py
           uv run --locked python test/test_mjcf_fixture.py
@@ -70,7 +72,7 @@ jobs:
       - name: Standalone native relocation
         run: |
           root="$(mktemp -d)"
-          cp -a meshes mjcf urdf config ASSET_MANIFEST.json LICENSE NOTICE "$root/"
+          cp -a meshes mjcf urdf config docs ASSET_MANIFEST.json LICENSE NOTICE "$root/"
           uv run --locked python scripts/verify_assets.py --package-root "$root"
           uv run --locked python test/test_mjcf.py --package-root "$root"
           uv run --locked python test/test_equivalence.py --package-root "$root"

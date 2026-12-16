@@ -15,7 +15,7 @@ from pathlib import Path
 import mujoco as m
 import numpy as np
 import yaml
-from support.mjcf_fixture import Robot
+from support.mjcf_fixture import wheel_geometry
 
 p = argparse.ArgumentParser()
 p.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
@@ -26,7 +26,8 @@ refs = yaml.safe_load((R / "config/reference_state.yaml").read_text())[
 ]
 
 
-def engine(v, cap=None, filtered=True):
+def engine(v):
+    """Historical PD and pre-steering probe, separate from the SV feedback controller."""
     a = m.MjModel.from_xml_path(str(R / "mjcf" / f"scene_{v}.xml"))
     u = E.parse(R / "urdf" / f"mfr3duo_{v}.urdf").getroot()
 
@@ -49,8 +50,7 @@ def engine(v, cap=None, filtered=True):
     si = A("franka_spine_vertical_joint")
     spq = qids[si]
     spd = vids[si]
-    bound = Robot(a)
-    cap = a.actuator_ctrlrange[si, 1] if cap is None else cap
+    cap = a.actuator_ctrlrange[si, 1]
 
     def reset(height=0.0):
         d = m.MjData(a)
@@ -70,6 +70,8 @@ def engine(v, cap=None, filtered=True):
         m.mj_forward(a, d)
         return d, d.qpos[qids].copy()
 
+    geometry = wheel_geometry(a, reset()[0], a.actuator_trnid[:, 0], wheel)
+
     def yaw(d):
         R = d.xmat[bid].reshape(3, 3)
         return math.atan2(R[1, 0], R[0, 0])
@@ -88,7 +90,7 @@ def engine(v, cap=None, filtered=True):
         )
         for i in grip:
             d.ctrl[i] = target[i]
-        for steer, drive, x, y, radius in bound.wheel_geometry:
+        for steer, drive, x, y, radius in geometry:
             vx, vy, w = vv
             xx = vx - w * y
             yy = vy + w * x
@@ -155,7 +157,6 @@ def engine(v, cap=None, filtered=True):
         out = {
             "variant": v,
             "cap_N": cap,
-            "filtered": filtered,
             "task": task,
             "time": float(d.time),
             "mass_kg": float(a.body_mass.sum()),
@@ -174,7 +175,21 @@ def engine(v, cap=None, filtered=True):
         print(json.dumps(out), flush=True)
         return out
 
-    return locals()
+    return dict(
+        a=a,
+        bid=bid,
+        reset=reset,
+        run=run,
+        yaw=yaw,
+        wrap=wrap,
+        report=report,
+        si=si,
+        step=step,
+        spq=spq,
+        arm=arm,
+        qids=qids,
+        grip=grip,
+    )
 
 
 out = []
@@ -220,8 +235,8 @@ for v in variants:
     e["run"](d, t, 0.7)
     si = e["si"]
     for goal in (0.5, 0.827, 0.05):
-        for k in range(round((abs(goal - t[si]) / 0.1 + 1) / 0.001)):
-            t[si] += np.clip(goal - t[si], -0.0001, 0.0001)
+        for k in range(round((abs(goal - t[si]) / 0.1 + 1) / a.opt.timestep)):
+            t[si] += np.clip(goal - t[si], -0.1 * a.opt.timestep, 0.1 * a.opt.timestep)
             e["step"](d, t)
         x = e["report"](
             d,
@@ -239,8 +254,8 @@ for v in variants:
     mins = d.qpos[qids[arm]].copy()
     maxs = mins.copy()
     err = 0.0
-    for k in range(6000):
-        s = k * 0.001
+    for k in range(round(6 / a.opt.timestep)):
+        s = k * a.opt.timestep
         t[arm] = initial[arm] + np.array(
             [
                 (0.06 + 0.005 * (i % 7))

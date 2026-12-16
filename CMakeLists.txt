@@ -44,6 +44,12 @@ if(BUILD_TESTING)
       ENVIRONMENT "MUJOCO_GL=osmesa;LIBGL_ALWAYS_SOFTWARE=1"
       TIMEOUT 180)
     set_tests_properties(native_mjcf_fixture PROPERTIES TIMEOUT 60)
+    foreach(suite rmq_motion rmq_grip)
+      add_test(NAME native_${suite}
+        COMMAND "${MFR3DUO_MJCF_PYTHON}" "${CMAKE_CURRENT_SOURCE_DIR}/test/test_${suite}.py")
+      set_tests_properties(native_${suite} PROPERTIES
+        WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}" TIMEOUT 600)
+    endforeach()
   endif()
 endif()
 

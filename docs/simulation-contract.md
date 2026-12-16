@@ -5,6 +5,8 @@ mfr3duo_description 33b4c530ad118e9d3bedbcee68fe16eef35a4d35. RMQ implements
 that design. The contract is not a claim of hardware identification,
 hard realtime operation or arbitrary task performance.
 
+See [parameter design and sources](simulation-parameters.md) for source corrections, selection rationale and archive paths. Design freeze alone does not approve release.
+
 ## Sources and application
 
 The canonical numerical ledger is
@@ -33,13 +35,21 @@ limits, TMR and spine passive dynamics and contact/equality settings are unchang
 
 The spine cascade and force/speed guards are project-tested control policies.
 TMR uses an official Swerve kinematic algorithm with a project adapter,
-finite steering speed, projected traction, odometry feedback and direction
-hysteresis; the copied upstream source was content-hashed, but its upstream
-commit was not established. Robotiq effort switching, low-force contact
+finite steering speed, projected traction, odometry feedback and a per-step direction
+threshold. The archived sources match Franka commit e3dc9aca. The checkout
+uses a Python implementation of the same equations for qualification. Robotiq effort switching, low-force contact
 guard, force proxy readiness, derating and fault policies are project
 experiments. They must be implemented by the consumer, not silently
 interpreted as native position servo behavior. The native viewer is not
 a controller; use scripts/view_model.py to load the reference keyframe first.
+
+## RMQ qualification overlay
+
+The [current test policy](simulation-parameters.md#rmq-qualification-overlay)
+defines a smooth start, an initial effort cap and a high-force reserve. These
+are project test settings. They do not change the frozen SV archive, XML
+actuators or a downstream runtime. The archived policy fails the separate
+peak screen for requests of 30, 220 and 235 N.
 
 ## Perception and operation
 
@@ -56,9 +66,9 @@ a controller; use scripts/view_model.py to load the reference keyframe first.
   generalized effort, direct applied effort and observer estimate are
   distinct; a hardware-equivalent observer is not provided.
 - Physics 1 ms; selected state 500 Hz, IMU 100 Hz, LiDAR 30 Hz.
-  The 20 Hz observation intent comes from EBiM synchronized three-view
-  Task3 Phase II dataset; the extension to all 15 images is a project
-  policy. 30 Hz is hardware-reference capture intent. Preserve these
+  EBiM Task3 camera_views sets an optional three-view render rate of
+  20 Hz (disabled by default). Selecting 20 Hz for 15 images is a project
+  policy. Dataset synchronization requires separate evidence. 30 Hz is hardware-reference capture intent. Preserve these
   frequencies in lossless non-realtime mode. Full-rate simultaneous
   realtime delivery was not achieved.
 - On the tested host, SV selected CPU OSMesa 0.5 Hz (3 workers) and EGL

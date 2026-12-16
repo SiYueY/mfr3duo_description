@@ -17,6 +17,9 @@ from support.sensor_contract import (
     validate_streams,
 )
 
+if not __debug__:
+    raise RuntimeError("qualification needs Python assertions enabled")
+
 p = argparse.ArgumentParser()
 p.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
 root = p.parse_args().package_root.resolve()
@@ -56,6 +59,22 @@ except ValueError:
     pass
 else:
     raise AssertionError("LiDAR sector mutation")
+for kind, field, value in [
+    ("camera", "frame_id", "missing"),
+    ("lidar", "frame_id", "lidar_rear"),
+    ("imu", "frame_id", "lidar_front"),
+    ("imu", "gyro_noise_std_rad_s", True),
+    ("lidar", "range_noise_std_m", float("inf")),
+]:
+    bad = copy.deepcopy(cfg)
+    next(d for d in bad["devices"] if d["type"] == kind)["streams"][0][field] = value
+    try:
+        validate_streams(a, bad)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError((kind, field))
+
 # Known static geometry in the actual native scene (not a synthetic sensor output).
 spec = mj.MjSpec.from_file(str(path))
 depth = cfg["devices"][0]["streams"][2]
@@ -105,17 +124,41 @@ with tempfile.TemporaryDirectory() as tmp:
             pc = data[stream["id"] + "_pointcloud"]
             assert abs(scan[825] - 1.8) < 0.01, (stream["id"], scan[825])
             np.testing.assert_allclose(pc[825], [scan[825], 0, 0], atol=1e-10)
+            # The two rays five degrees off axis also hit the sphere.
+            theta = np.deg2rad(5)
+            distance = 2 * np.cos(theta) - np.sqrt(0.2**2 - (2 * np.sin(theta)) ** 2)
+            for sign in (-1, 1):
+                index = 825 + sign * 30
+                np.testing.assert_allclose(
+                    pc[index],
+                    distance * np.array([np.cos(theta), sign * np.sin(theta), 0]),
+                    atol=1e-6,
+                )
             ok = np.isfinite(scan)
+            assert np.isnan(pc[~ok]).all()
             assert ok.any() and (~ok).any()
             np.testing.assert_allclose(
                 pc[ok], lidar_directions(stream)[ok] * scan[ok, None], atol=1e-10
             )
+angles = np.deg2rad([-137.5, 137.5])
+np.testing.assert_allclose(
+    lidar_directions(lidars[0])[[0, -1]],
+    np.column_stack([np.cos(angles), np.sin(angles), np.zeros(2)]),
+    atol=1e-12,
+)
 rng = np.random.default_rng(4)
+for stream, key in [(depth, "depth_noise_std_m"), (lidars[0], "range_noise_std_m")]:
+    lo, hi = stream["min_range_m"], stream["max_range_m"]
+    values = np.array([np.nextafter(lo, 0), lo, hi, np.nextafter(hi, np.inf)])
+    np.testing.assert_equal(
+        valid_measurements(values, stream, key, rng), [np.nan, lo, hi, np.nan]
+    )
+
 assert np.isnan(
     valid_measurements(
         np.array([-1.0, np.inf, np.nan, 0.01, 100]), lidars[0], "range_noise_std_m", rng
     )
 ).all()
 print(
-    "PASS: actual target depth 1.3 m, both LiDAR +X targets 1.8 m, no-return NaN, six invalid contracts rejected"
+    "PASS: actual target depth 1.3 m, both LiDAR +X targets 1.8 m, no-return NaN, eleven invalid contracts rejected"
 )

@@ -14,6 +14,9 @@ import numpy as np
 import yaml
 from support.sensor_contract import LIDAR_FOV_DEG, LIDAR_RAY_COUNT, validate_streams
 
+if not __debug__:
+    raise RuntimeError("qualification needs Python assertions enabled")
+
 p = argparse.ArgumentParser()
 p.add_argument("--package-root", type=Path, default=Path(__file__).resolve().parents[1])
 root = p.parse_args().package_root.resolve()
@@ -133,14 +136,41 @@ expected_deltas = {
     and json.loads(r["Value"]) != json.loads(r["BaselineValue"])
 }
 assert {c["parameter"] for c in changes} == expected_deltas
+index = {r["Parameter"]: r for r in rows}
 for change in changes:
     name = change["parameter"]
-    if name.startswith("sensors.yaml."):
-        assert sfields[name.removeprefix("sensors.yaml.")] == change["effective"], name
-    else:
-        np.testing.assert_allclose(
-            compiled(name), change["effective"], rtol=1e-12, atol=1e-13, err_msg=name
-        )
+    expected = dict(
+        parameter=name,
+        baseline=json.loads(index[name]["BaselineValue"]),
+        effective=json.loads(index[name]["Value"]),
+    )
+    if not name.startswith("sensors.yaml."):
+        variant, kind, object_id, _ = name.split(".")
+        model = models[variant]
+        if kind == "dof":
+            expected["joint"] = model.joint(int(model.dof_jntid[int(object_id)])).name
+        else:
+            assert kind == "actuator"
+            expected["joint"] = model.actuator(object_id).name
+    assert json.dumps(change, sort_keys=True) == json.dumps(expected, sort_keys=True), (
+        name
+    )
+
+# Document coverage checks identity and values, not the truth of a source claim.
+guide = (root / "docs/simulation-parameters.md").read_text()
+table = [line.split(" | ") for line in guide.splitlines() if line.startswith("| ")][1:]
+contracts = {
+    r["Parameter"]: (r["Value"].replace("|", "&#124;"), r["Unit"])
+    for r in rows
+    if r["Scope"]
+    in (
+        "SELECTED_FAMILY_OR_CONTRACT",
+        "SELECTED_RUNTIME_CONSTANT",
+        "RUNTIME_OPERATING_BOUNDARY",
+    )
+}
+assert len(table) == len(contracts) == 135
+assert {line[0][2:]: (line[1], line[2]) for line in table} == contracts
 physical = yaml.safe_load((root / "config/physical_model.yaml").read_text())
 legacy = json.loads((root / "config/mjcf_profiles.json").read_text())
 assert legacy["policy"]["lidar_ray_count"] == LIDAR_RAY_COUNT
@@ -150,18 +180,21 @@ assert (
     and float(by_name["lidar.fov"]) == LIDAR_FOV_DEG
 )
 native = yaml.safe_load((root / "config/sensors.yaml").read_text())
-for native_dev, selected_dev in zip(
-    native["devices"], selected["devices"], strict=True
-):
-    assert native_dev["id"] == selected_dev["id"]
-    for n, s in zip(native_dev["streams"], selected_dev["streams"], strict=True):
-        assert {k: v for k, v in n.items() if k != "intrinsics"} == {
-            k: v for k, v in s.items() if k != "intrinsics"
-        }, n["id"]
-        if "intrinsics" in n:
-            nk, sk = n["intrinsics"], s["intrinsics"]
+native_fields = dict(flat(native))
+assert native_fields.keys() == sfields.keys()
+for key, value in native_fields.items():
+    if ".intrinsics." in key:
+        assert value == json.loads(index["sensors.yaml." + key]["BaselineValue"]), key
+    else:
+        assert value == sfields[key], key
+for device in selected["devices"]:
+    for stream in device["streams"]:
+        if "intrinsics" in stream:
+            sk = stream["intrinsics"]
             assert (sk["width"], sk["height"]) == (640, 480)
-            assert abs(nk["fy"] / nk["height"] - sk["fy"] / sk["height"]) < 1e-12
+reference = yaml.safe_load((root / "config/reference_state.yaml").read_text())[
+    "reference_state"
+]
 for v, a in models.items():
     assert (
         abs(a.body_mass.sum() - physical["mass_accounting"]["configurations_kg"][v])
@@ -173,6 +206,12 @@ for v, a in models.items():
     d = mj.MjData(a)
     mj.mj_resetDataKeyframe(a, d, a.key("reference").id)
     mj.mj_forward(a, d)
+    expected_qpos = np.zeros(a.nq)
+    expected_qpos[:7] = [0, 0, 0.001, 1, 0, 0, 0]
+    for joint, value in reference[v].items():
+        expected_qpos[a.jnt_qposadr[a.joint(joint).id]] = value
+    np.testing.assert_allclose(d.qpos, expected_qpos, rtol=0, atol=1e-12)
+    np.testing.assert_equal(d.qvel, 0)
     for j in range(a.njnt):
         if a.jnt_limited[j]:
             lo, hi = a.jnt_range[j]
@@ -188,8 +227,11 @@ for v, a in models.items():
             assert abs(d.ctrl[i] - expected) < 1e-12, n
         elif n == "franka_spine_vertical_joint":
             assert abs(d.ctrl[i] - d.qfrc_bias[a.jnt_dofadr[j]]) < 1e-9
-    validate_streams(a, selected)
-    validate_streams(a, native)
+        else:
+            assert d.ctrl[i] == 0, n
+    if v == "vision_kit":
+        validate_streams(a, selected)
+        validate_streams(a, native)
 print(
     f"PASS: {len(rows)} provenance records, {count} compiled fields, {sensor_count} effective sensor fields, {len(changes)} frozen changes; reference controls and both sensor rasters"
 )

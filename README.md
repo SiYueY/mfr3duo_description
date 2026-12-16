@@ -54,6 +54,7 @@ ROS tools continue to use their system Python.
 | [User guide](docs/user-guide.md) | Installation, entry points, display and simulation |
 | [Model reference](docs/model-reference.md) | Mechanical, inertial, contact and sensor assumptions |
 | [Interface reference](docs/interfaces.md) | Names, units, actuation, observations and timing |
+| [Parameter design and sources](docs/simulation-parameters.md) | Source decisions, conflicts, control constants and evidence limits |
 | [Frozen simulation contract](docs/simulation-contract.md) | Selected parameters, provenance, runtime operating boundaries |
 | [Compatibility](docs/compatibility.md) | Qualified platforms and limitations |
 | [Developer guide](docs/maintenance.md) | Resource maintenance, tests and CI |
