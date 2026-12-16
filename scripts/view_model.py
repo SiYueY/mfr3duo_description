@@ -2,6 +2,7 @@
 """Start the native viewer from the supported reference keyframe."""
 
 import argparse
+import threading
 import time
 from pathlib import Path
 
@@ -51,6 +52,9 @@ def main():
     import mujoco.viewer
 
     if args.smoke:
+        # launch_passive starts a daemon render thread; close requests exit
+        # but does not join it. Keep model/data alive until GLFW cleanup ends.
+        existing_threads = set(threading.enumerate())
         with mujoco.viewer.launch_passive(model, data) as viewer:
             for _ in range(100):
                 if not viewer.is_running():
@@ -61,6 +65,11 @@ def main():
                 time.sleep(0.002)
             if sum(w.number for w in data.warning) or not np.isfinite(data.qpos).all():
                 raise RuntimeError("unexpected simulator warning or nonfinite state")
+        deadline = time.monotonic() + 30.0
+        for thread in set(threading.enumerate()) - existing_threads:
+            thread.join(timeout=max(0.0, deadline - time.monotonic()))
+            if thread.is_alive():
+                raise RuntimeError("native viewer thread did not terminate")
         print(f"PASS: {args.variant}: native viewer lifecycle")
     else:
         # This is a viewer, not a gravity-compensated motion controller.
