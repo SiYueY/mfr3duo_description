@@ -81,7 +81,10 @@ Qualification support is not an application API. The former examples/ consumer l
 | :--- | :--- |
 | ROS description and physics contract | Static generation, model structure, limits and inertia |
 | Native model and equivalence | Two variants, 200 poses, 26,700 frame comparisons; direct axis, range, mimic, reference state, collision geometry and visual-source checks |
-| Native motion | 14 physical cases |
+| Native motion | 14 physical cases with the independent motion probe |
+| RMQ motion | 48 joint motion cases across two startup trajectories and eight lift disturbance cases |
+| RMQ grip | Seven force requests and four injected faults |
+| Parameter and sensor contracts | Frozen ledger, change identities, startup controls, frame bindings and known targets |
 | Grasp and shared grasp | Known-pose free-body fixtures |
 | Runtime and sensors | Input validation, fault injection, CPU sensor outputs |
 | Provenance | Original and derived hashes, retained license text |
@@ -90,10 +93,17 @@ Run native tests with the locked environment:
 
 ```bash
 export MUJOCO_GL=osmesa LIBGL_ALWAYS_SOFTWARE=1
-for suite in mjcf equivalence motion grasp shared_grasp mjcf_fixture sensors; do
+uv run --locked python scripts/verify_assets.py
+for suite in asset_provenance mjcf equivalence motion grasp shared_grasp mjcf_fixture sensors sv_authority sensor_contract rmq_motion rmq_grip; do
   uv run --locked python "test/test_${suite}.py" || exit 1
 done
 ```
+
+Run these commands from the checkout root with Python assertions enabled.
+The [five-minute OSMesa check](simulation-parameters.md#rmq-qualification-overlay)
+runs separately on the qualification host. Its throughput thresholds depend on
+the CPU and renderer. The archived grip comparison intentionally reports peak
+violations and is excluded from the passing suite.
 
 For a full ROS workspace CTest run, set
 MFR3DUO_ENABLE_MJCF_TESTS=ON and
@@ -102,6 +112,6 @@ The default ROS build does not require MuJoCo. Run
 colcon test-result --verbose to inspect the actual result.
 
 CI runs ROS and native jobs on push and pull request; the ROS job checks
-RViz startup in an isolated virtual display after installation. Source tools
-and tests (including test/support/mjcf_fixture.py) are not installed; use --package-root to validate a relocated
-installed resource tree. Do not commit research logs or local environments.
+RViz startup in an isolated virtual display after installation. The installed share includes scripts/view_model.py.
+Maintenance tools and tests stay in the checkout. Run test/test_sv_authority.py
+with --package-root pointing to the relocated share, including docs and config. Do not commit research logs or local environments.

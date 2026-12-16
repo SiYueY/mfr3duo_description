@@ -113,7 +113,9 @@ Output files: `latest.npz` (latest modality values),
 a synchronized observation. See [interface reference](interfaces.md).
 
 The frozen VGA sensor configuration and operating boundaries are described in
-[simulation-contract.md](simulation-contract.md).
+[simulation-contract.md](simulation-contract.md). For a 300-second run with
+15 VGA streams at 0.5 Hz, follow the [separate OSMesa procedure](simulation-parameters.md#rmq-qualification-overlay)
+from the source checkout. The legacy helper above accepts integer rates only.
 
 ## 6. Troubleshooting
 
