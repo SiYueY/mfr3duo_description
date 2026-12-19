@@ -1,6 +1,37 @@
 cmake_minimum_required(VERSION 3.8)
 project(mfr3duo_description)
 
+if(CMAKE_CURRENT_SOURCE_DIR STREQUAL CMAKE_SOURCE_DIR)
+  set(_mfr3duo_desc_is_top_level ON)
+else()
+  set(_mfr3duo_desc_is_top_level OFF)
+endif()
+
+# Export asset path variables and a ROS-free CMake target for add_subdirectory consumers.
+set(MFR3DUO_DESCRIPTION_DIR "${CMAKE_CURRENT_SOURCE_DIR}" CACHE PATH
+  "Root directory of mfr3duo_description assets")
+set(MFR3DUO_DESCRIPTION_SHARE_DIR "${CMAKE_CURRENT_SOURCE_DIR}")
+set(MFR3DUO_DESCRIPTION_MJCF_DIR "${CMAKE_CURRENT_SOURCE_DIR}/mjcf")
+set(MFR3DUO_DESCRIPTION_URDF_DIR "${CMAKE_CURRENT_SOURCE_DIR}/urdf")
+set(MFR3DUO_DESCRIPTION_CONFIG_DIR "${CMAKE_CURRENT_SOURCE_DIR}/config")
+
+set(_mfr3duo_desc_gen_inc "${CMAKE_CURRENT_BINARY_DIR}/generated/include")
+configure_file(
+  "${CMAKE_CURRENT_SOURCE_DIR}/cmake/paths.hpp.in"
+  "${_mfr3duo_desc_gen_inc}/mfr3duo_description/paths.hpp"
+  @ONLY
+)
+
+add_library(mfr3duo_description INTERFACE)
+add_library(mfr3duo_description::mfr3duo_description ALIAS mfr3duo_description)
+target_include_directories(mfr3duo_description INTERFACE
+  $<BUILD_INTERFACE:${_mfr3duo_desc_gen_inc}>
+)
+
+if(NOT _mfr3duo_desc_is_top_level)
+  return()
+endif()
+
 find_package(ament_cmake REQUIRED)
 
 install(DIRECTORY urdf meshes config launch rviz mjcf

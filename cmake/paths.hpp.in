@@ -1,0 +1,31 @@
+#pragma once
+
+#include <string_view>
+
+namespace mfr3duo_description {
+
+inline constexpr std::string_view kShareDir = "@MFR3DUO_DESCRIPTION_SHARE_DIR@";
+inline constexpr std::string_view kMjcfDir = "@MFR3DUO_DESCRIPTION_MJCF_DIR@";
+inline constexpr std::string_view kUrdfDir = "@MFR3DUO_DESCRIPTION_URDF_DIR@";
+inline constexpr std::string_view kConfigDir = "@MFR3DUO_DESCRIPTION_CONFIG_DIR@";
+
+inline constexpr std::string_view kVisionKitSceneXml =
+    "@MFR3DUO_DESCRIPTION_MJCF_DIR@/scene_vision_kit.xml";
+inline constexpr std::string_view kBaseSceneXml =
+    "@MFR3DUO_DESCRIPTION_MJCF_DIR@/scene_base.xml";
+inline constexpr std::string_view kVisionKitModelXml =
+    "@MFR3DUO_DESCRIPTION_MJCF_DIR@/mfr3duo_vision_kit.xml";
+inline constexpr std::string_view kBaseModelXml =
+    "@MFR3DUO_DESCRIPTION_MJCF_DIR@/mfr3duo_base.xml";
+
+inline constexpr std::string_view kVisionKitUrdf =
+    "@MFR3DUO_DESCRIPTION_URDF_DIR@/mfr3duo_vision_kit.urdf";
+inline constexpr std::string_view kBaseUrdf =
+    "@MFR3DUO_DESCRIPTION_URDF_DIR@/mfr3duo_base.urdf";
+
+inline constexpr std::string_view kSensorsSvYaml =
+    "@MFR3DUO_DESCRIPTION_CONFIG_DIR@/sensors_sv.yaml";
+inline constexpr std::string_view kPhysicalModelYaml =
+    "@MFR3DUO_DESCRIPTION_CONFIG_DIR@/physical_model.yaml";
+
+}  // namespace mfr3duo_description
